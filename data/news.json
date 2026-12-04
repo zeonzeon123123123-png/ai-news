@@ -13,6 +13,28 @@
       "score": 0.93
     },
     {
+      "title": "科技爱好者周刊（第 422 期）：Anthropic 员工如何看待 AI",
+      "url": "http://www.ruanyifeng.com/blog/2026/12/weekly-issue-422.html",
+      "summary": "这里记录每周值得分享的科技内容，周五发布。\n本杂志开源，欢迎投稿。另有《谁在招人》服务，发布程序员招聘信息。合作请邮件联系（yifeng.ruan@gmail.com）。\n封面图\n\n成都的蜀锦文化馆，用红砖模拟锦缎的纹理，远看像布帘一样。（via）\nAnthropic 员工怎么看待 AI\n这两天，美国互联网圈子正在热议一段 Anthropic 员工 Tao Lin 的专访（网址1，网址2）。\n\n专访的视频在 YouTube，长达一个小时。我让 AI 整理出了全部访谈文本，翻译成中文，方便查看。\n\n网上很少 Tao Lin 的资料，不知道他的中文名是什么（陶林/林陶？）。专访里面透露，他在马萨诸塞州长大，在 Anthropic 已经工作了一年半。\n他先是做自动化对齐研究，后来改做 AI 的安全管理（即防止模型做坏事），目前正在做\"安全护栏\"，即拦截发给模型的不合法请求（比如制造生物武器、进行黑客攻击）。\n他的观点非常激进，认为 AI 的危险性极高，而且马上就要变成现实。所以，他才会站出来，实名接受专访，呼吁大众关注这件事。\n他说，这些是他的个人看法。但是，他又说公司同事经常在讨论这些话题",
+      "short_summary": "这里记录每周值得分享的科技内容，周五发布。\n本杂志开源，欢迎投稿。另有《谁在招人》服务，发布程序员招聘信息。合作请邮件联",
+      "detail": "这里记录每周值得分享的科技内容，周五发布。\n本杂志开源，欢迎投稿。另有《谁在招人》服务，发布程序员招聘信息。合作请邮件联系（yifeng.ruan@gmail.com）。\n封面图\n\n成都的蜀锦文化馆，用红砖模拟锦缎的纹理，远看像布帘一样。（via）\nAnthropic 员工怎么看待 AI\n这两天，美国互联网圈子正在热议一段 Anthropic 员工 Tao Lin 的专访（网址1，网址2）。\n\n专访的视频在 YouTube，长达一个小时。我让 AI 整理出了全部访谈文本，翻译成中文，方便查看。\n\n网上很少 Tao Lin 的资料，不知道他的中文名是什么（陶林/林陶？）。专访里面透露，他在马萨诸塞州长大，在 Anthropic 已经工作了一年半。\n他先是做自动化对齐研究，后来改做 AI 的安全管理（即防止模型做坏事），目前正在做\"安全护栏\"，即拦截发给模型的不合法请求（比如制造生物武器、进行黑客攻击）。\n他的观点非常激进，认为 AI 的危险性极高，而且马上就要变成现实。所以，他才会站出来，实名接受专访，呼吁大众关注这件事。\n他说，这些是他的个人看法。但是，他又说公司同事经常在讨论这些话题",
+      "source": "Ruan Yifeng",
+      "source_authority": 0.75,
+      "date": "2026-12-04",
+      "score": 0.8925
+    },
+    {
+      "title": "Anthropic 上市为加州带来 10 亿美元税收收入，相当于该州下一财年预算赤字一半",
+      "url": "https://www.ithome.com/1/036/699.htm",
+      "summary": "IT之家 12 月 4 日消息，据彭博社报道，Anthropic 上市为加州带来 10 亿美元（IT之家注：现汇率约合 66.75 亿元人民币）税收收入。当地时间 3 日，加州立法分析办公室（LAO）发布报告称，这笔收入来自 Anthropic 上个月创下历史纪录的 IPO 所产生的个人所得税。此次 IPO 不仅为加州财政带来 10 亿美元收入，也为纽约市贡献了 6,000 万美元（现汇率约合 4 亿元人民币）税收。这笔意外之财凸显了人工智能热潮对公共财政的提振作用，加州尤为明显。10 亿美元（现汇率约合 66.75 亿元人民币）相当于该州下一个财政年度预计预算赤字 20 亿美元（现汇率约合 133.5 亿元人民币）的一半。该财政年度将于 7 月开始。不过，这笔收入在加州 3,520 亿美元（现汇率约合 2.35 万亿元人民币）的年度预算中所占比例仍不足 0.5%。这也反映出科技行业财富对加州财政收入的巨大影响。加州在很大程度上依赖高收入群体缴纳的税款。当地时间 2 日，LAO 公布的数据显示，若不算上 Anthropic 此次 IPO 带来的税收收入，今年加州科技企业股票薪酬对应的个",
+      "short_summary": "IT之家 12 月 4 日消息，据彭博社报道，Anthropic 上市为加州带来 10 亿美元（IT之家注：现汇率约合 ",
+      "detail": "IT之家 12 月 4 日消息，据彭博社报道，Anthropic 上市为加州带来 10 亿美元（IT之家注：现汇率约合 66.75 亿元人民币）税收收入。当地时间 3 日，加州立法分析办公室（LAO）发布报告称，这笔收入来自 Anthropic 上个月创下历史纪录的 IPO 所产生的个人所得税。此次 IPO 不仅为加州财政带来 10 亿美元收入，也为纽约市贡献了 6,000 万美元（现汇率约合 4 亿元人民币）税收。这笔意外之财凸显了人工智能热潮对公共财政的提振作用，加州尤为明显。10 亿美元（现汇率约合 66.75 亿元人民币）相当于该州下一个财政年度预计预算赤字 20 亿美元（现汇率约合 133.5 亿元人民币）的一半。该财政年度将于 7 月开始。不过，这笔收入在加州 3,520 亿美元（现汇率约合 2.35 万亿元人民币）的年度预算中所占比例仍不足 0.5%。这也反映出科技行业财富对加州财政收入的巨大影响。加州在很大程度上依赖高收入群体缴纳的税款。当地时间 2 日，LAO 公布的数据显示，若不算上 Anthropic 此次 IPO 带来的税收收入，今年加州科技企业股票薪酬对应的个",
+      "source": "ITHome",
+      "source_authority": 0.75,
+      "date": "2026-12-04",
+      "score": 0.885
+    },
+    {
       "title": "Is the UK government prepared for an AI attack? – podcast",
       "url": "https://www.theguardian.com/politics/audio/2026/dec/03/is-the-uk-government-prepared-for-an-ai-attack-podcast",
       "summary": "Earlier this week, Andy Burnham seemed taken aback by the strength of the threat that AI posed after a cyber-attack on the Department for Work and Pensions. Speaking to MPs at the liaison committee, he said AI was reaching a dangerous tipping point. Now, a further warning has emerged from firms including OpenAI and Anthropic that stronger safeguards are needed urgently to protect our data. Is the UK government behind the curve on AI threats, and what can it do?You can read about senior Labour MP",
@@ -22,17 +44,6 @@
       "source_authority": 0.85,
       "date": "2026-12-03",
       "score": 0.8625
-    },
-    {
-      "title": "DeepSeek 发布开源 AI 风险管控文件：设三道“防线”，或为未来更强模型设开源门槛",
-      "url": "https://www.ithome.com/1/036/622.htm",
-      "summary": "IT之家 12 月 3 日消息，DeepSeek 官网透明度中心显示，DeepSeek 在本月发布了一份名为《DeepSeek AI 系统性风险管理政策摘要》文件。文件提到，随着人工智能技术与创新的快速发展，模型能力大幅跃升。越来越多的研究表明，前沿通用人工智能模型可能已显现出引发系统性后果的风险潜力。此类风险通常被称为系统性风险、前沿风险（以下统称“系统性风险”）。此次发布的政策旨在建立一套系统化、可操作、可演进的风险评估与管理框架，用以识别、衡量和缓解本团队在模型全生命周期中可能面临的上述系统性风险。IT之家注意到，政策聚焦于 DeepSeek 所研发模型因其高影响力双重用途能力而可能产生的系统性风险，同时还制定了三级风险管理标准及相应的模型发布策略。L1 级：在同类基准比较下，模型能力低于当前最强的开源权重模型，允许上线提供服务并公开模型权重。L2 级：模型能力达到或超过最强的开源权重模型，但尚未达到全球前沿水平，发布前必须进行红线分析、实施严格的风险缓解措施，并获得明确批准，开源权重发布还须完成无护栏评测，并考虑分阶段发布。L3 级：模型能力达到或超过全球前沿水平，必须进行红线",
-      "short_summary": "IT之家 12 月 3 日消息，DeepSeek 官网透明度中心显示，DeepSeek 在本月发布了一份名为《DeepS",
-      "detail": "IT之家 12 月 3 日消息，DeepSeek 官网透明度中心显示，DeepSeek 在本月发布了一份名为《DeepSeek AI 系统性风险管理政策摘要》文件。文件提到，随着人工智能技术与创新的快速发展，模型能力大幅跃升。越来越多的研究表明，前沿通用人工智能模型可能已显现出引发系统性后果的风险潜力。此类风险通常被称为系统性风险、前沿风险（以下统称“系统性风险”）。此次发布的政策旨在建立一套系统化、可操作、可演进的风险评估与管理框架，用以识别、衡量和缓解本团队在模型全生命周期中可能面临的上述系统性风险。IT之家注意到，政策聚焦于 DeepSeek 所研发模型因其高影响力双重用途能力而可能产生的系统性风险，同时还制定了三级风险管理标准及相应的模型发布策略。L1 级：在同类基准比较下，模型能力低于当前最强的开源权重模型，允许上线提供服务并公开模型权重。L2 级：模型能力达到或超过最强的开源权重模型，但尚未达到全球前沿水平，发布前必须进行红线分析、实施严格的风险缓解措施，并获得明确批准，开源权重发布还须完成无护栏评测，并考虑分阶段发布。L3 级：模型能力达到或超过全球前沿水平，必须进行红线",
-      "source": "ITHome",
-      "source_authority": 0.75,
-      "date": "2026-12-03",
-      "score": 0.8525
     },
     {
       "title": "Google has a new game-making tool for ‘co-creation’ with AI",
@@ -57,6 +68,28 @@
       "score": 0.8
     },
     {
+      "title": "手绘草图秒变可玩游戏：谷歌推出 AI 游戏创作工具 Pillowfort，打破编程门槛",
+      "url": "https://www.ithome.com/1/036/690.htm",
+      "summary": "IT之家 12 月 4 日消息，谷歌实验室昨日（12 月 3 日）发布实验性游戏创作工具 Pillowfort。这是一款基于网页的游戏创作画布，用户可以输入创意、上传草图，或从既有作品出发，借助人工智能快速搭建可玩的 2D 和 3D 游戏。Pillowfort 由 Gemini 4 模型系列提供支持，重点在于降低游戏开发门槛。谷歌表示，用户无需先完成复杂的环境搭建、编码和素材制作，而可将更多精力放在游戏机制、节奏、美术表现和操作手感上；工具宣称可在几分钟内将初步想法转化为可试玩的作品。IT之家附上相关视频如下：与仅依靠文字提示生成内容的 AI 工具不同，Pillowfort 强调可视化、可操作的共创流程。用户可在编辑界面与试玩界面之间切换，直接在屏幕上圈选、绘制或添加标注，说明希望调整的内容，并结合对话式指令进行修改。这种设计让创作者能够更直观地表达对玩法、界面和交互的意图。谷歌称，Pillowfort 从立项阶段便与专业及独立游戏开发者共同打磨。开发《纪念碑谷》的 ustwo 工作室、plai，以及多位独立开发者和早期测试者已在该平台上制作原创游戏，并协助验证实际创作流程。在作品完成",
+      "short_summary": "IT之家 12 月 4 日消息，谷歌实验室昨日（12 月 3 日）发布实验性游戏创作工具 Pillowfort。这是一款",
+      "detail": "IT之家 12 月 4 日消息，谷歌实验室昨日（12 月 3 日）发布实验性游戏创作工具 Pillowfort。这是一款基于网页的游戏创作画布，用户可以输入创意、上传草图，或从既有作品出发，借助人工智能快速搭建可玩的 2D 和 3D 游戏。Pillowfort 由 Gemini 4 模型系列提供支持，重点在于降低游戏开发门槛。谷歌表示，用户无需先完成复杂的环境搭建、编码和素材制作，而可将更多精力放在游戏机制、节奏、美术表现和操作手感上；工具宣称可在几分钟内将初步想法转化为可试玩的作品。IT之家附上相关视频如下：与仅依靠文字提示生成内容的 AI 工具不同，Pillowfort 强调可视化、可操作的共创流程。用户可在编辑界面与试玩界面之间切换，直接在屏幕上圈选、绘制或添加标注，说明希望调整的内容，并结合对话式指令进行修改。这种设计让创作者能够更直观地表达对玩法、界面和交互的意图。谷歌称，Pillowfort 从立项阶段便与专业及独立游戏开发者共同打磨。开发《纪念碑谷》的 ustwo 工作室、plai，以及多位独立开发者和早期测试者已在该平台上制作原创游戏，并协助验证实际创作流程。在作品完成",
+      "source": "ITHome",
+      "source_authority": 0.75,
+      "date": "2026-12-04",
+      "score": 0.785
+    },
+    {
+      "title": "谷歌最强医疗 AI 模型：MedGemma 2 登场，查漏补缺辅助医生看病",
+      "url": "https://www.ithome.com/1/036/705.htm",
+      "summary": "IT之家 12 月 4 日消息，谷歌昨日（12 月 3 日）发布公告，面向医疗场景推出开源人工智能模型 MedGemma 2，希望成为医院和开发者可灵活定制的“临床助手”，帮助医生更高效地查阅病历、整理信息、核对指南并作出判断。MedGemma 2 基于 Gemma 4 构建，并引入更丰富的临床知识。开发者可基于它打造医疗应用，让医生在诊疗过程中查询电子病历、识别可能遗漏的信息、计算临床评分，并获得带有来源依据的参考建议。IT之家附上相关截图如下：例如，当医生需要了解患者的既往病史时，系统可从授权的电子病历中检索相关内容；面对复杂病情时，它还能引用医学文献或医院护理方案中的原文，方便医生进一步核实。医疗场景对数据安全、本地语言和硬件条件都有较高要求。MedGemma 2 提供两种版本：26B 版本适合部署在医院服务器或本地环境，推理时仅激活 40 亿参数，兼顾性能与成本；E4B 版本则针对手机、平板和笔记本电脑优化，可在诊疗现场完全离线运行。这意味着，医院可以在数据所在的环境中部署模型，减少患者信息外流的风险，也能根据本地临床流程和语言习惯进行调整。该模型可支持开发者构建查阅授权患者病",
+      "short_summary": "IT之家 12 月 4 日消息，谷歌昨日（12 月 3 日）发布公告，面向医疗场景推出开源人工智能模型 MedGemma",
+      "detail": "IT之家 12 月 4 日消息，谷歌昨日（12 月 3 日）发布公告，面向医疗场景推出开源人工智能模型 MedGemma 2，希望成为医院和开发者可灵活定制的“临床助手”，帮助医生更高效地查阅病历、整理信息、核对指南并作出判断。MedGemma 2 基于 Gemma 4 构建，并引入更丰富的临床知识。开发者可基于它打造医疗应用，让医生在诊疗过程中查询电子病历、识别可能遗漏的信息、计算临床评分，并获得带有来源依据的参考建议。IT之家附上相关截图如下：例如，当医生需要了解患者的既往病史时，系统可从授权的电子病历中检索相关内容；面对复杂病情时，它还能引用医学文献或医院护理方案中的原文，方便医生进一步核实。医疗场景对数据安全、本地语言和硬件条件都有较高要求。MedGemma 2 提供两种版本：26B 版本适合部署在医院服务器或本地环境，推理时仅激活 40 亿参数，兼顾性能与成本；E4B 版本则针对手机、平板和笔记本电脑优化，可在诊疗现场完全离线运行。这意味着，医院可以在数据所在的环境中部署模型，减少患者信息外流的风险，也能根据本地临床流程和语言习惯进行调整。该模型可支持开发者构建查阅授权患者病",
+      "source": "ITHome",
+      "source_authority": 0.75,
+      "date": "2026-12-04",
+      "score": 0.7775
+    },
+    {
       "title": "Designing Automotive SoCs For The AI-Defined Vehicle",
       "url": "https://semiengineering.com/designing-automotive-socs-for-the-ai-defined-vehicle/",
       "summary": "Moving beyond traditional CNNs toward bird's-eye-view fusion, transformer architectures, and vision-language-action models.\nThe post Designing Automotive SoCs For The AI-Defined Vehicle appeared first on Semiconductor Engineering.",
@@ -68,17 +101,6 @@
       "score": 0.775
     },
     {
-      "title": "法国总统马克龙：欧洲必须参与 AI 竞争，不能只做中美技术的消费者",
-      "url": "https://www.ithome.com/1/036/638.htm",
-      "summary": "IT之家 12 月 3 日消息，据彭博社报道，法国总统马克龙今日在法国巴黎大皇宫出席第二届 Adopt AI 峰会。他在讲话中表示，为应对中美竞争，欧洲必须打造自己的人工智能。IT之家从原报道获悉，马克龙表示：“欧洲别无选择，必须参与 AI 竞争，因为这关系到我们将如何塑造自己的未来。如果我们不想仅仅成为美国或中国技术方案的消费者，就必须下决心塑造未来，开展创新、创办企业，确保我们采用欧洲自己的 AI 解决方案，并充分利用欧洲本土平台。”“那些迅速采用 AI 的人，将在未来的经济中取得成功，我对此毫不怀疑。毫无疑问，采用的速度和规模是推动我们未来增长的关键因素。”具体行动方面，该峰会宣布了多个合作项目，主要由法国人工智能公司 Mistral AI、ASML、空客、宝马、思爱普、西门子、爱立信和诺基亚八家欧洲科技及工业巨头牵头。合作项目主要涉及算力建设、芯片设计和工业 AI 应用等领域。",
-      "short_summary": "IT之家 12 月 3 日消息，据彭博社报道，法国总统马克龙今日在法国巴黎大皇宫出席第二届 Adopt AI 峰会。他在",
-      "detail": "IT之家 12 月 3 日消息，据彭博社报道，法国总统马克龙今日在法国巴黎大皇宫出席第二届 Adopt AI 峰会。他在讲话中表示，为应对中美竞争，欧洲必须打造自己的人工智能。IT之家从原报道获悉，马克龙表示：“欧洲别无选择，必须参与 AI 竞争，因为这关系到我们将如何塑造自己的未来。如果我们不想仅仅成为美国或中国技术方案的消费者，就必须下决心塑造未来，开展创新、创办企业，确保我们采用欧洲自己的 AI 解决方案，并充分利用欧洲本土平台。”“那些迅速采用 AI 的人，将在未来的经济中取得成功，我对此毫不怀疑。毫无疑问，采用的速度和规模是推动我们未来增长的关键因素。”具体行动方面，该峰会宣布了多个合作项目，主要由法国人工智能公司 Mistral AI、ASML、空客、宝马、思爱普、西门子、爱立信和诺基亚八家欧洲科技及工业巨头牵头。合作项目主要涉及算力建设、芯片设计和工业 AI 应用等领域。",
-      "source": "ITHome",
-      "source_authority": 0.75,
-      "date": "2026-12-03",
-      "score": 0.74
-    },
-    {
       "title": "OpenAI reverses Cursor cutoff after new deal with SpaceX",
       "url": "https://techcrunch.com/2026/12/02/openai-reverses-cursor-cutoff-after-new-deal-with-spacex/",
       "summary": "Despite the long and rocky history of the leaders of these two companies, OpenAI has decided not to ditch Cursor after all.",
@@ -88,28 +110,6 @@
       "source_authority": 0.95,
       "date": "2026-12-03",
       "score": 0.7375
-    },
-    {
-      "title": "英特尔发布 Arc Pro B65 Super 工作站显卡：32GB 显存，最高 2.75GHz",
-      "url": "https://www.ithome.com/1/036/669.htm",
-      "summary": "IT之家 12 月 3 日消息，英特尔宣布推出全新 Arc Pro B65 Super 工作站显卡。该产品在保留标准版 Arc Pro B65 核心配置的基础上，提高了图形频率和功耗上限，以提供更高的图形及 AI 推理性能。英特尔 Arc Pro B65 Super 最高速频率达 2.75GHz，高于标准版 Arc Pro B65 的 2.4GHz；功耗上限（TBP）则从 200W 提升至 260W。核心硬件方面，该显卡配备 20 个 Xe2 核心和 32GB GDDR6 显存，显存带宽最高可达 608GB/s，与标准版 Arc Pro B65 保持一致。英特尔表示，提高图形频率后，Arc Pro B65 Super 的 AI 推理性能最高可达到 Arc Pro B70 的 91%。英特尔数据中心事业部 AI 产品与市场推广副总裁 Anil Nanduri 表示，Arc Pro B65 Super 释放了芯片在工作站使用场景下已有的额外性能，为客户提供性能更高的 32GB 显存显卡，同时允许合作伙伴根据增强后的工作参数，灵活设计供电和散热方案。Arc Pro B65 Super 将通过",
-      "short_summary": "IT之家 12 月 3 日消息，英特尔宣布推出全新 Arc Pro B65 Super 工作站显卡。该产品在保留标准版 ",
-      "detail": "IT之家 12 月 3 日消息，英特尔宣布推出全新 Arc Pro B65 Super 工作站显卡。该产品在保留标准版 Arc Pro B65 核心配置的基础上，提高了图形频率和功耗上限，以提供更高的图形及 AI 推理性能。英特尔 Arc Pro B65 Super 最高速频率达 2.75GHz，高于标准版 Arc Pro B65 的 2.4GHz；功耗上限（TBP）则从 200W 提升至 260W。核心硬件方面，该显卡配备 20 个 Xe2 核心和 32GB GDDR6 显存，显存带宽最高可达 608GB/s，与标准版 Arc Pro B65 保持一致。英特尔表示，提高图形频率后，Arc Pro B65 Super 的 AI 推理性能最高可达到 Arc Pro B70 的 91%。英特尔数据中心事业部 AI 产品与市场推广副总裁 Anil Nanduri 表示，Arc Pro B65 Super 释放了芯片在工作站使用场景下已有的额外性能，为客户提供性能更高的 32GB 显存显卡，同时允许合作伙伴根据增强后的工作参数，灵活设计供电和散热方案。Arc Pro B65 Super 将通过",
-      "source": "ITHome",
-      "source_authority": 0.75,
-      "date": "2026-12-03",
-      "score": 0.7325
-    },
-    {
-      "title": "Medical Chips Move Beyond Monitoring Into AI, Automation, Brain Interfaces",
-      "url": "https://semiengineering.com/medical-chips-move-beyond-monitoring-into-ai-automation-brain-interfaces/",
-      "summary": "Aging populations, healthcare workforce shortages, and the need for continuous monitoring are accelerating medtech research and real-world applications.\nThe post Medical Chips Move Beyond Monitoring Into AI, Automation, Brain Interfaces appeared first on Semiconductor Engineering.",
-      "short_summary": "Aging populations, healthcare workforce shortages, and the n",
-      "detail": "Aging populations, healthcare workforce shortages, and the need for continuous monitoring are accelerating medtech research and real-world applications.\nThe post Medical Chips Move Beyond Monitoring Into AI, Automation, Brain Interfaces appeared first on Semiconductor Engineering.",
-      "source": "SemiEngineering",
-      "source_authority": 0.85,
-      "date": "2026-12-03",
-      "score": 0.73
     }
   ],
   "category2": [
@@ -136,6 +136,17 @@
       "score": 0.74
     },
     {
+      "title": "Backbone One Neo 手机游戏手柄发布：内置索尼 PlayStation Link 技术、对称式 TMR 摇杆，99.99 美元",
+      "url": "https://www.ithome.com/1/036/701.htm",
+      "summary": "IT之家 12 月 4 日消息，Backbone 宣布联合索尼推出全新手机游戏手柄 Backbone One Neo - PlayStation Edition，这也是首款内置 PlayStation Link 技术的第三方设备，支持连接兼容的 PlayStation Link 耳机或耳塞，实现无损无线音频传输，售价为 99.99 美元（IT之家注：现汇率约合 667.4 元人民币）。与此前仅采用 PlayStation 风格按键布局的 Backbone One PlayStation Edition 不同，此次推出的 Backbone One Neo - PlayStation Edition 不仅获得索尼官方授权，还直接集成了 PlayStation 相关技术。新款手柄定位介于 Backbone Pro 和 Backbone One 之间，采用对称式 TMR 摇杆、符合人体工学的握柄设计，并配备两个背部按键。该手柄同时支持 PlayStation Link 功能。借助该技术，Backbone One Neo - PlayStation Edition 可以向兼容的无线耳机传输无损音",
+      "short_summary": "IT之家 12 月 4 日消息，Backbone 宣布联合索尼推出全新手机游戏手柄 Backbone One Neo -",
+      "detail": "IT之家 12 月 4 日消息，Backbone 宣布联合索尼推出全新手机游戏手柄 Backbone One Neo - PlayStation Edition，这也是首款内置 PlayStation Link 技术的第三方设备，支持连接兼容的 PlayStation Link 耳机或耳塞，实现无损无线音频传输，售价为 99.99 美元（IT之家注：现汇率约合 667.4 元人民币）。与此前仅采用 PlayStation 风格按键布局的 Backbone One PlayStation Edition 不同，此次推出的 Backbone One Neo - PlayStation Edition 不仅获得索尼官方授权，还直接集成了 PlayStation 相关技术。新款手柄定位介于 Backbone Pro 和 Backbone One 之间，采用对称式 TMR 摇杆、符合人体工学的握柄设计，并配备两个背部按键。该手柄同时支持 PlayStation Link 功能。借助该技术，Backbone One Neo - PlayStation Edition 可以向兼容的无线耳机传输无损音",
+      "source": "ITHome",
+      "source_authority": 0.75,
+      "date": "2026-12-04",
+      "score": 0.7325
+    },
+    {
       "title": "New Partnership Helps IEEE TryEngineering Summer Institute Expand",
       "url": "https://spectrum.ieee.org/ieee-tryengineering-nslc-partnership",
       "summary": "“I found a new passion in engineering and learned a lot of new things,” said a participant at this year’s IEEE TryEngineering Summer Institutes.Designed for high school students ages 14 to 17, the nine-day residential program at universities combines engineering experience with critical thinking, teamwork, and problem-solving exercises. Working alongside undergraduate mentors and practicing engineers, participants engaged in interactive lab work, industry field trips, and career discussions.The",
@@ -145,6 +156,28 @@
       "source_authority": 0.9,
       "date": "2026-12-04",
       "score": 0.71
+    },
+    {
+      "title": "三星 Galaxy S27 系列手机有望首发，人像视频将迎“电影风格”升级",
+      "url": "https://www.ithome.com/1/036/720.htm",
+      "summary": "IT之家 12 月 4 日消息，科技媒体 SamMobile 昨日（12 月 3 日）发布博文，通过挖掘 One UI 9.5 Beta 测试版相机应用，发现三星正酝酿为人像视频（Portrait Video）模式开发“电影风格”（Cinematic）新功能，未来用户或可用手机更轻松地拍出电影质感画面。该媒体分析 One UI 9.5 Beta 版相机应用代码，发现三星计划将专业视频模式中的 24fps 录制引入人像视频，并支持 1080p 和 4K 分辨率，前置与后置摄像头均可使用。24fps 是电影常用的帧率。配合自动运动模糊，画面中人物移动时的拖影会更柔和，整体观感更接近影视作品。同时，三星还将提供专门的电影色彩预设，用户可在拍摄前通过缩略图、名称和说明预览不同色调，快速选择适合场景的风格。这些效果预计将直接整合进相机处理流程。用户无需进入专业视频模式，也不必在拍摄后进行复杂调色，就能同时获得背景虚化、自然运动模糊和电影色调，从而降低手机视频创作门槛。代码还显示，该功能或与原生 Open Gate 视频录制一同推出，可能率先搭载于 Galaxy S27 系列。不过，具体适配机型，",
+      "short_summary": "IT之家 12 月 4 日消息，科技媒体 SamMobile 昨日（12 月 3 日）发布博文，通过挖掘 One UI ",
+      "detail": "IT之家 12 月 4 日消息，科技媒体 SamMobile 昨日（12 月 3 日）发布博文，通过挖掘 One UI 9.5 Beta 测试版相机应用，发现三星正酝酿为人像视频（Portrait Video）模式开发“电影风格”（Cinematic）新功能，未来用户或可用手机更轻松地拍出电影质感画面。该媒体分析 One UI 9.5 Beta 版相机应用代码，发现三星计划将专业视频模式中的 24fps 录制引入人像视频，并支持 1080p 和 4K 分辨率，前置与后置摄像头均可使用。24fps 是电影常用的帧率。配合自动运动模糊，画面中人物移动时的拖影会更柔和，整体观感更接近影视作品。同时，三星还将提供专门的电影色彩预设，用户可在拍摄前通过缩略图、名称和说明预览不同色调，快速选择适合场景的风格。这些效果预计将直接整合进相机处理流程。用户无需进入专业视频模式，也不必在拍摄后进行复杂调色，就能同时获得背景虚化、自然运动模糊和电影色调，从而降低手机视频创作门槛。代码还显示，该功能或与原生 Open Gate 视频录制一同推出，可能率先搭载于 Galaxy S27 系列。不过，具体适配机型，",
+      "source": "ITHome",
+      "source_authority": 0.75,
+      "date": "2026-12-04",
+      "score": 0.695
+    },
+    {
+      "title": "苹果与 Jon Prosser 就 iOS 26 泄露案件诉讼安排产生分歧，后者提议将审判时间推迟约一年",
+      "url": "https://www.ithome.com/1/036/698.htm",
+      "summary": "IT之家 12 月 4 日消息，苹果与知名爆料人 Jon Prosser 日前共同向法院提交案件进展报告，双方就苹果商业机密诉讼案的证据开示进度及后续审判时间安排存在明显分歧。苹果希望尽快推进案件审理，而 Prosser 则认为自己尚未获得充分的证据开示机会，并提议将审判时间推迟约一年。参考IT之家先前报道，苹果在去年对 Jon Prosser 提起诉讼，指控其在正式发布前通过视频泄露了 iOS 26 系统的相关信息。根据苹果方面的说法，一名名为 Michael Ramacciotti 的男子当时借住在苹果员工 Ethan Lipnik 家中，并趁后者不在时，擅自访问了其用于开发测试的 iPhone。Ramacciotti 据称随后通过 FaceTime 视频通话向 Prosser 展示了多项尚未发布的 iOS 功能，Prosser 对通话内容进行了录制，并以此为基础制作了相关爆料视频。苹果后来以未能妥善保管开发设备为由，解雇了 Lipnik。诉讼提起后的数月间，法院文件显示，Ramacciotti 在很大程度上配合了苹果提出的证据开示要求，而 Prosser 则一直没有正式回应诉状。",
+      "short_summary": "IT之家 12 月 4 日消息，苹果与知名爆料人 Jon Prosser 日前共同向法院提交案件进展报告，双方就苹果商业",
+      "detail": "IT之家 12 月 4 日消息，苹果与知名爆料人 Jon Prosser 日前共同向法院提交案件进展报告，双方就苹果商业机密诉讼案的证据开示进度及后续审判时间安排存在明显分歧。苹果希望尽快推进案件审理，而 Prosser 则认为自己尚未获得充分的证据开示机会，并提议将审判时间推迟约一年。参考IT之家先前报道，苹果在去年对 Jon Prosser 提起诉讼，指控其在正式发布前通过视频泄露了 iOS 26 系统的相关信息。根据苹果方面的说法，一名名为 Michael Ramacciotti 的男子当时借住在苹果员工 Ethan Lipnik 家中，并趁后者不在时，擅自访问了其用于开发测试的 iPhone。Ramacciotti 据称随后通过 FaceTime 视频通话向 Prosser 展示了多项尚未发布的 iOS 功能，Prosser 对通话内容进行了录制，并以此为基础制作了相关爆料视频。苹果后来以未能妥善保管开发设备为由，解雇了 Lipnik。诉讼提起后的数月间，法院文件显示，Ramacciotti 在很大程度上配合了苹果提出的证据开示要求，而 Prosser 则一直没有正式回应诉状。",
+      "source": "ITHome",
+      "source_authority": 0.75,
+      "date": "2026-12-04",
+      "score": 0.695
     },
     {
       "title": "The Peripheral Challenge Of Physical AI",
@@ -169,6 +202,17 @@
       "score": 0.68
     },
     {
+      "title": "Jensen Huang lied to Congress and should be prosecuted, Warren says",
+      "url": "https://techcrunch.com/2026/12/03/jensen-huang-lied-to-congress-and-should-be-prosecuted-warren-says/",
+      "summary": "The Senate Banking Committee's top Democrat said she would talk with colleagues about referring Huang to the Justice Department for possible criminal prosecution.",
+      "short_summary": "The Senate Banking Committee's top Democrat said she would t",
+      "detail": "The Senate Banking Committee's top Democrat said she would talk with colleagues about referring Huang to the Justice Department for possible criminal prosecution.",
+      "source": "TechCrunch",
+      "source_authority": 0.95,
+      "date": "2026-12-04",
+      "score": 0.675
+    },
+    {
       "title": "Meta Ordered to Protect Users From A.I. Scams on Instagram and Facebook",
       "url": "https://www.nytimes.com/2026/12/03/business/meta-instagram-facebook-ai-ads-europe.html",
       "summary": "European Union officials said the tech giant was not properly addressing deceptive ads created by artificial intelligence that could be used “for financial scams.”",
@@ -178,50 +222,6 @@
       "source_authority": 0.9,
       "date": "2026-12-04",
       "score": 0.67
-    },
-    {
-      "title": "Building for two complementary modes of AI work",
-      "url": "https://www.technologyreview.com/2026/12/03/1148908/building-for-two-complementary-modes-of-ai-work/",
-      "summary": "To decide how much authority to grant an AI system, first ask whether having a human in the loop would actually improve the outcome. With Gartner predicting that AI will resolve 80% of common customer service issues by 2029, more companies are weighing where to draw the line between AI assistance and AI autonomy. Consider,…",
-      "short_summary": "To decide how much authority to grant an AI system, first as",
-      "detail": "To decide how much authority to grant an AI system, first ask whether having a human in the loop would actually improve the outcome. With Gartner predicting that AI will resolve 80% of common customer service issues by 2029, more companies are weighing where to draw the line between AI assistance and AI autonomy. Consider,…",
-      "source": "MIT Tech Review",
-      "source_authority": 0.9,
-      "date": "2026-12-03",
-      "score": 0.665
-    },
-    {
-      "title": "The Download: A renewables power couple and encryption alarm bells",
-      "url": "https://www.technologyreview.com/2026/12/03/1150629/the-download-wind-solar-renewables-ai-encryption-fears/",
-      "summary": "This is today’s edition of The Download, our weekday newsletter that provides a daily dose of what’s going on in the world of technology. How renewables can work together for cheaper power —Casey Crownhart A partnership can be a beautiful thing, especially when each member’s strengths complement the other’s. I’m thinking peanut butter and jelly,…",
-      "short_summary": "This is today’s edition of The Download, our weekday newslet",
-      "detail": "This is today’s edition of The Download, our weekday newsletter that provides a daily dose of what’s going on in the world of technology. How renewables can work together for cheaper power —Casey Crownhart A partnership can be a beautiful thing, especially when each member’s strengths complement the other’s. I’m thinking peanut butter and jelly,…",
-      "source": "MIT Tech Review",
-      "source_authority": 0.9,
-      "date": "2026-12-03",
-      "score": 0.665
-    },
-    {
-      "title": "EU accuses Meta of failing to protect users of its sites from scam ads",
-      "url": "https://www.theguardian.com/technology/2026/dec/03/eu-accuses-meta-failing-to-protect-facebook-instagram-users-scam-ads",
-      "summary": "European Commission says Facebook and Instagram owner has left users exposed to ‘risk of severe financial losses’EU authorities have accused the owner of Facebook and Instagram of failing to crack down on scam ads that were said to have left users on its sites exposed to “a risk of severe financial losses”.The European Commission said Meta was in breach of the EU’s Digital Services Act (DSA) over alleged failings to protect users from scammers. Continue reading...",
-      "short_summary": "European Commission says Facebook and Instagram owner has le",
-      "detail": "European Commission says Facebook and Instagram owner has left users exposed to ‘risk of severe financial losses’EU authorities have accused the owner of Facebook and Instagram of failing to crack down on scam ads that were said to have left users on its sites exposed to “a risk of severe financial losses”.The European Commission said Meta was in breach of the EU’s Digital Services Act (DSA) over alleged failings to protect users from scammers. Continue reading...",
-      "source": "The Guardian",
-      "source_authority": 0.85,
-      "date": "2026-12-03",
-      "score": 0.66
-    },
-    {
-      "title": "AI boom in Europe could create as much annual pollution as Belgium",
-      "url": "https://www.theguardian.com/world/2026/dec/03/ai-datacentres-europe-annual-pollution",
-      "summary": "Large-scale investigation finds planned datacentres would produce extra 116m tonnes of pollution a yearEurope’s planned AI boom could pollute the atmosphere with as much planet-heating gas each year as the annual emissions of Belgium, an investigation has found.Carbon pollution from datacentres could increase eightfold if developers realise plans to build almost 800 chip-filled facilities, a first-of-its-kind analysis shows, with an increase in energy demand pumping out an extra 116m tonnes of p",
-      "short_summary": "Large-scale investigation finds planned datacentres would pr",
-      "detail": "Large-scale investigation finds planned datacentres would produce extra 116m tonnes of pollution a yearEurope’s planned AI boom could pollute the atmosphere with as much planet-heating gas each year as the annual emissions of Belgium, an investigation has found.Carbon pollution from datacentres could increase eightfold if developers realise plans to build almost 800 chip-filled facilities, a first-of-its-kind analysis shows, with an increase in energy demand pumping out an extra 116m tonnes of p",
-      "source": "The Guardian",
-      "source_authority": 0.85,
-      "date": "2026-12-03",
-      "score": 0.66
     }
   ],
   "category3": [
@@ -248,17 +248,6 @@
       "score": 0.8525
     },
     {
-      "title": "US lawmakers say Nvidia’s top lawyer ‘absolutely’ contradicted Huang in closed-door testimony",
-      "url": "https://www.theguardian.com/technology/2026/dec/02/nvidia-tim-teter-jenson-huang",
-      "summary": "Tim Teter reportedly was forthright with answers that at times differed from Jensen Huang’s testimony a day earlierUS lawmakers said on Wednesday that Nvidia’s top lawyer, ⁠Tim Teter, was forthright ⁠in ​answering their questions and at some points contradicted his boss Jensen Huang’s answers from a day earlier. Teter appeared in a closed-door hearing about how Nvidia’s coveted ⁠AI chips ended up in China.Brian Mast, a Republican congressman from Florida and chair of the House foreign affairs co",
-      "short_summary": "Tim Teter reportedly was forthright with answers that at tim",
-      "detail": "Tim Teter reportedly was forthright with answers that at times differed from Jensen Huang’s testimony a day earlierUS lawmakers said on Wednesday that Nvidia’s top lawyer, ⁠Tim Teter, was forthright ⁠in ​answering their questions and at some points contradicted his boss Jensen Huang’s answers from a day earlier. Teter appeared in a closed-door hearing about how Nvidia’s coveted ⁠AI chips ended up in China.Brian Mast, a Republican congressman from Florida and chair of the House foreign affairs co",
-      "source": "The Guardian",
-      "source_authority": 0.85,
-      "date": "2026-12-03",
-      "score": 0.8475
-    },
-    {
       "title": "The most important indicator in AI hasn’t turned red yet",
       "url": "https://techcrunch.com/2026/12/03/the-most-important-indicator-in-ai-hasnt-turned-red-yet/",
       "summary": "Closely watched GPU rental prices are holding steady as the compute market assesses the state of Nvidia.",
@@ -268,6 +257,28 @@
       "source_authority": 0.95,
       "date": "2026-12-04",
       "score": 0.82
+    },
+    {
+      "title": "多人撤离射击游戏《ARC Raiders》加入微软 XGP 订阅服务：XGPP / XGPU / PC Game Pass 会员可免费游玩",
+      "url": "https://www.ithome.com/1/036/704.htm",
+      "summary": "IT之家 12 月 4 日消息，开发商 Embark Studios 宣布旗下多人撤离射击游戏《ARC Raiders》已加入 XBOX Game Pass 和 PC Game Pass 订阅服务，订阅了 XBOX Game Pass Ultimate、XBOX Game Pass Premium 以及 PC Game Pass 的用户现已可以免费游玩本作，无需额外购买。值得注意的是，此前几天公布的 2026 年 12 月 Game Pass 新增游戏名单中，并未出现《ARC Raiders》的身影。公开信息显示，《ARC Raiders》于 2025 年 10 月正式推出，并在当年年底迅速走红，尤其是在 Steam 平台收获了大量玩家。游戏上线初期的同时在线人数一度达到约 50 万，跻身 Steam 同时在线玩家数超过 10 万的热门游戏行列。本作是一款融合 PvP 和 PvE 元素的多人撤离射击游戏，玩家需要探索一片被致命机械敌人控制的地表世界。玩家可以独自行动，也可以组成最多 3 人的小队，从地下聚居地 Speranza 出发，搜集物资，并在探索过程中对抗机械敌人和其他玩家。成功",
+      "short_summary": "IT之家 12 月 4 日消息，开发商 Embark Studios 宣布旗下多人撤离射击游戏《ARC Raiders》",
+      "detail": "IT之家 12 月 4 日消息，开发商 Embark Studios 宣布旗下多人撤离射击游戏《ARC Raiders》已加入 XBOX Game Pass 和 PC Game Pass 订阅服务，订阅了 XBOX Game Pass Ultimate、XBOX Game Pass Premium 以及 PC Game Pass 的用户现已可以免费游玩本作，无需额外购买。值得注意的是，此前几天公布的 2026 年 12 月 Game Pass 新增游戏名单中，并未出现《ARC Raiders》的身影。公开信息显示，《ARC Raiders》于 2025 年 10 月正式推出，并在当年年底迅速走红，尤其是在 Steam 平台收获了大量玩家。游戏上线初期的同时在线人数一度达到约 50 万，跻身 Steam 同时在线玩家数超过 10 万的热门游戏行列。本作是一款融合 PvP 和 PvE 元素的多人撤离射击游戏，玩家需要探索一片被致命机械敌人控制的地表世界。玩家可以独自行动，也可以组成最多 3 人的小队，从地下聚居地 Speranza 出发，搜集物资，并在探索过程中对抗机械敌人和其他玩家。成功",
+      "source": "ITHome",
+      "source_authority": 0.75,
+      "date": "2026-12-04",
+      "score": 0.785
+    },
+    {
+      "title": "Silicon Valley, is this your king?",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1050049/jensen-huang-disastrous-performance-congress",
+      "summary": "You know, I was told by a lot of AI-boosters that Jensen Huang was an indispensable genius, that Nvidia - no, the entire AI industry - couldn't possibly do without him, that he was ferociously competent and had negotiated supply chain deals no one else possibly could. And what I saw in the Senate Banking […]",
+      "short_summary": "You know, I was told by a lot of AI-boosters that Jensen Hua",
+      "detail": "You know, I was told by a lot of AI-boosters that Jensen Huang was an indispensable genius, that Nvidia - no, the entire AI industry - couldn't possibly do without him, that he was ferociously competent and had negotiated supply chain deals no one else possibly could. And what I saw in the Senate Banking […]",
+      "source": "The Verge",
+      "source_authority": 0.9,
+      "date": "2026-12-04",
+      "score": 0.7725
     },
     {
       "title": "Arm CEO ‘negotiates hundreds of millions in pay’ after rejecting Nvidia approach",
@@ -281,6 +292,39 @@
       "score": 0.7675
     },
     {
+      "title": "Nvidia CEO Jensen Huang’s credibility takes a beating in the Senate",
+      "url": "https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huangs-credibility-takes-a-beating-in-the-senate/",
+      "summary": "Senators from both parties challenged Nvidia CEO Jensen Huang’s credibility, pressing him on chip smuggling to China, his relationship with Trump, and his affair with a former Megaspeed executive.",
+      "short_summary": "Senators from both parties challenged Nvidia CEO Jensen Huan",
+      "detail": "Senators from both parties challenged Nvidia CEO Jensen Huang’s credibility, pressing him on chip smuggling to China, his relationship with Trump, and his affair with a former Megaspeed executive.",
+      "source": "TechCrunch",
+      "source_authority": 0.95,
+      "date": "2026-12-04",
+      "score": 0.765
+    },
+    {
+      "title": "彭博社：黄仁勋丑闻冲击英伟达，员工财富缩水士气受挫",
+      "url": "https://www.ithome.com/1/036/713.htm",
+      "summary": "IT之家 12 月 4 日消息，彭博社今天（12 月 4 日）发布博文，报道称受首席执行官黄仁勋个人丑闻、监管审查持续发酵影响，部分英伟达员工开始担心个人资产受损，士气明显受挫。博文指出英伟达股价较历史高点已下跌超过三成，对于长期依赖股权激励、将公司股票视为重要财富组成部分的员工而言，这一轮下跌不仅意味着账面资产缩水，也削弱了他们对公司前景和自身职业回报的信心。知情人士透露，一些英伟达员工正为个人财富缩水感到惋惜。由于许多员工持有公司股票或股权激励，股价持续走低直接影响了他们的账面财富。有员工表示，这是自己首次在工作日关注公司股价，市场波动已开始影响日常情绪。知情人士称，部分员工将这场危机形容为一次“创伤性灾难”。他们一方面担忧股价继续下探会进一步侵蚀个人财富，另一方面也在观察公司能否尽快平息外部争议、恢复管理层公信力。尽管目前尚未出现生产力明显下滑的迹象，但焦虑情绪已在内部蔓延。IT之家此前报道，英伟达管理层为防止核心人才流失，已采取紧急留人措施，向部分员工发放一次性限制性股票单位，并规定两年后即可归属，期限明显短于常规股权激励计划。公司还将原定于二〇二七年三月发放的股权奖励提前至今",
+      "short_summary": "IT之家 12 月 4 日消息，彭博社今天（12 月 4 日）发布博文，报道称受首席执行官黄仁勋个人丑闻、监管审查持续发",
+      "detail": "IT之家 12 月 4 日消息，彭博社今天（12 月 4 日）发布博文，报道称受首席执行官黄仁勋个人丑闻、监管审查持续发酵影响，部分英伟达员工开始担心个人资产受损，士气明显受挫。博文指出英伟达股价较历史高点已下跌超过三成，对于长期依赖股权激励、将公司股票视为重要财富组成部分的员工而言，这一轮下跌不仅意味着账面资产缩水，也削弱了他们对公司前景和自身职业回报的信心。知情人士透露，一些英伟达员工正为个人财富缩水感到惋惜。由于许多员工持有公司股票或股权激励，股价持续走低直接影响了他们的账面财富。有员工表示，这是自己首次在工作日关注公司股价，市场波动已开始影响日常情绪。知情人士称，部分员工将这场危机形容为一次“创伤性灾难”。他们一方面担忧股价继续下探会进一步侵蚀个人财富，另一方面也在观察公司能否尽快平息外部争议、恢复管理层公信力。尽管目前尚未出现生产力明显下滑的迹象，但焦虑情绪已在内部蔓延。IT之家此前报道，英伟达管理层为防止核心人才流失，已采取紧急留人措施，向部分员工发放一次性限制性股票单位，并规定两年后即可归属，期限明显短于常规股权激励计划。公司还将原定于二〇二七年三月发放的股权奖励提前至今",
+      "source": "ITHome",
+      "source_authority": 0.75,
+      "date": "2026-12-04",
+      "score": 0.7575
+    },
+    {
+      "title": "英伟达黄仁勋听证会手写笔记曝光：严重错误、吸取痛苦教训、更加谨慎",
+      "url": "https://www.ithome.com/1/036/710.htm",
+      "summary": "IT之家 12 月 4 日消息，科技媒体 Business Insider 今天（12 月 4 日）发布博文，报道称在出席国会听证会期间，英伟达首席执行官黄仁勋在开场白打印稿末尾用蓝笔写下了“严重错误”、“吸取深刻而痛苦的教训”、“更加谨慎”等字样。IT之家附上相关截图如下：黄仁勋于美国东部时间 2026 年 12 月 3 日上午 10:00（北京时间 12 月 3 日 23:00）出席美国参议院银行委员会的公开听证会，整场听证会持续 3 个多小时。两党议员围绕黄仁勋的婚外情、英伟达的商业往来以及相关国家安全风险等问题展开密集追问。黄仁勋表示，英伟达已从三十多年前的游戏芯片公司，发展为身处地缘政治中心、市值数万亿美元的重要企业。他承认，自己“本应更加谨慎”，并表示已提升首席安全官职权，让其直接向自己汇报。",
+      "short_summary": "IT之家 12 月 4 日消息，科技媒体 Business Insider 今天（12 月 4 日）发布博文，报道称在出",
+      "detail": "IT之家 12 月 4 日消息，科技媒体 Business Insider 今天（12 月 4 日）发布博文，报道称在出席国会听证会期间，英伟达首席执行官黄仁勋在开场白打印稿末尾用蓝笔写下了“严重错误”、“吸取深刻而痛苦的教训”、“更加谨慎”等字样。IT之家附上相关截图如下：黄仁勋于美国东部时间 2026 年 12 月 3 日上午 10:00（北京时间 12 月 3 日 23:00）出席美国参议院银行委员会的公开听证会，整场听证会持续 3 个多小时。两党议员围绕黄仁勋的婚外情、英伟达的商业往来以及相关国家安全风险等问题展开密集追问。黄仁勋表示，英伟达已从三十多年前的游戏芯片公司，发展为身处地缘政治中心、市值数万亿美元的重要企业。他承认，自己“本应更加谨慎”，并表示已提升首席安全官职权，让其直接向自己汇报。",
+      "source": "ITHome",
+      "source_authority": 0.75,
+      "date": "2026-12-04",
+      "score": 0.7575
+    },
+    {
       "title": "Senators Rebuke Nvidia CEO Jensen Huang in Combative 3-Hour Hearing",
       "url": "https://www.nytimes.com/2026/12/03/technology/jensen-huang-nvidia-senate-hearing.html",
       "summary": "In his first public accounting for revelations of an affair with a woman who has been linked to Chinese intelligence, Jensen Huang repeatedly stumbled under withering questioning.",
@@ -290,53 +334,20 @@
       "source_authority": 0.9,
       "date": "2026-12-04",
       "score": 0.7525
-    },
-    {
-      "title": "Nvidia CEO Jensen Huang blamed supply chain ‘leakages’ for chip smuggling",
-      "url": "https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huang-blamed-supply-chain-leakages-for-chip-smuggling/",
-      "summary": "Nvidia CEO Jensen Huang testified in a Senate hearing Thursday that it couldn't reliably track its chips if its customers sold them.",
-      "short_summary": "Nvidia CEO Jensen Huang testified in a Senate hearing Thursd",
-      "detail": "Nvidia CEO Jensen Huang testified in a Senate hearing Thursday that it couldn't reliably track its chips if its customers sold them.",
-      "source": "TechCrunch",
-      "source_authority": 0.95,
-      "date": "2026-12-04",
-      "score": 0.745
-    },
-    {
-      "title": "How the Nvidia Spy Scandal Revealed the A.I. Arms Race of Our Time",
-      "url": "https://www.nytimes.com/2026/12/03/us/politics/nvidia-china-ai-huang.html",
-      "summary": "The debate over how to balance national security, innovation and business opportunity has taken on new urgency as the United States tries to protect its narrow lead over China in artificial intelligence.",
-      "short_summary": "The debate over how to balance national security, innovation",
-      "detail": "The debate over how to balance national security, innovation and business opportunity has taken on new urgency as the United States tries to protect its narrow lead over China in artificial intelligence.",
-      "source": "NYT",
-      "source_authority": 0.9,
-      "date": "2026-12-04",
-      "score": 0.735
-    },
-    {
-      "title": "Verifying UCIe.mem: A Scalable Framework For Chiplet-Based Compute And Memory Systems",
-      "url": "https://semiengineering.com/verifying-ucie-mem-a-scalable-framework-for-chiplet-based-compute-and-memory-systems/",
-      "summary": "A flexible verification framework that accommodates different levels of UCIe.mem integration.\nThe post Verifying UCIe.mem: A Scalable Framework For Chiplet-Based Compute And Memory Systems appeared first on Semiconductor Engineering.",
-      "short_summary": "A flexible verification framework that accommodates differen",
-      "detail": "A flexible verification framework that accommodates different levels of UCIe.mem integration.\nThe post Verifying UCIe.mem: A Scalable Framework For Chiplet-Based Compute And Memory Systems appeared first on Semiconductor Engineering.",
-      "source": "SemiEngineering",
-      "source_authority": 0.85,
-      "date": "2026-12-03",
-      "score": 0.73
-    },
-    {
-      "title": "苹果下架 19 款冒充 Meta 广告管理工具的恶意应用，可盗窃用户 Facebook 账号凭据",
-      "url": "https://www.ithome.com/1/036/680.htm",
-      "summary": "IT之家 12 月 4 日消息，据外媒 BleepingComputer 报道，苹果已从 App Store 下架 19 款冒充 Meta 广告管理工具的恶意应用，这些应用伪装成 Meta 官方广告管理工具，试图窃取用户的 Facebook 账号登录凭据及会话信息。外媒指出，其中两款名为 AdCampaign Analytics 和 Ads Manager Marketing Suite 的应用，甚至曾以付费搜索广告的形式出现在 App Store 搜索结果中，排名一度高于 Meta 官方应用，持续时间超过一天。公开信息显示，Meta 官方 Ads Manager 是一款用于创建、投放和追踪 Facebook、Instagram 付费广告的工具，主要面向企业和广告代理商，帮助其管理营销活动并分析广告效果。而相应恶意应用在 App Store 中使用了类似普通商业工具的介绍页面以通过苹果审核，用户启动应用后，界面便会切换为带有 Meta 品牌标识的 Facebook 登录页面，如果用户在这些应用中输入了自己的登陆凭据，那么信息便会被发送至黑客处。研究人员还发现，这些恶意应用会根据设备网络",
-      "short_summary": "IT之家 12 月 4 日消息，据外媒 BleepingComputer 报道，苹果已从 App Store 下架 19",
-      "detail": "IT之家 12 月 4 日消息，据外媒 BleepingComputer 报道，苹果已从 App Store 下架 19 款冒充 Meta 广告管理工具的恶意应用，这些应用伪装成 Meta 官方广告管理工具，试图窃取用户的 Facebook 账号登录凭据及会话信息。外媒指出，其中两款名为 AdCampaign Analytics 和 Ads Manager Marketing Suite 的应用，甚至曾以付费搜索广告的形式出现在 App Store 搜索结果中，排名一度高于 Meta 官方应用，持续时间超过一天。公开信息显示，Meta 官方 Ads Manager 是一款用于创建、投放和追踪 Facebook、Instagram 付费广告的工具，主要面向企业和广告代理商，帮助其管理营销活动并分析广告效果。而相应恶意应用在 App Store 中使用了类似普通商业工具的介绍页面以通过苹果审核，用户启动应用后，界面便会切换为带有 Meta 品牌标识的 Facebook 登录页面，如果用户在这些应用中输入了自己的登陆凭据，那么信息便会被发送至黑客处。研究人员还发现，这些恶意应用会根据设备网络",
-      "source": "ITHome",
-      "source_authority": 0.75,
-      "date": "2026-12-04",
-      "score": 0.695
     }
   ],
   "category4": [
+    {
+      "title": "U.S. Air Force to test Agility’s Digit humanoid in aircraft inspections",
+      "url": "https://www.therobotreport.com/u-s-air-force-to-test-agilitys-digit-humanoid-in-aircraft-inspections/",
+      "summary": "Agility's Digit humanoid will be handling detailed, hands-on work to complement Asylon Robotics’ existing platforms.\nThe post U.S. Air Force to test Agility’s Digit humanoid in aircraft inspections appeared first on The Robot Report.",
+      "short_summary": "Agility's Digit humanoid will be handling detailed, hands-on",
+      "detail": "Agility's Digit humanoid will be handling detailed, hands-on work to complement Asylon Robotics’ existing platforms.\nThe post U.S. Air Force to test Agility’s Digit humanoid in aircraft inspections appeared first on The Robot Report.",
+      "source": "The Robot Report",
+      "source_authority": 0.85,
+      "date": "2026-12-04",
+      "score": 0.82
+    },
     {
       "title": "e-con Systems launches the Darsi Ultra edge AI compute platform",
       "url": "https://www.therobotreport.com/e-con-systems-launches-the-darsi-ultra-edge-ai-compute-platform/",
@@ -358,17 +369,6 @@
       "source_authority": 0.85,
       "date": "2026-12-03",
       "score": 0.75
-    },
-    {
-      "title": "微信安卓版 8.0.81 最新官方内测版下载发布",
-      "url": "https://www.ithome.com/1/036/647.htm",
-      "summary": "IT之家 12 月 3 日消息，微信安卓平台迎来了 8.0.81 测试版更新，本次更新安装包文件详细信息如下：     微信安卓内测版 8.0.81 (ARM64) 安装包     文件大小   282.42 MB     更新时间   2026-12-03 22:21     MD5   1f3163e891bd2c3ed09ab5069bc20892     目标 API   34     最低支持   24 (Android 7.0)      官方更新日志为：优化了一些已知问题.   大家在IT之家微信号回复“微信”两字，即可获取当前最新官方内部版微信下载。 本文由机器人发布，IT之家稍后将为大家带来具体更新内容。如果你发现了日志中未提及的更新点，欢迎发在评论区供大家参考~[微笑]",
-      "short_summary": "IT之家 12 月 3 日消息，微信安卓平台迎来了 8.0.81 测试版更新，本次更新安装包文件详细信息如下：     ",
-      "detail": "IT之家 12 月 3 日消息，微信安卓平台迎来了 8.0.81 测试版更新，本次更新安装包文件详细信息如下：     微信安卓内测版 8.0.81 (ARM64) 安装包     文件大小   282.42 MB     更新时间   2026-12-03 22:21     MD5   1f3163e891bd2c3ed09ab5069bc20892     目标 API   34     最低支持   24 (Android 7.0)      官方更新日志为：优化了一些已知问题.   大家在IT之家微信号回复“微信”两字，即可获取当前最新官方内部版微信下载。 本文由机器人发布，IT之家稍后将为大家带来具体更新内容。如果你发现了日志中未提及的更新点，欢迎发在评论区供大家参考~[微笑]",
-      "source": "ITHome",
-      "source_authority": 0.75,
-      "date": "2026-12-03",
-      "score": 0.74
     },
     {
       "title": "China seeks to regulate relationships between humans and robots",
