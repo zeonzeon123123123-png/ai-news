@@ -2,15 +2,15 @@
   "date": "2026-12-04",
   "category1": [
     {
-      "title": "Anthropic, OpenAI, and others push for urgent upgrade to advanced encryption",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1049263/cisa-anthropic-openai-cryptographic-security-statement",
-      "summary": "An alliance of major US tech giants is calling for organizations to swiftly adopt advanced encryption standards across their systems, backing US government ‌guidance for bolstering protections in light of evolving threats posed by AI. The joint statement - issued by Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI, and Oracle - follows a warning from […]",
-      "short_summary": "An alliance of major US tech giants is calling for organizat",
-      "detail": "An alliance of major US tech giants is calling for organizations to swiftly adopt advanced encryption standards across their systems, backing US government ‌guidance for bolstering protections in light of evolving threats posed by AI. The joint statement - issued by Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI, and Oracle - follows a warning from […]",
-      "source": "The Verge",
-      "source_authority": 0.9,
-      "date": "2026-12-03",
-      "score": 0.93
+      "title": "Chip Industry Week In Review",
+      "url": "https://semiengineering.com/chip-industry-week-in-review-166/",
+      "summary": "Mr. Nvidia goes to Washington; high-NA EUV advances; fab and materials capacity expansions; new AI inference architectures; optical interconnects; training small language models for analog design; MATCH Act opposition; PQC research; WSTS forecasts record chip market growth.\nThe post Chip Industry Week In Review appeared first on Semiconductor Engineering.",
+      "short_summary": "Mr. Nvidia goes to Washington; high-NA EUV advances; fab and",
+      "detail": "Mr. Nvidia goes to Washington; high-NA EUV advances; fab and materials capacity expansions; new AI inference architectures; optical interconnects; training small language models for analog design; MATCH Act opposition; PQC research; WSTS forecasts record chip market growth.\nThe post Chip Industry Week In Review appeared first on Semiconductor Engineering.",
+      "source": "SemiEngineering",
+      "source_authority": 0.85,
+      "date": "2026-12-04",
+      "score": 0.9175
     },
     {
       "title": "科技爱好者周刊（第 422 期）：Anthropic 员工如何看待 AI",
@@ -24,15 +24,15 @@
       "score": 0.8925
     },
     {
-      "title": "Anthropic 上市为加州带来 10 亿美元税收收入，相当于该州下一财年预算赤字一半",
-      "url": "https://www.ithome.com/1/036/699.htm",
-      "summary": "IT之家 12 月 4 日消息，据彭博社报道，Anthropic 上市为加州带来 10 亿美元（IT之家注：现汇率约合 66.75 亿元人民币）税收收入。当地时间 3 日，加州立法分析办公室（LAO）发布报告称，这笔收入来自 Anthropic 上个月创下历史纪录的 IPO 所产生的个人所得税。此次 IPO 不仅为加州财政带来 10 亿美元收入，也为纽约市贡献了 6,000 万美元（现汇率约合 4 亿元人民币）税收。这笔意外之财凸显了人工智能热潮对公共财政的提振作用，加州尤为明显。10 亿美元（现汇率约合 66.75 亿元人民币）相当于该州下一个财政年度预计预算赤字 20 亿美元（现汇率约合 133.5 亿元人民币）的一半。该财政年度将于 7 月开始。不过，这笔收入在加州 3,520 亿美元（现汇率约合 2.35 万亿元人民币）的年度预算中所占比例仍不足 0.5%。这也反映出科技行业财富对加州财政收入的巨大影响。加州在很大程度上依赖高收入群体缴纳的税款。当地时间 2 日，LAO 公布的数据显示，若不算上 Anthropic 此次 IPO 带来的税收收入，今年加州科技企业股票薪酬对应的个",
-      "short_summary": "IT之家 12 月 4 日消息，据彭博社报道，Anthropic 上市为加州带来 10 亿美元（IT之家注：现汇率约合 ",
-      "detail": "IT之家 12 月 4 日消息，据彭博社报道，Anthropic 上市为加州带来 10 亿美元（IT之家注：现汇率约合 66.75 亿元人民币）税收收入。当地时间 3 日，加州立法分析办公室（LAO）发布报告称，这笔收入来自 Anthropic 上个月创下历史纪录的 IPO 所产生的个人所得税。此次 IPO 不仅为加州财政带来 10 亿美元收入，也为纽约市贡献了 6,000 万美元（现汇率约合 4 亿元人民币）税收。这笔意外之财凸显了人工智能热潮对公共财政的提振作用，加州尤为明显。10 亿美元（现汇率约合 66.75 亿元人民币）相当于该州下一个财政年度预计预算赤字 20 亿美元（现汇率约合 133.5 亿元人民币）的一半。该财政年度将于 7 月开始。不过，这笔收入在加州 3,520 亿美元（现汇率约合 2.35 万亿元人民币）的年度预算中所占比例仍不足 0.5%。这也反映出科技行业财富对加州财政收入的巨大影响。加州在很大程度上依赖高收入群体缴纳的税款。当地时间 2 日，LAO 公布的数据显示，若不算上 Anthropic 此次 IPO 带来的税收收入，今年加州科技企业股票薪酬对应的个",
+      "title": "谷歌搜索引擎接入 Gemini 4 Neon，AI Mode 可手动切换模型",
+      "url": "https://www.ithome.com/1/037/259.htm",
+      "summary": "IT之家 12 月 4 日消息，谷歌今日宣布，Gemini 4 Neon 模型开始向全球 Google AI Pro 和 Ultra 订阅用户开放，并正式接入谷歌搜索引擎中的 AI Mode（AI 模式）。IT之家注：符合条件的用户可以在 AI Mode 的模型选择菜单中手动切换至 Gemini 4 Neon，用于处理更复杂、需要多步骤推理的问题。谷歌表示，Gemini 4 Neon 能够为复杂问题提供快速响应，尤其适合需要理解细微语境、进行多步骤分析的查询。此次更新将该模型的使用场景从 Gemini 应用和开发者平台进一步扩展至谷歌搜索。据谷歌此前于 11 月 18 日发布的官方介绍，Gemini 4 Neon 定位于复杂编程、分析推理和企业级工作流程，在推理深度与执行效率之间寻求平衡。Gemini 4 系列中，Carbon 侧重处理复杂的长周期任务，Hydrogen 侧重快速执行日常任务，Neon 则主要面向需要较强推理能力、同时注重响应速度的工作场景。谷歌此前公布的资料显示，Gemini 4 Neon 支持 100 万 Token 上下文窗口，并提供低、中、高和超高四档思考级别。",
+      "short_summary": "IT之家 12 月 4 日消息，谷歌今日宣布，Gemini 4 Neon 模型开始向全球 Google AI Pro 和",
+      "detail": "IT之家 12 月 4 日消息，谷歌今日宣布，Gemini 4 Neon 模型开始向全球 Google AI Pro 和 Ultra 订阅用户开放，并正式接入谷歌搜索引擎中的 AI Mode（AI 模式）。IT之家注：符合条件的用户可以在 AI Mode 的模型选择菜单中手动切换至 Gemini 4 Neon，用于处理更复杂、需要多步骤推理的问题。谷歌表示，Gemini 4 Neon 能够为复杂问题提供快速响应，尤其适合需要理解细微语境、进行多步骤分析的查询。此次更新将该模型的使用场景从 Gemini 应用和开发者平台进一步扩展至谷歌搜索。据谷歌此前于 11 月 18 日发布的官方介绍，Gemini 4 Neon 定位于复杂编程、分析推理和企业级工作流程，在推理深度与执行效率之间寻求平衡。Gemini 4 系列中，Carbon 侧重处理复杂的长周期任务，Hydrogen 侧重快速执行日常任务，Neon 则主要面向需要较强推理能力、同时注重响应速度的工作场景。谷歌此前公布的资料显示，Gemini 4 Neon 支持 100 万 Token 上下文窗口，并提供低、中、高和超高四档思考级别。",
       "source": "ITHome",
       "source_authority": 0.75,
       "date": "2026-12-04",
-      "score": 0.885
+      "score": 0.8675
     },
     {
       "title": "Is the UK government prepared for an AI attack? – podcast",
@@ -68,51 +68,73 @@
       "score": 0.8
     },
     {
-      "title": "手绘草图秒变可玩游戏：谷歌推出 AI 游戏创作工具 Pillowfort，打破编程门槛",
-      "url": "https://www.ithome.com/1/036/690.htm",
-      "summary": "IT之家 12 月 4 日消息，谷歌实验室昨日（12 月 3 日）发布实验性游戏创作工具 Pillowfort。这是一款基于网页的游戏创作画布，用户可以输入创意、上传草图，或从既有作品出发，借助人工智能快速搭建可玩的 2D 和 3D 游戏。Pillowfort 由 Gemini 4 模型系列提供支持，重点在于降低游戏开发门槛。谷歌表示，用户无需先完成复杂的环境搭建、编码和素材制作，而可将更多精力放在游戏机制、节奏、美术表现和操作手感上；工具宣称可在几分钟内将初步想法转化为可试玩的作品。IT之家附上相关视频如下：与仅依靠文字提示生成内容的 AI 工具不同，Pillowfort 强调可视化、可操作的共创流程。用户可在编辑界面与试玩界面之间切换，直接在屏幕上圈选、绘制或添加标注，说明希望调整的内容，并结合对话式指令进行修改。这种设计让创作者能够更直观地表达对玩法、界面和交互的意图。谷歌称，Pillowfort 从立项阶段便与专业及独立游戏开发者共同打磨。开发《纪念碑谷》的 ustwo 工作室、plai，以及多位独立开发者和早期测试者已在该平台上制作原创游戏，并协助验证实际创作流程。在作品完成",
-      "short_summary": "IT之家 12 月 4 日消息，谷歌实验室昨日（12 月 3 日）发布实验性游戏创作工具 Pillowfort。这是一款",
-      "detail": "IT之家 12 月 4 日消息，谷歌实验室昨日（12 月 3 日）发布实验性游戏创作工具 Pillowfort。这是一款基于网页的游戏创作画布，用户可以输入创意、上传草图，或从既有作品出发，借助人工智能快速搭建可玩的 2D 和 3D 游戏。Pillowfort 由 Gemini 4 模型系列提供支持，重点在于降低游戏开发门槛。谷歌表示，用户无需先完成复杂的环境搭建、编码和素材制作，而可将更多精力放在游戏机制、节奏、美术表现和操作手感上；工具宣称可在几分钟内将初步想法转化为可试玩的作品。IT之家附上相关视频如下：与仅依靠文字提示生成内容的 AI 工具不同，Pillowfort 强调可视化、可操作的共创流程。用户可在编辑界面与试玩界面之间切换，直接在屏幕上圈选、绘制或添加标注，说明希望调整的内容，并结合对话式指令进行修改。这种设计让创作者能够更直观地表达对玩法、界面和交互的意图。谷歌称，Pillowfort 从立项阶段便与专业及独立游戏开发者共同打磨。开发《纪念碑谷》的 ustwo 工作室、plai，以及多位独立开发者和早期测试者已在该平台上制作原创游戏，并协助验证实际创作流程。在作品完成",
+      "title": "LinkedIn still has a ton of AI posts",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1049640/linkedin-ai-generated-posts-increase",
+      "summary": "The AI content detection company GPTZero says its results show the percentage of LinkedIn posts it detected as written entirely with AI jumped from about 30 percent in March to 42 percent in July, reports Bloomberg. That's despite a policy announced in May to limit the visibility of AI slop posts, comments, and responses on […]",
+      "short_summary": "The AI content detection company GPTZero says its results sh",
+      "detail": "The AI content detection company GPTZero says its results show the percentage of LinkedIn posts it detected as written entirely with AI jumped from about 30 percent in March to 42 percent in July, reports Bloomberg. That's despite a policy announced in May to limit the visibility of AI slop posts, comments, and responses on […]",
+      "source": "The Verge",
+      "source_authority": 0.9,
+      "date": "2026-12-04",
+      "score": 0.8
+    },
+    {
+      "title": "Here’s how AI is hijacking the drug industry from the inside",
+      "url": "https://www.technologyreview.com/2026/12/04/1150713/heres-how-ai-is-hijacking-the-drug-industry-from-the-inside/",
+      "summary": "In the film Captain Phillips with Tom Hanks, a hungry-looking pirate boards a cargo ship and delivers the memorable, and menacing, line: “I am the captain now.” Lately, Anthropic, the frontier AI lab that went public in history’s largest stock offering, seems to be making a similar statement to the drug industry. Its CEO, Dario…",
+      "short_summary": "In the film Captain Phillips with Tom Hanks, a hungry-lookin",
+      "detail": "In the film Captain Phillips with Tom Hanks, a hungry-looking pirate boards a cargo ship and delivers the memorable, and menacing, line: “I am the captain now.” Lately, Anthropic, the frontier AI lab that went public in history’s largest stock offering, seems to be making a similar statement to the drug industry. Its CEO, Dario…",
+      "source": "MIT Tech Review",
+      "source_authority": 0.9,
+      "date": "2026-12-04",
+      "score": 0.8
+    },
+    {
+      "title": "Can A.I. Help You Get a Second Date?",
+      "url": "https://www.nytimes.com/2026/12/04/podcasts/hardfork-ai-wingman-dating.html",
+      "summary": "“Perhaps Claude’s first advice should have been, ‘Don’t record these women without telling them that you’re recording them.’”",
+      "short_summary": "“Perhaps Claude’s first advice should have been, ‘Don’t reco",
+      "detail": "“Perhaps Claude’s first advice should have been, ‘Don’t record these women without telling them that you’re recording them.’”",
+      "source": "NYT",
+      "source_authority": 0.9,
+      "date": "2026-12-04",
+      "score": 0.7775
+    },
+    {
+      "title": "阿里巴巴开放“百慕大”科研大模型系统，为全球科学家提供服务",
+      "url": "https://www.ithome.com/1/037/190.htm",
+      "summary": "IT之家 12 月 4 日消息，阿里巴巴今日宣布，开放“百慕大”科研大模型系统，为全球科学家提供服务，推动跨学科知识融合，加速科学发现与创新进程。官方表示，基于千问大模型，百慕大科研大模型系统将科研人员置于研究的主导地位，其目的不是用 AI 代替科学家，而是为科学家创造一个可以激发潜能，承担海量繁杂工作的科研平台。据介绍，在运筹优化 MIPLIB 开放难题集的评测中，105 道题目打破历史取得更优解，更优解的数量是海外头部模型叠加商业求解器方案的 5 倍以上；百慕大系统通过自行编写算法、自主寻找使用开源工具找到满足复杂约束的更优解，同时借助数学推导界定剩余优化空间，研究过程中发现的特殊结构和新算法，还能推广到相关问题，为运筹学研究、优化软件和实际生产决策提供新方法。此外，在前沿数学推理 FrontierMath 公开评测集上，从基础（Tier 1）到高难度（Tier 4）全部满分；在基因组学生物统计的国际公开评测集上，百慕大系统也取得高于海外最优模型的成绩。IT之家附相关链接：https://bermudascope.ai/zh/",
+      "short_summary": "IT之家 12 月 4 日消息，阿里巴巴今日宣布，开放“百慕大”科研大模型系统，为全球科学家提供服务，推动跨学科知识融合",
+      "detail": "IT之家 12 月 4 日消息，阿里巴巴今日宣布，开放“百慕大”科研大模型系统，为全球科学家提供服务，推动跨学科知识融合，加速科学发现与创新进程。官方表示，基于千问大模型，百慕大科研大模型系统将科研人员置于研究的主导地位，其目的不是用 AI 代替科学家，而是为科学家创造一个可以激发潜能，承担海量繁杂工作的科研平台。据介绍，在运筹优化 MIPLIB 开放难题集的评测中，105 道题目打破历史取得更优解，更优解的数量是海外头部模型叠加商业求解器方案的 5 倍以上；百慕大系统通过自行编写算法、自主寻找使用开源工具找到满足复杂约束的更优解，同时借助数学推导界定剩余优化空间，研究过程中发现的特殊结构和新算法，还能推广到相关问题，为运筹学研究、优化软件和实际生产决策提供新方法。此外，在前沿数学推理 FrontierMath 公开评测集上，从基础（Tier 1）到高难度（Tier 4）全部满分；在基因组学生物统计的国际公开评测集上，百慕大系统也取得高于海外最优模型的成绩。IT之家附相关链接：https://bermudascope.ai/zh/",
+      "source": "ITHome",
+      "source_authority": 0.75,
+      "date": "2026-12-04",
+      "score": 0.755
+    }
+  ],
+  "category2": [
+    {
+      "title": "抖音官方推出 CLI 命令行工具：让 AI 智能体代发作品、替用户评论",
+      "url": "https://www.ithome.com/1/037/258.htm",
+      "summary": "IT之家 12 月 4 日消息，抖音开放平台 12 月 3 日宣布推出官方命令行工具，开放抖音 CLI、AI 分身 CLI 和兴趣卡 CLI 三项能力。该 CLI 工具允许用户将抖音账号接入 AI Agent，通过自然语言指令完成作品分析、视频投稿、评论互动等操作。该工具还提供 AI 分身 CLI，支持创建和管理抖音 AI 分身，让 AI 参与账号内容运营。抖音表示，用户可以按照官方安装指南，将相关工具和 Skill 安装到支持命令行操作的 AI Agent 中，再通过抖音 App 扫描二维码完成账号授权。目前，官方优先支持 Codex、豆包等 AI Agent 平台，其他支持执行命令行的 Agent 也可以按照开放文档接入。抖音 CLI 目前仅支持个人账号，暂不支持企业号。根据抖音官方说明，完成授权后，AI Agent 可以读取账号的视频浏览、点赞、收藏、评论等互动记录，以及直播观看记录、关注列表、搜索历史、个人资料和作品内容。用户还可以通过自然语言指令，让 Agent 代为发布视频作品、发表评论和发送消息。AI 分身 CLI 则支持创建抖音 AI 分身，并通过第三方工具修改分身人设",
+      "short_summary": "IT之家 12 月 4 日消息，抖音开放平台 12 月 3 日宣布推出官方命令行工具，开放抖音 CLI、AI 分身 CL",
+      "detail": "IT之家 12 月 4 日消息，抖音开放平台 12 月 3 日宣布推出官方命令行工具，开放抖音 CLI、AI 分身 CLI 和兴趣卡 CLI 三项能力。该 CLI 工具允许用户将抖音账号接入 AI Agent，通过自然语言指令完成作品分析、视频投稿、评论互动等操作。该工具还提供 AI 分身 CLI，支持创建和管理抖音 AI 分身，让 AI 参与账号内容运营。抖音表示，用户可以按照官方安装指南，将相关工具和 Skill 安装到支持命令行操作的 AI Agent 中，再通过抖音 App 扫描二维码完成账号授权。目前，官方优先支持 Codex、豆包等 AI Agent 平台，其他支持执行命令行的 Agent 也可以按照开放文档接入。抖音 CLI 目前仅支持个人账号，暂不支持企业号。根据抖音官方说明，完成授权后，AI Agent 可以读取账号的视频浏览、点赞、收藏、评论等互动记录，以及直播观看记录、关注列表、搜索历史、个人资料和作品内容。用户还可以通过自然语言指令，让 Agent 代为发布视频作品、发表评论和发送消息。AI 分身 CLI 则支持创建抖音 AI 分身，并通过第三方工具修改分身人设",
       "source": "ITHome",
       "source_authority": 0.75,
       "date": "2026-12-04",
       "score": 0.785
     },
     {
-      "title": "谷歌最强医疗 AI 模型：MedGemma 2 登场，查漏补缺辅助医生看病",
-      "url": "https://www.ithome.com/1/036/705.htm",
-      "summary": "IT之家 12 月 4 日消息，谷歌昨日（12 月 3 日）发布公告，面向医疗场景推出开源人工智能模型 MedGemma 2，希望成为医院和开发者可灵活定制的“临床助手”，帮助医生更高效地查阅病历、整理信息、核对指南并作出判断。MedGemma 2 基于 Gemma 4 构建，并引入更丰富的临床知识。开发者可基于它打造医疗应用，让医生在诊疗过程中查询电子病历、识别可能遗漏的信息、计算临床评分，并获得带有来源依据的参考建议。IT之家附上相关截图如下：例如，当医生需要了解患者的既往病史时，系统可从授权的电子病历中检索相关内容；面对复杂病情时，它还能引用医学文献或医院护理方案中的原文，方便医生进一步核实。医疗场景对数据安全、本地语言和硬件条件都有较高要求。MedGemma 2 提供两种版本：26B 版本适合部署在医院服务器或本地环境，推理时仅激活 40 亿参数，兼顾性能与成本；E4B 版本则针对手机、平板和笔记本电脑优化，可在诊疗现场完全离线运行。这意味着，医院可以在数据所在的环境中部署模型，减少患者信息外流的风险，也能根据本地临床流程和语言习惯进行调整。该模型可支持开发者构建查阅授权患者病",
-      "short_summary": "IT之家 12 月 4 日消息，谷歌昨日（12 月 3 日）发布公告，面向医疗场景推出开源人工智能模型 MedGemma",
-      "detail": "IT之家 12 月 4 日消息，谷歌昨日（12 月 3 日）发布公告，面向医疗场景推出开源人工智能模型 MedGemma 2，希望成为医院和开发者可灵活定制的“临床助手”，帮助医生更高效地查阅病历、整理信息、核对指南并作出判断。MedGemma 2 基于 Gemma 4 构建，并引入更丰富的临床知识。开发者可基于它打造医疗应用，让医生在诊疗过程中查询电子病历、识别可能遗漏的信息、计算临床评分，并获得带有来源依据的参考建议。IT之家附上相关截图如下：例如，当医生需要了解患者的既往病史时，系统可从授权的电子病历中检索相关内容；面对复杂病情时，它还能引用医学文献或医院护理方案中的原文，方便医生进一步核实。医疗场景对数据安全、本地语言和硬件条件都有较高要求。MedGemma 2 提供两种版本：26B 版本适合部署在医院服务器或本地环境，推理时仅激活 40 亿参数，兼顾性能与成本；E4B 版本则针对手机、平板和笔记本电脑优化，可在诊疗现场完全离线运行。这意味着，医院可以在数据所在的环境中部署模型，减少患者信息外流的风险，也能根据本地临床流程和语言习惯进行调整。该模型可支持开发者构建查阅授权患者病",
+      "title": "五菱缤果 Pro 累计销量突破 10 万台，缤果家族连续 4 个月销量破 2 万",
+      "url": "https://www.ithome.com/1/037/123.htm",
+      "summary": "IT之家 12 月 4 日消息，上汽通用五菱今日宣布缤果 Pro 上市至今累计销量突破 10 万台。缤果家族已连续 4 个月销量突破 2 万辆，随着 11 月缤果 Pro 宁德版的上市，缤果家族 11 月销量达 23965 辆。IT之家注意到，缤果 Pro 纯电小车于今年 5 月上市，仅用半年时间便达成这一成就。该车上市指导价为 5.68 万至 7.08 万元，分别是 330km 尊享款（5.68 万元）、330km 旗舰款（6.38 万元）、403km 尊享款（6.48 万元）以及 403km 旗舰款（7.08 万元）。缤果 Pro 的长宽高分别为 4050mm、1758mm 和 1580mm，轴距为 2560mm。中控台配备 12.8 英寸悬浮式中控屏和 8.88 英寸液晶仪表，内置 Ling OS 灵语车机系统，支持 AI 语音免唤醒功能，并兼容 Apple CarPlay、HUAWEI HiCar 和 ICCOA Carlink 三大手机互联生态。就在上个月，五菱缤果 Pro 推出宁德版车型，上市指导价为 5.98 万-7.38 万元，续航规格与此前一致。",
+      "short_summary": "IT之家 12 月 4 日消息，上汽通用五菱今日宣布缤果 Pro 上市至今累计销量突破 10 万台。缤果家族已连续 4 ",
+      "detail": "IT之家 12 月 4 日消息，上汽通用五菱今日宣布缤果 Pro 上市至今累计销量突破 10 万台。缤果家族已连续 4 个月销量突破 2 万辆，随着 11 月缤果 Pro 宁德版的上市，缤果家族 11 月销量达 23965 辆。IT之家注意到，缤果 Pro 纯电小车于今年 5 月上市，仅用半年时间便达成这一成就。该车上市指导价为 5.68 万至 7.08 万元，分别是 330km 尊享款（5.68 万元）、330km 旗舰款（6.38 万元）、403km 尊享款（6.48 万元）以及 403km 旗舰款（7.08 万元）。缤果 Pro 的长宽高分别为 4050mm、1758mm 和 1580mm，轴距为 2560mm。中控台配备 12.8 英寸悬浮式中控屏和 8.88 英寸液晶仪表，内置 Ling OS 灵语车机系统，支持 AI 语音免唤醒功能，并兼容 Apple CarPlay、HUAWEI HiCar 和 ICCOA Carlink 三大手机互联生态。就在上个月，五菱缤果 Pro 推出宁德版车型，上市指导价为 5.98 万-7.38 万元，续航规格与此前一致。",
       "source": "ITHome",
       "source_authority": 0.75,
       "date": "2026-12-04",
-      "score": 0.7775
+      "score": 0.7825
     },
-    {
-      "title": "Designing Automotive SoCs For The AI-Defined Vehicle",
-      "url": "https://semiengineering.com/designing-automotive-socs-for-the-ai-defined-vehicle/",
-      "summary": "Moving beyond traditional CNNs toward bird's-eye-view fusion, transformer architectures, and vision-language-action models.\nThe post Designing Automotive SoCs For The AI-Defined Vehicle appeared first on Semiconductor Engineering.",
-      "short_summary": "Moving beyond traditional CNNs toward bird's-eye-view fusion",
-      "detail": "Moving beyond traditional CNNs toward bird's-eye-view fusion, transformer architectures, and vision-language-action models.\nThe post Designing Automotive SoCs For The AI-Defined Vehicle appeared first on Semiconductor Engineering.",
-      "source": "SemiEngineering",
-      "source_authority": 0.85,
-      "date": "2026-12-03",
-      "score": 0.775
-    },
-    {
-      "title": "OpenAI reverses Cursor cutoff after new deal with SpaceX",
-      "url": "https://techcrunch.com/2026/12/02/openai-reverses-cursor-cutoff-after-new-deal-with-spacex/",
-      "summary": "Despite the long and rocky history of the leaders of these two companies, OpenAI has decided not to ditch Cursor after all.",
-      "short_summary": "Despite the long and rocky history of the leaders of these t",
-      "detail": "Despite the long and rocky history of the leaders of these two companies, OpenAI has decided not to ditch Cursor after all.",
-      "source": "TechCrunch",
-      "source_authority": 0.95,
-      "date": "2026-12-03",
-      "score": 0.7375
-    }
-  ],
-  "category2": [
     {
       "title": "Vibe-coding startups look to advertising for growth, but spam risks loom",
       "url": "https://techcrunch.com/2026/12/03/vibe-coding-startups-look-to-advertising-for-growth-but-spam-risks-loom/",
@@ -136,17 +158,6 @@
       "score": 0.74
     },
     {
-      "title": "Backbone One Neo 手机游戏手柄发布：内置索尼 PlayStation Link 技术、对称式 TMR 摇杆，99.99 美元",
-      "url": "https://www.ithome.com/1/036/701.htm",
-      "summary": "IT之家 12 月 4 日消息，Backbone 宣布联合索尼推出全新手机游戏手柄 Backbone One Neo - PlayStation Edition，这也是首款内置 PlayStation Link 技术的第三方设备，支持连接兼容的 PlayStation Link 耳机或耳塞，实现无损无线音频传输，售价为 99.99 美元（IT之家注：现汇率约合 667.4 元人民币）。与此前仅采用 PlayStation 风格按键布局的 Backbone One PlayStation Edition 不同，此次推出的 Backbone One Neo - PlayStation Edition 不仅获得索尼官方授权，还直接集成了 PlayStation 相关技术。新款手柄定位介于 Backbone Pro 和 Backbone One 之间，采用对称式 TMR 摇杆、符合人体工学的握柄设计，并配备两个背部按键。该手柄同时支持 PlayStation Link 功能。借助该技术，Backbone One Neo - PlayStation Edition 可以向兼容的无线耳机传输无损音",
-      "short_summary": "IT之家 12 月 4 日消息，Backbone 宣布联合索尼推出全新手机游戏手柄 Backbone One Neo -",
-      "detail": "IT之家 12 月 4 日消息，Backbone 宣布联合索尼推出全新手机游戏手柄 Backbone One Neo - PlayStation Edition，这也是首款内置 PlayStation Link 技术的第三方设备，支持连接兼容的 PlayStation Link 耳机或耳塞，实现无损无线音频传输，售价为 99.99 美元（IT之家注：现汇率约合 667.4 元人民币）。与此前仅采用 PlayStation 风格按键布局的 Backbone One PlayStation Edition 不同，此次推出的 Backbone One Neo - PlayStation Edition 不仅获得索尼官方授权，还直接集成了 PlayStation 相关技术。新款手柄定位介于 Backbone Pro 和 Backbone One 之间，采用对称式 TMR 摇杆、符合人体工学的握柄设计，并配备两个背部按键。该手柄同时支持 PlayStation Link 功能。借助该技术，Backbone One Neo - PlayStation Edition 可以向兼容的无线耳机传输无损音",
-      "source": "ITHome",
-      "source_authority": 0.75,
-      "date": "2026-12-04",
-      "score": 0.7325
-    },
-    {
       "title": "New Partnership Helps IEEE TryEngineering Summer Institute Expand",
       "url": "https://spectrum.ieee.org/ieee-tryengineering-nslc-partnership",
       "summary": "“I found a new passion in engineering and learned a lot of new things,” said a participant at this year’s IEEE TryEngineering Summer Institutes.Designed for high school students ages 14 to 17, the nine-day residential program at universities combines engineering experience with critical thinking, teamwork, and problem-solving exercises. Working alongside undergraduate mentors and practicing engineers, participants engaged in interactive lab work, industry field trips, and career discussions.The",
@@ -158,37 +169,15 @@
       "score": 0.71
     },
     {
-      "title": "三星 Galaxy S27 系列手机有望首发，人像视频将迎“电影风格”升级",
-      "url": "https://www.ithome.com/1/036/720.htm",
-      "summary": "IT之家 12 月 4 日消息，科技媒体 SamMobile 昨日（12 月 3 日）发布博文，通过挖掘 One UI 9.5 Beta 测试版相机应用，发现三星正酝酿为人像视频（Portrait Video）模式开发“电影风格”（Cinematic）新功能，未来用户或可用手机更轻松地拍出电影质感画面。该媒体分析 One UI 9.5 Beta 版相机应用代码，发现三星计划将专业视频模式中的 24fps 录制引入人像视频，并支持 1080p 和 4K 分辨率，前置与后置摄像头均可使用。24fps 是电影常用的帧率。配合自动运动模糊，画面中人物移动时的拖影会更柔和，整体观感更接近影视作品。同时，三星还将提供专门的电影色彩预设，用户可在拍摄前通过缩略图、名称和说明预览不同色调，快速选择适合场景的风格。这些效果预计将直接整合进相机处理流程。用户无需进入专业视频模式，也不必在拍摄后进行复杂调色，就能同时获得背景虚化、自然运动模糊和电影色调，从而降低手机视频创作门槛。代码还显示，该功能或与原生 Open Gate 视频录制一同推出，可能率先搭载于 Galaxy S27 系列。不过，具体适配机型，",
-      "short_summary": "IT之家 12 月 4 日消息，科技媒体 SamMobile 昨日（12 月 3 日）发布博文，通过挖掘 One UI ",
-      "detail": "IT之家 12 月 4 日消息，科技媒体 SamMobile 昨日（12 月 3 日）发布博文，通过挖掘 One UI 9.5 Beta 测试版相机应用，发现三星正酝酿为人像视频（Portrait Video）模式开发“电影风格”（Cinematic）新功能，未来用户或可用手机更轻松地拍出电影质感画面。该媒体分析 One UI 9.5 Beta 版相机应用代码，发现三星计划将专业视频模式中的 24fps 录制引入人像视频，并支持 1080p 和 4K 分辨率，前置与后置摄像头均可使用。24fps 是电影常用的帧率。配合自动运动模糊，画面中人物移动时的拖影会更柔和，整体观感更接近影视作品。同时，三星还将提供专门的电影色彩预设，用户可在拍摄前通过缩略图、名称和说明预览不同色调，快速选择适合场景的风格。这些效果预计将直接整合进相机处理流程。用户无需进入专业视频模式，也不必在拍摄后进行复杂调色，就能同时获得背景虚化、自然运动模糊和电影色调，从而降低手机视频创作门槛。代码还显示，该功能或与原生 Open Gate 视频录制一同推出，可能率先搭载于 Galaxy S27 系列。不过，具体适配机型，",
+      "title": "比亚迪巴西工厂员工规模突破 1 万人，累计下线新能源车 16 万辆",
+      "url": "https://www.ithome.com/1/037/234.htm",
+      "summary": "IT之家 12 月 4 日消息，比亚迪汽车发文宣布，当地时间 12 月 2 日，比亚迪巴西工厂员工规模突破 1 万人，累计下线新能源汽车 16 万辆。▲ 巴西工厂第 1 万名员工伊塔洛 · 罗沙在庆祝活动现场获赠印有“10000”的巴伊亚竞技俱乐部球衣据巴伊亚州工业联合会（FIEB）工业观察站统计，计入直接、间接及衍生就业，比亚迪已在当地带动超过 2.2 万个就业岗位。官方表示，继今年 7 月迎来第 10 万辆新能源汽车下线后，工厂在不到 5 个月的时间内再度实现 6 万辆的产量增长，累计生产汽车达 16 万辆。▲ 比亚迪巴西工厂涂装车间IT之家获悉，为满足巴西市场日益增长的需求，工厂提前启动第三班次，目前已实现三班制、全天 24 小时生产，海鸥、驱逐舰 05、宋 Pro 和元 UP 四款车型均已实现本地化生产。▲ 比亚迪巴西工厂焊装车间目前，比亚迪巴西工厂扩建工程正稳步推进，焊装及涂装厂房已建成，约 3000 名建设人员正参与后续工程建设。根据规划，工厂年产能将在二期由 15 万辆提升至 30 万辆，三期有望达到 60 万辆。自 2027 年起，工厂生产的混动车型将全面采用兼容汽油与",
+      "short_summary": "IT之家 12 月 4 日消息，比亚迪汽车发文宣布，当地时间 12 月 2 日，比亚迪巴西工厂员工规模突破 1 万人，累",
+      "detail": "IT之家 12 月 4 日消息，比亚迪汽车发文宣布，当地时间 12 月 2 日，比亚迪巴西工厂员工规模突破 1 万人，累计下线新能源汽车 16 万辆。▲ 巴西工厂第 1 万名员工伊塔洛 · 罗沙在庆祝活动现场获赠印有“10000”的巴伊亚竞技俱乐部球衣据巴伊亚州工业联合会（FIEB）工业观察站统计，计入直接、间接及衍生就业，比亚迪已在当地带动超过 2.2 万个就业岗位。官方表示，继今年 7 月迎来第 10 万辆新能源汽车下线后，工厂在不到 5 个月的时间内再度实现 6 万辆的产量增长，累计生产汽车达 16 万辆。▲ 比亚迪巴西工厂涂装车间IT之家获悉，为满足巴西市场日益增长的需求，工厂提前启动第三班次，目前已实现三班制、全天 24 小时生产，海鸥、驱逐舰 05、宋 Pro 和元 UP 四款车型均已实现本地化生产。▲ 比亚迪巴西工厂焊装车间目前，比亚迪巴西工厂扩建工程正稳步推进，焊装及涂装厂房已建成，约 3000 名建设人员正参与后续工程建设。根据规划，工厂年产能将在二期由 15 万辆提升至 30 万辆，三期有望达到 60 万辆。自 2027 年起，工厂生产的混动车型将全面采用兼容汽油与",
       "source": "ITHome",
       "source_authority": 0.75,
       "date": "2026-12-04",
       "score": 0.695
-    },
-    {
-      "title": "苹果与 Jon Prosser 就 iOS 26 泄露案件诉讼安排产生分歧，后者提议将审判时间推迟约一年",
-      "url": "https://www.ithome.com/1/036/698.htm",
-      "summary": "IT之家 12 月 4 日消息，苹果与知名爆料人 Jon Prosser 日前共同向法院提交案件进展报告，双方就苹果商业机密诉讼案的证据开示进度及后续审判时间安排存在明显分歧。苹果希望尽快推进案件审理，而 Prosser 则认为自己尚未获得充分的证据开示机会，并提议将审判时间推迟约一年。参考IT之家先前报道，苹果在去年对 Jon Prosser 提起诉讼，指控其在正式发布前通过视频泄露了 iOS 26 系统的相关信息。根据苹果方面的说法，一名名为 Michael Ramacciotti 的男子当时借住在苹果员工 Ethan Lipnik 家中，并趁后者不在时，擅自访问了其用于开发测试的 iPhone。Ramacciotti 据称随后通过 FaceTime 视频通话向 Prosser 展示了多项尚未发布的 iOS 功能，Prosser 对通话内容进行了录制，并以此为基础制作了相关爆料视频。苹果后来以未能妥善保管开发设备为由，解雇了 Lipnik。诉讼提起后的数月间，法院文件显示，Ramacciotti 在很大程度上配合了苹果提出的证据开示要求，而 Prosser 则一直没有正式回应诉状。",
-      "short_summary": "IT之家 12 月 4 日消息，苹果与知名爆料人 Jon Prosser 日前共同向法院提交案件进展报告，双方就苹果商业",
-      "detail": "IT之家 12 月 4 日消息，苹果与知名爆料人 Jon Prosser 日前共同向法院提交案件进展报告，双方就苹果商业机密诉讼案的证据开示进度及后续审判时间安排存在明显分歧。苹果希望尽快推进案件审理，而 Prosser 则认为自己尚未获得充分的证据开示机会，并提议将审判时间推迟约一年。参考IT之家先前报道，苹果在去年对 Jon Prosser 提起诉讼，指控其在正式发布前通过视频泄露了 iOS 26 系统的相关信息。根据苹果方面的说法，一名名为 Michael Ramacciotti 的男子当时借住在苹果员工 Ethan Lipnik 家中，并趁后者不在时，擅自访问了其用于开发测试的 iPhone。Ramacciotti 据称随后通过 FaceTime 视频通话向 Prosser 展示了多项尚未发布的 iOS 功能，Prosser 对通话内容进行了录制，并以此为基础制作了相关爆料视频。苹果后来以未能妥善保管开发设备为由，解雇了 Lipnik。诉讼提起后的数月间，法院文件显示，Ramacciotti 在很大程度上配合了苹果提出的证据开示要求，而 Prosser 则一直没有正式回应诉状。",
-      "source": "ITHome",
-      "source_authority": 0.75,
-      "date": "2026-12-04",
-      "score": 0.695
-    },
-    {
-      "title": "The Peripheral Challenge Of Physical AI",
-      "url": "https://semiengineering.com/the-peripheral-challenge-of-physical-ai/",
-      "summary": "Preserving the meaning and timing of physical information as it moves into the system, through preprocessing and inference, and back out as action.\nThe post The Peripheral Challenge Of Physical AI appeared first on Semiconductor Engineering.",
-      "short_summary": "Preserving the meaning and timing of physical information as",
-      "detail": "Preserving the meaning and timing of physical information as it moves into the system, through preprocessing and inference, and back out as action.\nThe post The Peripheral Challenge Of Physical AI appeared first on Semiconductor Engineering.",
-      "source": "SemiEngineering",
-      "source_authority": 0.85,
-      "date": "2026-12-03",
-      "score": 0.685
     },
     {
       "title": "The head of Zocdoc is preparing for a world without websites",
@@ -222,9 +211,31 @@
       "source_authority": 0.9,
       "date": "2026-12-04",
       "score": 0.67
+    },
+    {
+      "title": "Building for two complementary modes of AI work",
+      "url": "https://www.technologyreview.com/2026/12/03/1148908/building-for-two-complementary-modes-of-ai-work/",
+      "summary": "To decide how much authority to grant an AI system, first ask whether having a human in the loop would actually improve the outcome. With Gartner predicting that AI will resolve 80% of common customer service issues by 2029, more companies are weighing where to draw the line between AI assistance and AI autonomy. Consider,…",
+      "short_summary": "To decide how much authority to grant an AI system, first as",
+      "detail": "To decide how much authority to grant an AI system, first ask whether having a human in the loop would actually improve the outcome. With Gartner predicting that AI will resolve 80% of common customer service issues by 2029, more companies are weighing where to draw the line between AI assistance and AI autonomy. Consider,…",
+      "source": "MIT Tech Review",
+      "source_authority": 0.9,
+      "date": "2026-12-03",
+      "score": 0.665
     }
   ],
   "category3": [
+    {
+      "title": "小米 18 现身 Geekbench：高通第六代骁龙 8 至尊版 + 16GB 内存，本月发布",
+      "url": "https://www.ithome.com/1/037/121.htm",
+      "summary": "IT之家 12 月 4 日消息，当地时间 12 月 3 日，小米 18 标准版（Xiaomi M261DB）现身 Geekbench 基准测试数据库。该机搭载高通第六代骁龙 8 至尊版（Snapdragon 8 Elite Gen 6），配备 16GB 运行内存，Geekbench 6 单核成绩超 3800 分，多核超过 10300 分。Geekbench 6.7.1 记录显示，该机搭载高通第六代骁龙 8 至尊版，两颗超大核频率 5.01 GHz，三颗大核 4.03 GHz，三颗中核 3.74 GHz，运行基于 Android 17 的澎湃 OS。骁龙 8 Elite Gen 6 采用台积电 N2P 2nm 工艺，CPU 为 2+3+3 八核设计，GPU 为 Adreno 845，配备 12MB 图形缓存，支持 LPDDR5X 内存与 UFS 4.1 闪存。结合此前爆料，小米 18 屏幕延续小尺寸旗舰路线，采用 6.4 英寸 1.5K OLED 直屏，升级为 M11 发光材料，但未配备 Pro 系列的硬件级防窥屏与背屏设计。影像部分，该机有望首次在数字系列标准版上引入双 2 亿像素方案",
+      "short_summary": "IT之家 12 月 4 日消息，当地时间 12 月 3 日，小米 18 标准版（Xiaomi M261DB）现身 Gee",
+      "detail": "IT之家 12 月 4 日消息，当地时间 12 月 3 日，小米 18 标准版（Xiaomi M261DB）现身 Geekbench 基准测试数据库。该机搭载高通第六代骁龙 8 至尊版（Snapdragon 8 Elite Gen 6），配备 16GB 运行内存，Geekbench 6 单核成绩超 3800 分，多核超过 10300 分。Geekbench 6.7.1 记录显示，该机搭载高通第六代骁龙 8 至尊版，两颗超大核频率 5.01 GHz，三颗大核 4.03 GHz，三颗中核 3.74 GHz，运行基于 Android 17 的澎湃 OS。骁龙 8 Elite Gen 6 采用台积电 N2P 2nm 工艺，CPU 为 2+3+3 八核设计，GPU 为 Adreno 845，配备 12MB 图形缓存，支持 LPDDR5X 内存与 UFS 4.1 闪存。结合此前爆料，小米 18 屏幕延续小尺寸旗舰路线，采用 6.4 英寸 1.5K OLED 直屏，升级为 M11 发光材料，但未配备 Pro 系列的硬件级防窥屏与背屏设计。影像部分，该机有望首次在数字系列标准版上引入双 2 亿像素方案",
+      "source": "ITHome",
+      "source_authority": 0.75,
+      "date": "2026-12-04",
+      "score": 0.9225
+    },
     {
       "title": "Huang explains why Nvidia banned Megaspeed in June 2025",
       "url": "https://techcrunch.com/2026/12/03/huang-explains-why-nvidia-banned-megaspeed-in-june-2025/",
@@ -235,6 +246,17 @@
       "source_authority": 0.95,
       "date": "2026-12-04",
       "score": 0.9075
+    },
+    {
+      "title": "12999 元：联想来酷斗战者战 7000P 锐龙版 2026 笔记本开售，搭锐龙 8940HX、RTX 5070",
+      "url": "https://www.ithome.com/1/037/236.htm",
+      "summary": "IT之家 12 月 4 日消息，联想来酷斗战者今日宣布，斗战者战 7000P 锐龙版 2026 笔记本开售，售价 12999 元，国补到手价 11499 元。这款笔记本电脑搭载 AMD 锐龙 9 8940HX 移动处理器，采用 5nm 工艺制程，拥有 16 大核 32 线程全大核架构，性能释放约 120W；配备英伟达 RTX 5070 笔记本电脑 GPU，搭载 8GB 128bit GDDR7 显存；采用三风扇旗舰级进风配置、多维贯穿式风道与内导流聚风鳍片，整机至高 215W 性能释放。IT之家获悉，这款笔记本电脑标配 16GB 4800MT/s DDR5 内存与 1TB PCIe 4.0 固态硬盘，预留 2280 M.2 硬盘位与 SO-DIMM 内存位，用户升级扩展时无需替换原装设备。屏幕方面，该机采用 16 英寸猎光电竞屏，拥有 2560×1600 分辨率、180Hz 刷新率、500nits 典型亮度，覆盖 100% sRGB 高色域，支持全 DC 调光无频闪、VRR 可变刷新率与 HDR 高动态显示。接口方面，该机配备千兆 RJ45 网口、3 个 USB-A 接口、全功能 US",
+      "short_summary": "IT之家 12 月 4 日消息，联想来酷斗战者今日宣布，斗战者战 7000P 锐龙版 2026 笔记本开售，售价 129",
+      "detail": "IT之家 12 月 4 日消息，联想来酷斗战者今日宣布，斗战者战 7000P 锐龙版 2026 笔记本开售，售价 12999 元，国补到手价 11499 元。这款笔记本电脑搭载 AMD 锐龙 9 8940HX 移动处理器，采用 5nm 工艺制程，拥有 16 大核 32 线程全大核架构，性能释放约 120W；配备英伟达 RTX 5070 笔记本电脑 GPU，搭载 8GB 128bit GDDR7 显存；采用三风扇旗舰级进风配置、多维贯穿式风道与内导流聚风鳍片，整机至高 215W 性能释放。IT之家获悉，这款笔记本电脑标配 16GB 4800MT/s DDR5 内存与 1TB PCIe 4.0 固态硬盘，预留 2280 M.2 硬盘位与 SO-DIMM 内存位，用户升级扩展时无需替换原装设备。屏幕方面，该机采用 16 英寸猎光电竞屏，拥有 2560×1600 分辨率、180Hz 刷新率、500nits 典型亮度，覆盖 100% sRGB 高色域，支持全 DC 调光无频闪、VRR 可变刷新率与 HDR 高动态显示。接口方面，该机配备千兆 RJ45 网口、3 个 USB-A 接口、全功能 US",
+      "source": "ITHome",
+      "source_authority": 0.75,
+      "date": "2026-12-04",
+      "score": 0.86
     },
     {
       "title": "Jensen Huang says AI chips were smuggled into China in bruising Senate hearing",
@@ -259,15 +281,37 @@
       "score": 0.82
     },
     {
-      "title": "多人撤离射击游戏《ARC Raiders》加入微软 XGP 订阅服务：XGPP / XGPU / PC Game Pass 会员可免费游玩",
-      "url": "https://www.ithome.com/1/036/704.htm",
-      "summary": "IT之家 12 月 4 日消息，开发商 Embark Studios 宣布旗下多人撤离射击游戏《ARC Raiders》已加入 XBOX Game Pass 和 PC Game Pass 订阅服务，订阅了 XBOX Game Pass Ultimate、XBOX Game Pass Premium 以及 PC Game Pass 的用户现已可以免费游玩本作，无需额外购买。值得注意的是，此前几天公布的 2026 年 12 月 Game Pass 新增游戏名单中，并未出现《ARC Raiders》的身影。公开信息显示，《ARC Raiders》于 2025 年 10 月正式推出，并在当年年底迅速走红，尤其是在 Steam 平台收获了大量玩家。游戏上线初期的同时在线人数一度达到约 50 万，跻身 Steam 同时在线玩家数超过 10 万的热门游戏行列。本作是一款融合 PvP 和 PvE 元素的多人撤离射击游戏，玩家需要探索一片被致命机械敌人控制的地表世界。玩家可以独自行动，也可以组成最多 3 人的小队，从地下聚居地 Speranza 出发，搜集物资，并在探索过程中对抗机械敌人和其他玩家。成功",
-      "short_summary": "IT之家 12 月 4 日消息，开发商 Embark Studios 宣布旗下多人撤离射击游戏《ARC Raiders》",
-      "detail": "IT之家 12 月 4 日消息，开发商 Embark Studios 宣布旗下多人撤离射击游戏《ARC Raiders》已加入 XBOX Game Pass 和 PC Game Pass 订阅服务，订阅了 XBOX Game Pass Ultimate、XBOX Game Pass Premium 以及 PC Game Pass 的用户现已可以免费游玩本作，无需额外购买。值得注意的是，此前几天公布的 2026 年 12 月 Game Pass 新增游戏名单中，并未出现《ARC Raiders》的身影。公开信息显示，《ARC Raiders》于 2025 年 10 月正式推出，并在当年年底迅速走红，尤其是在 Steam 平台收获了大量玩家。游戏上线初期的同时在线人数一度达到约 50 万，跻身 Steam 同时在线玩家数超过 10 万的热门游戏行列。本作是一款融合 PvP 和 PvE 元素的多人撤离射击游戏，玩家需要探索一片被致命机械敌人控制的地表世界。玩家可以独自行动，也可以组成最多 3 人的小队，从地下聚居地 Speranza 出发，搜集物资，并在探索过程中对抗机械敌人和其他玩家。成功",
-      "source": "ITHome",
-      "source_authority": 0.75,
+      "title": "Jensen Huang accused of having ‘sold out’ US during tense Senate hearing",
+      "url": "https://www.theguardian.com/technology/2026/dec/03/jensen-huang-testimony-nvidia-china",
+      "summary": "Lawmakers argue that Nvidia CEO lied and endangered US national security in affair with alleged Chinese spyThe Nvidia CEO Jensen Huang was accused of having “sold out” his country as he testified before the Senate after becoming embroiled in what US intelligence believes to be an international espionage scandal.Lawmakers argued on Thursday that Huang had lied and had endangered US national security after an extraordinary month in which he resigned following reports of extramarital affairs with a",
+      "short_summary": "Lawmakers argue that Nvidia CEO lied and endangered US natio",
+      "detail": "Lawmakers argue that Nvidia CEO lied and endangered US national security in affair with alleged Chinese spyThe Nvidia CEO Jensen Huang was accused of having “sold out” his country as he testified before the Senate after becoming embroiled in what US intelligence believes to be an international espionage scandal.Lawmakers argued on Thursday that Huang had lied and had endangered US national security after an extraordinary month in which he resigned following reports of extramarital affairs with a",
+      "source": "The Guardian",
+      "source_authority": 0.85,
       "date": "2026-12-04",
-      "score": 0.785
+      "score": 0.7875
+    },
+    {
+      "title": "Trump seems more than willing to hand control to the Huang gang",
+      "url": "https://www.theguardian.com/technology/2026/dec/04/trump-huang-nvidia-power",
+      "summary": "The president has no problem with the Nvidia CEO – just another unelected billionaire with control over our futureThere were several weighty reasons for Donald Trump to demand the reinstatement of Jensen Huang as CEO of Nvidia after he was found to be having an affair with a potential Chinese asset.The simplest might be that Trump owns a bunch of Nvidia stock. But perhaps the most frightening is that the administration has deemed Nvidia indispensable for the development of artificial intelligenc",
+      "short_summary": "The president has no problem with the Nvidia CEO – just anot",
+      "detail": "The president has no problem with the Nvidia CEO – just another unelected billionaire with control over our futureThere were several weighty reasons for Donald Trump to demand the reinstatement of Jensen Huang as CEO of Nvidia after he was found to be having an affair with a potential Chinese asset.The simplest might be that Trump owns a bunch of Nvidia stock. But perhaps the most frightening is that the administration has deemed Nvidia indispensable for the development of artificial intelligenc",
+      "source": "The Guardian",
+      "source_authority": 0.85,
+      "date": "2026-12-04",
+      "score": 0.7875
+    },
+    {
+      "title": "Verifying UCIe.mem: A Scalable Framework For Chiplet-Based Compute And Memory Systems",
+      "url": "https://semiengineering.com/verifying-ucie-mem-a-scalable-framework-for-chiplet-based-compute-and-memory-systems/",
+      "summary": "A flexible verification framework that accommodates different levels of UCIe.mem integration.\nThe post Verifying UCIe.mem: A Scalable Framework For Chiplet-Based Compute And Memory Systems appeared first on Semiconductor Engineering.",
+      "short_summary": "A flexible verification framework that accommodates differen",
+      "detail": "A flexible verification framework that accommodates different levels of UCIe.mem integration.\nThe post Verifying UCIe.mem: A Scalable Framework For Chiplet-Based Compute And Memory Systems appeared first on Semiconductor Engineering.",
+      "source": "SemiEngineering",
+      "source_authority": 0.85,
+      "date": "2026-12-04",
+      "score": 0.775
     },
     {
       "title": "Silicon Valley, is this your king?",
@@ -281,17 +325,6 @@
       "score": 0.7725
     },
     {
-      "title": "Arm CEO ‘negotiates hundreds of millions in pay’ after rejecting Nvidia approach",
-      "url": "https://www.theguardian.com/business/2026/dec/03/arm-ceo-rene-haas-pay-rise-nvidia-approach-jensen-huang",
-      "summary": "Rene Haas affirmed ‘long-term commitment’ to chip designer hours before Jensen Huang’s reinstatementArm’s chief executive has reportedly negotiated a pay package worth hundreds of millions of dollars as the UK-headquartered chip designer fought off an approach from Nvidia.Rene Haas will become one of the highest-paid executives in the world if the pay deal is approved by shareholders, according to the Financial Times. Continue reading...",
-      "short_summary": "Rene Haas affirmed ‘long-term commitment’ to chip designer h",
-      "detail": "Rene Haas affirmed ‘long-term commitment’ to chip designer hours before Jensen Huang’s reinstatementArm’s chief executive has reportedly negotiated a pay package worth hundreds of millions of dollars as the UK-headquartered chip designer fought off an approach from Nvidia.Rene Haas will become one of the highest-paid executives in the world if the pay deal is approved by shareholders, according to the Financial Times. Continue reading...",
-      "source": "The Guardian",
-      "source_authority": 0.85,
-      "date": "2026-12-03",
-      "score": 0.7675
-    },
-    {
       "title": "Nvidia CEO Jensen Huang’s credibility takes a beating in the Senate",
       "url": "https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huangs-credibility-takes-a-beating-in-the-senate/",
       "summary": "Senators from both parties challenged Nvidia CEO Jensen Huang’s credibility, pressing him on chip smuggling to China, his relationship with Trump, and his affair with a former Megaspeed executive.",
@@ -301,42 +334,31 @@
       "source_authority": 0.95,
       "date": "2026-12-04",
       "score": 0.765
-    },
-    {
-      "title": "彭博社：黄仁勋丑闻冲击英伟达，员工财富缩水士气受挫",
-      "url": "https://www.ithome.com/1/036/713.htm",
-      "summary": "IT之家 12 月 4 日消息，彭博社今天（12 月 4 日）发布博文，报道称受首席执行官黄仁勋个人丑闻、监管审查持续发酵影响，部分英伟达员工开始担心个人资产受损，士气明显受挫。博文指出英伟达股价较历史高点已下跌超过三成，对于长期依赖股权激励、将公司股票视为重要财富组成部分的员工而言，这一轮下跌不仅意味着账面资产缩水，也削弱了他们对公司前景和自身职业回报的信心。知情人士透露，一些英伟达员工正为个人财富缩水感到惋惜。由于许多员工持有公司股票或股权激励，股价持续走低直接影响了他们的账面财富。有员工表示，这是自己首次在工作日关注公司股价，市场波动已开始影响日常情绪。知情人士称，部分员工将这场危机形容为一次“创伤性灾难”。他们一方面担忧股价继续下探会进一步侵蚀个人财富，另一方面也在观察公司能否尽快平息外部争议、恢复管理层公信力。尽管目前尚未出现生产力明显下滑的迹象，但焦虑情绪已在内部蔓延。IT之家此前报道，英伟达管理层为防止核心人才流失，已采取紧急留人措施，向部分员工发放一次性限制性股票单位，并规定两年后即可归属，期限明显短于常规股权激励计划。公司还将原定于二〇二七年三月发放的股权奖励提前至今",
-      "short_summary": "IT之家 12 月 4 日消息，彭博社今天（12 月 4 日）发布博文，报道称受首席执行官黄仁勋个人丑闻、监管审查持续发",
-      "detail": "IT之家 12 月 4 日消息，彭博社今天（12 月 4 日）发布博文，报道称受首席执行官黄仁勋个人丑闻、监管审查持续发酵影响，部分英伟达员工开始担心个人资产受损，士气明显受挫。博文指出英伟达股价较历史高点已下跌超过三成，对于长期依赖股权激励、将公司股票视为重要财富组成部分的员工而言，这一轮下跌不仅意味着账面资产缩水，也削弱了他们对公司前景和自身职业回报的信心。知情人士透露，一些英伟达员工正为个人财富缩水感到惋惜。由于许多员工持有公司股票或股权激励，股价持续走低直接影响了他们的账面财富。有员工表示，这是自己首次在工作日关注公司股价，市场波动已开始影响日常情绪。知情人士称，部分员工将这场危机形容为一次“创伤性灾难”。他们一方面担忧股价继续下探会进一步侵蚀个人财富，另一方面也在观察公司能否尽快平息外部争议、恢复管理层公信力。尽管目前尚未出现生产力明显下滑的迹象，但焦虑情绪已在内部蔓延。IT之家此前报道，英伟达管理层为防止核心人才流失，已采取紧急留人措施，向部分员工发放一次性限制性股票单位，并规定两年后即可归属，期限明显短于常规股权激励计划。公司还将原定于二〇二七年三月发放的股权奖励提前至今",
-      "source": "ITHome",
-      "source_authority": 0.75,
-      "date": "2026-12-04",
-      "score": 0.7575
-    },
-    {
-      "title": "英伟达黄仁勋听证会手写笔记曝光：严重错误、吸取痛苦教训、更加谨慎",
-      "url": "https://www.ithome.com/1/036/710.htm",
-      "summary": "IT之家 12 月 4 日消息，科技媒体 Business Insider 今天（12 月 4 日）发布博文，报道称在出席国会听证会期间，英伟达首席执行官黄仁勋在开场白打印稿末尾用蓝笔写下了“严重错误”、“吸取深刻而痛苦的教训”、“更加谨慎”等字样。IT之家附上相关截图如下：黄仁勋于美国东部时间 2026 年 12 月 3 日上午 10:00（北京时间 12 月 3 日 23:00）出席美国参议院银行委员会的公开听证会，整场听证会持续 3 个多小时。两党议员围绕黄仁勋的婚外情、英伟达的商业往来以及相关国家安全风险等问题展开密集追问。黄仁勋表示，英伟达已从三十多年前的游戏芯片公司，发展为身处地缘政治中心、市值数万亿美元的重要企业。他承认，自己“本应更加谨慎”，并表示已提升首席安全官职权，让其直接向自己汇报。",
-      "short_summary": "IT之家 12 月 4 日消息，科技媒体 Business Insider 今天（12 月 4 日）发布博文，报道称在出",
-      "detail": "IT之家 12 月 4 日消息，科技媒体 Business Insider 今天（12 月 4 日）发布博文，报道称在出席国会听证会期间，英伟达首席执行官黄仁勋在开场白打印稿末尾用蓝笔写下了“严重错误”、“吸取深刻而痛苦的教训”、“更加谨慎”等字样。IT之家附上相关截图如下：黄仁勋于美国东部时间 2026 年 12 月 3 日上午 10:00（北京时间 12 月 3 日 23:00）出席美国参议院银行委员会的公开听证会，整场听证会持续 3 个多小时。两党议员围绕黄仁勋的婚外情、英伟达的商业往来以及相关国家安全风险等问题展开密集追问。黄仁勋表示，英伟达已从三十多年前的游戏芯片公司，发展为身处地缘政治中心、市值数万亿美元的重要企业。他承认，自己“本应更加谨慎”，并表示已提升首席安全官职权，让其直接向自己汇报。",
-      "source": "ITHome",
-      "source_authority": 0.75,
-      "date": "2026-12-04",
-      "score": 0.7575
-    },
-    {
-      "title": "Senators Rebuke Nvidia CEO Jensen Huang in Combative 3-Hour Hearing",
-      "url": "https://www.nytimes.com/2026/12/03/technology/jensen-huang-nvidia-senate-hearing.html",
-      "summary": "In his first public accounting for revelations of an affair with a woman who has been linked to Chinese intelligence, Jensen Huang repeatedly stumbled under withering questioning.",
-      "short_summary": "In his first public accounting for revelations of an affair ",
-      "detail": "In his first public accounting for revelations of an affair with a woman who has been linked to Chinese intelligence, Jensen Huang repeatedly stumbled under withering questioning.",
-      "source": "NYT",
-      "source_authority": 0.9,
-      "date": "2026-12-04",
-      "score": 0.7525
     }
   ],
   "category4": [
+    {
+      "title": "消息称 Waymo 讨论一轮 5 亿美元员工持股出售，企业估值达 1400 亿美元",
+      "url": "https://www.ithome.com/1/037/128.htm",
+      "summary": "IT之家 12 月 4 日消息，据彭博社当地时间昨日报道，Alphabet 旗下自动驾驶企业 Waymo 正就一轮员工持股出售进行初步洽谈，希望以 1,400 亿美元（IT之家注：现汇率约合 9,342.9 亿元人民币）的企业估值从员工手中筹集 5 亿美元股份并出售给外部投资者。知情人士透露，黑石和红杉正在洽谈共同牵头此次收购要约，但招标尚未正式启动，具体交易金额等细节也可能发生变化。Waymo 今年二月初以 1,260 亿美元的投后估值完成了 160 亿美元的融资。新估值较该水平有所提升。该企业在今年 10 月首次以债务形式筹集了 50 亿美元。Waymo 旗下 Robotaxi 近期出现一系列违规事件，显示今年年中的高速公路合规召回升级并未达到既定目标。在加利福尼亚州主管部门发布州级禁令后，Waymo 已叫停所有自动驾驶出租车的全美运营。",
+      "short_summary": "IT之家 12 月 4 日消息，据彭博社当地时间昨日报道，Alphabet 旗下自动驾驶企业 Waymo 正就一轮员工持",
+      "detail": "IT之家 12 月 4 日消息，据彭博社当地时间昨日报道，Alphabet 旗下自动驾驶企业 Waymo 正就一轮员工持股出售进行初步洽谈，希望以 1,400 亿美元（IT之家注：现汇率约合 9,342.9 亿元人民币）的企业估值从员工手中筹集 5 亿美元股份并出售给外部投资者。知情人士透露，黑石和红杉正在洽谈共同牵头此次收购要约，但招标尚未正式启动，具体交易金额等细节也可能发生变化。Waymo 今年二月初以 1,260 亿美元的投后估值完成了 160 亿美元的融资。新估值较该水平有所提升。该企业在今年 10 月首次以债务形式筹集了 50 亿美元。Waymo 旗下 Robotaxi 近期出现一系列违规事件，显示今年年中的高速公路合规召回升级并未达到既定目标。在加利福尼亚州主管部门发布州级禁令后，Waymo 已叫停所有自动驾驶出租车的全美运营。",
+      "source": "ITHome",
+      "source_authority": 0.75,
+      "date": "2026-12-04",
+      "score": 0.975
+    },
+    {
+      "title": "6.4 万元特斯拉 TAD 辅助驾驶面向中国大陆车主分批推送：支持辅助变道与岔道选择，EAP 官网购买入口已下架",
+      "url": "https://www.ithome.com/1/037/158.htm",
+      "summary": "IT之家 12 月 4 日消息，根据特斯拉中国官网信息及官方软件更新公告，特斯拉已开始面向中国大陆地区分批次推送“特斯拉辅助驾驶”（Tesla Assisted Driving）功能，涉及软件版本为 2026.26.300.12 及 2026.14.300.5。同时，特斯拉中国官网的辅助驾驶产品选项出现调整。EAP（增强版自动辅助驾驶）的购买入口已从官网下架，当前仅保留售价 6.4 万元的“特斯拉辅助驾驶套件”。特斯拉官方确认，“特斯拉辅助驾驶”已在中国大陆地区正式“开通”。符合条件的车辆完成交付并购买该套件后，预计需要 2 至 6 周完成开通准备。根据特斯拉官方公告，此次升级的“特斯拉辅助驾驶”在驾驶人监管下，可在特定场景实现辅助变道、按导航路线进行岔道选择、绕过其他车辆和障碍物及左右转向等功能（对应 FSD V14）。特斯拉表示，受多种因素限制，该功能尚无法在所有现实场景中实现上述操作，后续将通过软件升级逐步完善。按照 GB/T 40429-2021《汽车驾驶自动化分级》标准，“特斯拉辅助驾驶”目前属于 L2 级组合驾驶辅助，有别于更高级别的自动驾驶。官方同时提示，驾驶人在使用过程",
+      "short_summary": "IT之家 12 月 4 日消息，根据特斯拉中国官网信息及官方软件更新公告，特斯拉已开始面向中国大陆地区分批次推送“特斯拉",
+      "detail": "IT之家 12 月 4 日消息，根据特斯拉中国官网信息及官方软件更新公告，特斯拉已开始面向中国大陆地区分批次推送“特斯拉辅助驾驶”（Tesla Assisted Driving）功能，涉及软件版本为 2026.26.300.12 及 2026.14.300.5。同时，特斯拉中国官网的辅助驾驶产品选项出现调整。EAP（增强版自动辅助驾驶）的购买入口已从官网下架，当前仅保留售价 6.4 万元的“特斯拉辅助驾驶套件”。特斯拉官方确认，“特斯拉辅助驾驶”已在中国大陆地区正式“开通”。符合条件的车辆完成交付并购买该套件后，预计需要 2 至 6 周完成开通准备。根据特斯拉官方公告，此次升级的“特斯拉辅助驾驶”在驾驶人监管下，可在特定场景实现辅助变道、按导航路线进行岔道选择、绕过其他车辆和障碍物及左右转向等功能（对应 FSD V14）。特斯拉表示，受多种因素限制，该功能尚无法在所有现实场景中实现上述操作，后续将通过软件升级逐步完善。按照 GB/T 40429-2021《汽车驾驶自动化分级》标准，“特斯拉辅助驾驶”目前属于 L2 级组合驾驶辅助，有别于更高级别的自动驾驶。官方同时提示，驾驶人在使用过程",
+      "source": "ITHome",
+      "source_authority": 0.75,
+      "date": "2026-12-04",
+      "score": 0.8225
+    },
     {
       "title": "U.S. Air Force to test Agility’s Digit humanoid in aircraft inspections",
       "url": "https://www.therobotreport.com/u-s-air-force-to-test-agilitys-digit-humanoid-in-aircraft-inspections/",
@@ -360,15 +382,15 @@
       "score": 0.8125
     },
     {
-      "title": "China proposes ‘emotions kill switch’ for robot companions",
-      "url": "https://www.theguardian.com/technology/2026/dec/03/china-proposes-emotions-kill-switch-for-robot-companions",
-      "summary": "Proposed new rules set boundaries around human-computer interactions, amid concerns about users becoming emotionally dependentChina has proposed new ethical standards for humanoid robots aimed at stopping users becoming emotionally dependent on the machines, including installing a kill switch for robots’ “emotional mode” when acting as a companion.The government has poured large resources into the country’s robotics sector, which it sees not just as a future engine of economic growth but as a po",
-      "short_summary": "Proposed new rules set boundaries around human-computer inte",
-      "detail": "Proposed new rules set boundaries around human-computer interactions, amid concerns about users becoming emotionally dependentChina has proposed new ethical standards for humanoid robots aimed at stopping users becoming emotionally dependent on the machines, including installing a kill switch for robots’ “emotional mode” when acting as a companion.The government has poured large resources into the country’s robotics sector, which it sees not just as a future engine of economic growth but as a po",
-      "source": "The Guardian",
-      "source_authority": 0.85,
-      "date": "2026-12-03",
-      "score": 0.75
+      "title": "聚焦 AI 与机器人等领域：我国新增 16 个国家先进制造业集群，上海、深广韶 AI 集群在列",
+      "url": "https://www.ithome.com/1/037/122.htm",
+      "summary": "IT之家 12 月 4 日消息，工业和信息化部今日公布 2026 年国家先进制造业集群名单，上海人工智能集群、深广韶人工智能集群、杭甬人工智能集群等 16 个集群位列其中。此次公布的名单覆盖多个前沿与关键制造领域。其中，人工智能领域包含上海、深广韶（IT之家注：即深圳、广州、韶关）、杭甬集群；机器人领域包含杭甬绍台、宁苏常锡、深莞佛集群。智能网联新能源汽车领域包含芜合安宣、成渝地区集群；低空装备领域包含广深珠、浙东北、景南九集群。此外还包含新型显示、关键金属材料和稀有金属新材料等集群。工业和信息化部明确，省级工业和信息化主管部门要将国家级集群培育提升作为推动制造业高质量发展的重要任务，加强规划统筹和政策支持。国家级集群需切实组织实施好培育提升行动方案，在强化协同创新、提升先进制造能力、培育优质企业、优化产业生态、完善治理体系等方面细化举措并深入推进。集群发展促进组织要发挥专业优势和桥梁纽带作用，完善运行和服务模式。工信部将开展国家级集群发展水平跟踪评估，建立综合竞争力评价和动态调整机制。相关部门将支持优势领域率先打造一批有国际影响力的先进制造业集群，支撑建设以先进制造业为骨干的现代化产",
+      "short_summary": "IT之家 12 月 4 日消息，工业和信息化部今日公布 2026 年国家先进制造业集群名单，上海人工智能集群、深广韶人工",
+      "detail": "IT之家 12 月 4 日消息，工业和信息化部今日公布 2026 年国家先进制造业集群名单，上海人工智能集群、深广韶人工智能集群、杭甬人工智能集群等 16 个集群位列其中。此次公布的名单覆盖多个前沿与关键制造领域。其中，人工智能领域包含上海、深广韶（IT之家注：即深圳、广州、韶关）、杭甬集群；机器人领域包含杭甬绍台、宁苏常锡、深莞佛集群。智能网联新能源汽车领域包含芜合安宣、成渝地区集群；低空装备领域包含广深珠、浙东北、景南九集群。此外还包含新型显示、关键金属材料和稀有金属新材料等集群。工业和信息化部明确，省级工业和信息化主管部门要将国家级集群培育提升作为推动制造业高质量发展的重要任务，加强规划统筹和政策支持。国家级集群需切实组织实施好培育提升行动方案，在强化协同创新、提升先进制造能力、培育优质企业、优化产业生态、完善治理体系等方面细化举措并深入推进。集群发展促进组织要发挥专业优势和桥梁纽带作用，完善运行和服务模式。工信部将开展国家级集群发展水平跟踪评估，建立综合竞争力评价和动态调整机制。相关部门将支持优势领域率先打造一批有国际影响力的先进制造业集群，支撑建设以先进制造业为骨干的现代化产",
+      "source": "ITHome",
+      "source_authority": 0.75,
+      "date": "2026-12-04",
+      "score": 0.785
     },
     {
       "title": "China seeks to regulate relationships between humans and robots",
@@ -380,6 +402,17 @@
       "source_authority": 0.85,
       "date": "2026-12-04",
       "score": 0.66
+    },
+    {
+      "title": "认知成本降低74%，长程任务成功率达95%！腾讯具身智能最新成果Apexio-1.0发布",
+      "url": "https://www.qbitai.com/2026/12/514888.html",
+      "summary": "让认知与“感知行动”高效协作",
+      "short_summary": "让认知与“感知行动”高效协作",
+      "detail": "让认知与“感知行动”高效协作",
+      "source": "量子位",
+      "source_authority": 0.85,
+      "date": "2026-12-04",
+      "score": 0.655
     }
   ]
 }
