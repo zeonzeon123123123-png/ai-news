@@ -2,28 +2,6 @@
   "date": "2026-12-08",
   "category1": [
     {
-      "title": "阶跃终端 STEPX Neo 手机官宣支持微信 A2A 能力，支持一句话发消息、打电话",
-      "url": "https://www.ithome.com/1/038/695.htm",
-      "summary": "IT之家 12 月 8 日消息，阶跃终端今日宣布，旗下 STEPX Neo 手机正式支持微信 A2A 能力。经用户授权并确认后，个人智能体阶跃 Amoo 可实现一句话向微信联系人发送消息、发起语音或视频通话，为 STEPX Neo 智能体手机用户带来更加丰富与便捷的社交沟通体验。据IT之家此前报道，今年 10 月，阶跃终端首款大模型原生智能体手机 STEPX Neo 先行版正式发布，搭载骁龙 8 系芯片，采用 16GB+256GB 规格方案，并提供碳黑、硅银两种配色，软硬模三位一体全栈价（包含 STEPX Neo 手机本体、StepAOS+Step Studio、Step 系列模型） 3999 元。该机采用“复古未来美学”设计，背板融合了透明机械感与智能生命体的视觉气质，通过“42”、“user_potential”代码、图灵测试二进制、深蓝棋盘格和 Transformer 架构五个彩蛋，意在串起从科幻想象、机器智能突破到大模型发展的 AI 探索史。",
-      "short_summary": "IT之家 12 月 8 日消息，阶跃终端今日宣布，旗下 STEPX Neo 手机正式支持微信 A2A 能力。经用户授权并",
-      "detail": "IT之家 12 月 8 日消息，阶跃终端今日宣布，旗下 STEPX Neo 手机正式支持微信 A2A 能力。经用户授权并确认后，个人智能体阶跃 Amoo 可实现一句话向微信联系人发送消息、发起语音或视频通话，为 STEPX Neo 智能体手机用户带来更加丰富与便捷的社交沟通体验。据IT之家此前报道，今年 10 月，阶跃终端首款大模型原生智能体手机 STEPX Neo 先行版正式发布，搭载骁龙 8 系芯片，采用 16GB+256GB 规格方案，并提供碳黑、硅银两种配色，软硬模三位一体全栈价（包含 STEPX Neo 手机本体、StepAOS+Step Studio、Step 系列模型） 3999 元。该机采用“复古未来美学”设计，背板融合了透明机械感与智能生命体的视觉气质，通过“42”、“user_potential”代码、图灵测试二进制、深蓝棋盘格和 Transformer 架构五个彩蛋，意在串起从科幻想象、机器智能突破到大模型发展的 AI 探索史。",
-      "source": "ITHome",
-      "source_authority": 0.75,
-      "date": "2026-12-08",
-      "score": 0.8975
-    },
-    {
-      "title": "OpenAI 首款 AI 硬件曝光：甜甜圈造型，围绕 ChatGPT Dots 打造",
-      "url": "https://www.ithome.com/1/038/609.htm",
-      "summary": "IT之家 12 月 8 日消息，彭博社记者马克 · 古尔曼前天透露，OpenAI 明年将推出其首款 AI 硬件产品，这是一款围绕 ChatGPT Dots 打造的产品，设计理念与 Meta 的 Muse Charm 类似。据介绍，这款产品可能类似智能音箱，带有动画效果，甚至拥有可活动部件。古尔曼表示，该设备的造型像是甜甜圈，大小如同冰球一般。IT之家注意到，这款设备将围绕 ChatGPT Dots 作为交互核心。作为参考，Dots 本质上是为 ChatGPT 的 Computer Use 提供了一层人格化包装。获得用户授权后，它可以访问用户的电子邮件和日历，了解用户生活中的各种细节。如果用户允许 ChatGPT Wallet 管理自己的资金，Dots 甚至还能代替用户购物。",
-      "short_summary": "IT之家 12 月 8 日消息，彭博社记者马克 · 古尔曼前天透露，OpenAI 明年将推出其首款 AI 硬件产品，这是",
-      "detail": "IT之家 12 月 8 日消息，彭博社记者马克 · 古尔曼前天透露，OpenAI 明年将推出其首款 AI 硬件产品，这是一款围绕 ChatGPT Dots 打造的产品，设计理念与 Meta 的 Muse Charm 类似。据介绍，这款产品可能类似智能音箱，带有动画效果，甚至拥有可活动部件。古尔曼表示，该设备的造型像是甜甜圈，大小如同冰球一般。IT之家注意到，这款设备将围绕 ChatGPT Dots 作为交互核心。作为参考，Dots 本质上是为 ChatGPT 的 Computer Use 提供了一层人格化包装。获得用户授权后，它可以访问用户的电子邮件和日历，了解用户生活中的各种细节。如果用户允许 ChatGPT Wallet 管理自己的资金，Dots 甚至还能代替用户购物。",
-      "source": "ITHome",
-      "source_authority": 0.75,
-      "date": "2026-12-08",
-      "score": 0.8975
-    },
-    {
       "title": "Nvidia, Microsoft, and OpenAI team up to connect AI agents",
       "url": "https://www.theverge.com/ai-artificial-intelligence/1051371/nvidia-microsoft-openai-ai-agents-connect",
       "summary": "OpenAI, Nvidia, Microsoft, and Notion are backing a new initiative that aims to connect AI agents across platforms, as reported earlier by Bloomberg. In an announcement on Monday, the companies commit to adopting new and existing \"Interoperable Context\" standards that will allow them to share skills, plugins, and instructions between different AI agents: Moving forward, […]",
@@ -57,26 +35,26 @@
       "score": 0.8325
     },
     {
-      "title": "OpenAI boss says US government wants closer ties with AI firms over security risks",
-      "url": "https://www.bbc.co.uk/news/articles/c60mdjxzvrero?at_medium=RSS&at_campaign=rss",
-      "summary": "The comments follow a statement by OpenAI and Anthropic that their AI models found flaws in security systems.",
-      "short_summary": "The comments follow a statement by OpenAI and Anthropic that",
-      "detail": "The comments follow a statement by OpenAI and Anthropic that their AI models found flaws in security systems.",
-      "source": "BBC Tech",
+      "title": "An Ex-Anthropic Researcher Wants to Fix AI’s Broken Safety Testing",
+      "url": "https://www.wired.com/story/an-ex-anthropic-researcher-wants-to-fix-ais-broken-safety-testing/",
+      "summary": "Denis Shilov thinks frontier labs are engaging in “safety theater” rather than proper security testing. So he built an alternative.",
+      "short_summary": "Denis Shilov thinks frontier labs are engaging in “safety th",
+      "detail": "Denis Shilov thinks frontier labs are engaging in “safety theater” rather than proper security testing. So he built an alternative.",
+      "source": "Wired",
       "source_authority": 0.85,
-      "date": "2026-12-07",
-      "score": 0.8275
+      "date": "2026-12-08",
+      "score": 0.81
     },
     {
-      "title": "调查发现：质询英伟达黄仁勋的 23 名美国参议员中，有 19 人曾接受 Anthropic 政治捐款",
-      "url": "https://www.ithome.com/1/038/714.htm",
-      "summary": "IT之家 12 月 8 日消息，美国参议院于 12 月 3 日就 AI 芯片出口管制问题举行听证会，英伟达 CEO 黄仁勋在会上接受多名参议员质询。调查作家凯文・巴斯（Kevin Bass）12 月 4 日披露称，参与质询的 23 名参议员中，有 19 人曾接受与 Anthropic 相关的政治捐款，涉及金额合计约 120 万美元（IT之家注：现汇率约合 801.6 万元人民币）。根据美国联邦选举委员会（FEC）公开资料及相关游说登记记录，凯文・巴斯统计了 Anthropic 员工、公司政治行动委员会（PAC）以及该公司登记游说人士向参议员提供的政治捐款。其中，Anthropic 员工个人捐款为 1100940 美元，涉及 17 名参议员；Anthropic 公司捐款为 3 万美元；该公司登记游说人士个人捐款为 74800 美元，三项合计约 120 万 5740 美元。巴斯称，这些捐款几乎都发生在过去一年内。在 23 名参与质询的参议员中，只有 4 人没有查到与 Anthropic 相关的资金往来记录，分别是伊丽莎白・沃伦（Elizabeth Warren）、汤姆・蒂利斯（Thom T",
-      "short_summary": "IT之家 12 月 8 日消息，美国参议院于 12 月 3 日就 AI 芯片出口管制问题举行听证会，英伟达 CEO 黄仁",
-      "detail": "IT之家 12 月 8 日消息，美国参议院于 12 月 3 日就 AI 芯片出口管制问题举行听证会，英伟达 CEO 黄仁勋在会上接受多名参议员质询。调查作家凯文・巴斯（Kevin Bass）12 月 4 日披露称，参与质询的 23 名参议员中，有 19 人曾接受与 Anthropic 相关的政治捐款，涉及金额合计约 120 万美元（IT之家注：现汇率约合 801.6 万元人民币）。根据美国联邦选举委员会（FEC）公开资料及相关游说登记记录，凯文・巴斯统计了 Anthropic 员工、公司政治行动委员会（PAC）以及该公司登记游说人士向参议员提供的政治捐款。其中，Anthropic 员工个人捐款为 1100940 美元，涉及 17 名参议员；Anthropic 公司捐款为 3 万美元；该公司登记游说人士个人捐款为 74800 美元，三项合计约 120 万 5740 美元。巴斯称，这些捐款几乎都发生在过去一年内。在 23 名参与质询的参议员中，只有 4 人没有查到与 Anthropic 相关的资金往来记录，分别是伊丽莎白・沃伦（Elizabeth Warren）、汤姆・蒂利斯（Thom T",
-      "source": "ITHome",
-      "source_authority": 0.75,
+      "title": "Inside OpenAI’s Scramble to Stop A.I. Agents From Going Rogue",
+      "url": "https://www.nytimes.com/2026/12/08/science/openai-artificial-intelligence-rogue-misalignment.html",
+      "summary": "The company is trying to better understand what happens inside an A.I. model and create new ways of policing systems during training.",
+      "short_summary": "The company is trying to better understand what happens insi",
+      "detail": "The company is trying to better understand what happens inside an A.I. model and create new ways of policing systems during training.",
+      "source": "NYT",
+      "source_authority": 0.9,
       "date": "2026-12-08",
-      "score": 0.8225
+      "score": 0.8
     },
     {
       "title": "Keeping Pace With Advanced Packaging: The Case For Adaptable X-Ray Metrology",
@@ -110,26 +88,59 @@
       "source_authority": 0.9,
       "date": "2026-12-07",
       "score": 0.755
+    },
+    {
+      "title": "‘British FBI’ may fall outside freedom of information laws, rights groups warn",
+      "url": "https://www.theguardian.com/uk-news/2026/dec/08/national-police-service-british-fbi-freedom-of-information-rights-groups",
+      "summary": "The planned National Police Service will oversee counter-terrorism policing and the use of AI to identify suspectsA planned national police body with sweeping powers over counter-terrorism and policing algorithms may be shielded from freedom of information (FoI) laws, civil liberties groups have warned.The government has promised the biggest police overhaul in more than six decades, with a National Police Service (NPS) – previously labelled the British FBI – set to be the jewel in the crown. Con",
+      "short_summary": "The planned National Police Service will oversee counter-ter",
+      "detail": "The planned National Police Service will oversee counter-terrorism policing and the use of AI to identify suspectsA planned national police body with sweeping powers over counter-terrorism and policing algorithms may be shielded from freedom of information (FoI) laws, civil liberties groups have warned.The government has promised the biggest police overhaul in more than six decades, with a National Police Service (NPS) – previously labelled the British FBI – set to be the jewel in the crown. Con",
+      "source": "The Guardian",
+      "source_authority": 0.85,
+      "date": "2026-12-08",
+      "score": 0.705
     }
   ],
   "category2": [
     {
       "title": "New York Times sues Elon Musk’s AI company for copyright infringement",
       "url": "https://www.theguardian.com/science/2026/dec/08/new-york-times-sues-elon-musks-ai-company-for-copyright-infringement",
-      "summary": "The lawsuit against SpaceXSI seeks billions of dollars in damages and claims AI chatbot Grok ‘recites Times content verbatim’The New York Times has sued SpaceXSI in San Francisco federal court, alleging Elon Musk’s ⁠company misused millions ⁠of the ​news organisation’s articles without permission to train its AI-powered chatbot Grok.The lawsuit on Monday requests billions of dollars in damages, claiming SpaceXSI ⁠infringes the Times’ copyrights and diverts its web traffic to Grok. Continue readi",
-      "short_summary": "The lawsuit against SpaceXSI seeks billions of dollars in da",
-      "detail": "The lawsuit against SpaceXSI seeks billions of dollars in damages and claims AI chatbot Grok ‘recites Times content verbatim’The New York Times has sued SpaceXSI in San Francisco federal court, alleging Elon Musk’s ⁠company misused millions ⁠of the ​news organisation’s articles without permission to train its AI-powered chatbot Grok.The lawsuit on Monday requests billions of dollars in damages, claiming SpaceXSI ⁠infringes the Times’ copyrights and diverts its web traffic to Grok. Continue readi",
+      "summary": "Lawsuit against SpaceXSI seeks billions in damages and claims Grok chatbot ‘recites Times content verbatim’The New York Times has sued Elon Musk’s ⁠artificial intelligence company, claiming it misused millions ⁠of the ​news organisation’s articles without permission to train its Grok chatbot.The lawsuit filed in San Francisco’s federal court on Monday requests billions of dollars in damages, claiming SpaceX Super Intelligence (SpaceXSI) ⁠infringes the Times’s copyrights and diverts its web traff",
+      "short_summary": "Lawsuit against SpaceXSI seeks billions in damages and claim",
+      "detail": "Lawsuit against SpaceXSI seeks billions in damages and claims Grok chatbot ‘recites Times content verbatim’The New York Times has sued Elon Musk’s ⁠artificial intelligence company, claiming it misused millions ⁠of the ​news organisation’s articles without permission to train its Grok chatbot.The lawsuit filed in San Francisco’s federal court on Monday requests billions of dollars in damages, claiming SpaceX Super Intelligence (SpaceXSI) ⁠infringes the Times’s copyrights and diverts its web traff",
       "source": "The Guardian",
       "source_authority": 0.85,
       "date": "2026-12-08",
-      "score": 0.9025
+      "score": 0.8575
     },
     {
-      "title": "UK under-16s social media ban could apply to 150 online services",
+      "title": "研究人员曝光黑客在 GitHub 批量创建虚假热门软件仓库，以此传播 ClickFix 信息窃取恶意软件",
+      "url": "https://www.ithome.com/1/038/780.htm",
+      "summary": "IT之家 12 月 8 日消息，安全研究人员 MAT Armel 发文，透露黑客在 GitHub 建立大量虚假的 GitHub 仓库，冒充 ChatGPT、Zoom、VMware Workstation、Adobe Premiere Pro 和 Docker Desktop 等热门软件，以此传播 ClickFix 信息窃取恶意软件。根据 Armel 发布的调查报告，攻击者于 11 月 22 日在不到 40 分钟内创建了 214 个 GitHub 账号。仅仅两天后，这些账号便创建了 215 个虚假软件仓库，并通过人为刷高 Star 数量，让仓库看起来更加可信。事实上，这些虚假仓库并不包含其宣传的软件，而是通过 README 文件引导访问者前往黑客架设的所谓“软件下载网站”。用户点击网站上的“下载”按钮后，并不会获得软件安装包，而是会看到一份操作指南，要求用户打开 Windows“运行”窗口或 PowerShell 执行所谓“安装命令”。如果用户信以为真执行所谓“安装命令”，电脑会从攻击者控制的网站下载一段脚本。该脚本会关闭 Windows SmartScreen，并将自身添加到 Wind",
+      "short_summary": "IT之家 12 月 8 日消息，安全研究人员 MAT Armel 发文，透露黑客在 GitHub 建立大量虚假的 Git",
+      "detail": "IT之家 12 月 8 日消息，安全研究人员 MAT Armel 发文，透露黑客在 GitHub 建立大量虚假的 GitHub 仓库，冒充 ChatGPT、Zoom、VMware Workstation、Adobe Premiere Pro 和 Docker Desktop 等热门软件，以此传播 ClickFix 信息窃取恶意软件。根据 Armel 发布的调查报告，攻击者于 11 月 22 日在不到 40 分钟内创建了 214 个 GitHub 账号。仅仅两天后，这些账号便创建了 215 个虚假软件仓库，并通过人为刷高 Star 数量，让仓库看起来更加可信。事实上，这些虚假仓库并不包含其宣传的软件，而是通过 README 文件引导访问者前往黑客架设的所谓“软件下载网站”。用户点击网站上的“下载”按钮后，并不会获得软件安装包，而是会看到一份操作指南，要求用户打开 Windows“运行”窗口或 PowerShell 执行所谓“安装命令”。如果用户信以为真执行所谓“安装命令”，电脑会从攻击者控制的网站下载一段脚本。该脚本会关闭 Windows SmartScreen，并将自身添加到 Wind",
+      "source": "ITHome",
+      "source_authority": 0.75,
+      "date": "2026-12-08",
+      "score": 0.83
+    },
+    {
+      "title": "Inco AI wants to speed up AI inference using, you guessed it, AI agents",
+      "url": "https://techcrunch.com/2026/12/08/inco-ai-wants-to-speed-up-ai-inference-using-you-guessed-it-ai-agents/",
+      "summary": "Inco, a six-month-old startup that just raised $45 million, uses AI agents to make other AI run faster and cheaper, but because the chips it needs are expensive and its research is free for anyone to use, it's betting that its hard-earned engineering know-how will keep it ahead.",
+      "short_summary": "Inco, a six-month-old startup that just raised $45 million, ",
+      "detail": "Inco, a six-month-old startup that just raised $45 million, uses AI agents to make other AI run faster and cheaper, but because the chips it needs are expensive and its research is free for anyone to use, it's betting that its hard-earned engineering know-how will keep it ahead.",
+      "source": "TechCrunch",
+      "source_authority": 0.95,
+      "date": "2026-12-08",
+      "score": 0.785
+    },
+    {
+      "title": "British under-16s may be banned from up to 150 social media sites",
       "url": "https://www.theguardian.com/uk-news/2026/dec/07/uk-under-16s-social-media-ban-could-apply-to-150-online-services",
-      "summary": "Restriction is expected to affect platforms where users can view each other’s content and have either an infinite feed or recommendation algorithmBritish teenagers could be barred from accessing up to 150 online services next year under proposals that go much further than the pioneering social media restrictions introduced in Australia.A minimum age of 16 for accessing social media sites will be introduced on 26 May and is expected to cover popular platforms such as YouTube, Instagram, TikTok, F",
-      "short_summary": "Restriction is expected to affect platforms where users can ",
-      "detail": "Restriction is expected to affect platforms where users can view each other’s content and have either an infinite feed or recommendation algorithmBritish teenagers could be barred from accessing up to 150 online services next year under proposals that go much further than the pioneering social media restrictions introduced in Australia.A minimum age of 16 for accessing social media sites will be introduced on 26 May and is expected to cover popular platforms such as YouTube, Instagram, TikTok, F",
+      "summary": "Restriction expected to affect platforms where users can view each other’s content and have either an infinite feed or recommendation algorithmBritish teenagers could be barred from accessing up to 150 online services next year under proposals that go much further than the pioneering social media restrictions introduced in Australia.A minimum age of 16 for accessing social media sites will be introduced on 26 May and is expected to cover popular platforms such as YouTube, Instagram, TikTok, Face",
+      "short_summary": "Restriction expected to affect platforms where users can vie",
+      "detail": "Restriction expected to affect platforms where users can view each other’s content and have either an infinite feed or recommendation algorithmBritish teenagers could be barred from accessing up to 150 online services next year under proposals that go much further than the pioneering social media restrictions introduced in Australia.A minimum age of 16 for accessing social media sites will be introduced on 26 May and is expected to cover popular platforms such as YouTube, Instagram, TikTok, Face",
       "source": "The Guardian",
       "source_authority": 0.85,
       "date": "2026-12-08",
@@ -147,22 +158,22 @@
       "score": 0.7375
     },
     {
-      "title": "卢伟冰谈小米 18 定价：网友猜的 4999 元起，我们确实做不到",
-      "url": "https://www.ithome.com/1/038/634.htm",
-      "summary": "IT之家 12 月 8 日消息，小米集团合伙人 / 总裁、手机部总裁、小米品牌总经理卢伟冰今日在微博发文，谈到小米 18 手机的定价、开售时间等问题。卢伟冰表示，从目前行业趋势来看，明年内存等成本还会涨，所以觉得有需要就可以买新机，不必一直等。小米 18 将在 12 月 10 日发布后立刻开售。谈到该机的定价策略时卢伟冰表示，目前行业内基本所有 2nm 旗舰机，补贴前的最低售价都是 5699，并且产品配置上多少都有取舍。而小米 18 定位是一台“标准版 Pro”，拥有 2nm 旗舰平台、双两亿双大底影像、大电池、超级像素屏等，马达、扬声器等配置都是“行业顶级”。最终的定价他们还在讨论，但网友猜的 4999 元起，他们确实做不到。据IT之家此前报道，卢伟冰昨日表示，内存涨价是全手机行业共同面对的命题。这一年来，每家厂商都非常努力、竭尽全力。但行业里每个从业者都清楚，这一轮内存涨价远未结束，手机价格接下来还会继续上涨。",
-      "short_summary": "IT之家 12 月 8 日消息，小米集团合伙人 / 总裁、手机部总裁、小米品牌总经理卢伟冰今日在微博发文，谈到小米 18",
-      "detail": "IT之家 12 月 8 日消息，小米集团合伙人 / 总裁、手机部总裁、小米品牌总经理卢伟冰今日在微博发文，谈到小米 18 手机的定价、开售时间等问题。卢伟冰表示，从目前行业趋势来看，明年内存等成本还会涨，所以觉得有需要就可以买新机，不必一直等。小米 18 将在 12 月 10 日发布后立刻开售。谈到该机的定价策略时卢伟冰表示，目前行业内基本所有 2nm 旗舰机，补贴前的最低售价都是 5699，并且产品配置上多少都有取舍。而小米 18 定位是一台“标准版 Pro”，拥有 2nm 旗舰平台、双两亿双大底影像、大电池、超级像素屏等，马达、扬声器等配置都是“行业顶级”。最终的定价他们还在讨论，但网友猜的 4999 元起，他们确实做不到。据IT之家此前报道，卢伟冰昨日表示，内存涨价是全手机行业共同面对的命题。这一年来，每家厂商都非常努力、竭尽全力。但行业里每个从业者都清楚，这一轮内存涨价远未结束，手机价格接下来还会继续上涨。",
+      "title": "小牛 NX 风速 Plus 电动摩托车上市：85km/h 极速，5299 元",
+      "url": "https://www.ithome.com/1/038/825.htm",
+      "summary": "IT之家 12 月 8 日消息，小牛 NX 风速 Plus 电动摩托车已于昨晚上市，官方指导价 5799 元，首发直降 500 元，限时一口价 5299 元（含 600 元电池），到店自提。京东小牛 NX 风速 PLUS 电动摩托车智能长续航高速通勤外卖男女骑手电瓶代步电摩（含 600 元电池）5299 元直达链接这款新车主打速度，Boost 模式下极速可达 85km/h，0-50km/h 加速仅需 4.71s，相较 NX 风速款 80km/h、传统品牌 55km/h 的极速水平有明显提升。动力方面，新车搭载 12 寸高性能电机，额定功率 3600W，峰值输入功率突破 5400W；配备 288A 大电流 AI 控制器，爬坡角度可达 20 度，支持双人载物轻松上坡。新车还配备 AI 变频超频风扇，转速达 4000 转，散热能力较上代提升 136%，在 80km/h 速度行驶 40 分钟场景下可将控制器温度从 77℃ 降至 47℃；风扇防尘抗水达 IP67，寿命约 70000 小时。空间方面，新车配备 40L 加深座桶（IT之家注：尺寸为 230mm × 200mm × 560mm）；同时",
+      "short_summary": "IT之家 12 月 8 日消息，小牛 NX 风速 Plus 电动摩托车已于昨晚上市，官方指导价 5799 元，首发直降 ",
+      "detail": "IT之家 12 月 8 日消息，小牛 NX 风速 Plus 电动摩托车已于昨晚上市，官方指导价 5799 元，首发直降 500 元，限时一口价 5299 元（含 600 元电池），到店自提。京东小牛 NX 风速 PLUS 电动摩托车智能长续航高速通勤外卖男女骑手电瓶代步电摩（含 600 元电池）5299 元直达链接这款新车主打速度，Boost 模式下极速可达 85km/h，0-50km/h 加速仅需 4.71s，相较 NX 风速款 80km/h、传统品牌 55km/h 的极速水平有明显提升。动力方面，新车搭载 12 寸高性能电机，额定功率 3600W，峰值输入功率突破 5400W；配备 288A 大电流 AI 控制器，爬坡角度可达 20 度，支持双人载物轻松上坡。新车还配备 AI 变频超频风扇，转速达 4000 转，散热能力较上代提升 136%，在 80km/h 速度行驶 40 分钟场景下可将控制器温度从 77℃ 降至 47℃；风扇防尘抗水达 IP67，寿命约 70000 小时。空间方面，新车配备 40L 加深座桶（IT之家注：尺寸为 230mm × 200mm × 560mm）；同时",
       "source": "ITHome",
       "source_authority": 0.75,
       "date": "2026-12-08",
       "score": 0.7325
     },
     {
-      "title": "腾讯《归环》「再日谈测试」开启招募，PC 推荐 i7-10700、16GB 内存及 RTX 3060 级配置",
-      "url": "https://www.ithome.com/1/038/704.htm",
-      "summary": "IT之家 12 月 8 日消息，由腾讯萨罗斯工作室（Saroasis Studios）研发的全新时间循环题材开放世界 RPG 二游《归环》「再日谈测试」今日开启招募，并同步公开全新 PV。在《归环》中，玩家将在游戏中作为预言中的“归还者”，踏上亚达尔大陆，在一次次回到起点后，带着上一周目留下的信息，重新做出命运的选择。本次测试为限量删档不计费测试，玩家填写招募问卷即有机会获取资格，招募截止与测试开启时间将另行通知。本次测试支持 Windows PC 以及移动端（安卓、iOS）平台，暂不支持鸿蒙系统（HarmonyOS）。官方提示，测试资格将与首次登录的设备绑定，仅限一台 PC 和一台移动端设备。PC 端最低要求 Win10 系统、i5-10400 或 R7 2700X 处理器、8GB 内存及 GTX 1060 等显卡，需预留 80GB 固态硬盘空间；推荐配置则为 i7-10700、16GB 内存及 RTX 3060 等级别显卡。移动端方面，iOS 最低需 iPhone 13 Pro 或 A15 芯片设备，推荐 iPhone 15 Pro 或 A17 Pro 设备。安卓端最低搭载骁龙 8",
-      "short_summary": "IT之家 12 月 8 日消息，由腾讯萨罗斯工作室（Saroasis Studios）研发的全新时间循环题材开放世界 R",
-      "detail": "IT之家 12 月 8 日消息，由腾讯萨罗斯工作室（Saroasis Studios）研发的全新时间循环题材开放世界 RPG 二游《归环》「再日谈测试」今日开启招募，并同步公开全新 PV。在《归环》中，玩家将在游戏中作为预言中的“归还者”，踏上亚达尔大陆，在一次次回到起点后，带着上一周目留下的信息，重新做出命运的选择。本次测试为限量删档不计费测试，玩家填写招募问卷即有机会获取资格，招募截止与测试开启时间将另行通知。本次测试支持 Windows PC 以及移动端（安卓、iOS）平台，暂不支持鸿蒙系统（HarmonyOS）。官方提示，测试资格将与首次登录的设备绑定，仅限一台 PC 和一台移动端设备。PC 端最低要求 Win10 系统、i5-10400 或 R7 2700X 处理器、8GB 内存及 GTX 1060 等显卡，需预留 80GB 固态硬盘空间；推荐配置则为 i7-10700、16GB 内存及 RTX 3060 等级别显卡。移动端方面，iOS 最低需 iPhone 13 Pro 或 A15 芯片设备，推荐 iPhone 15 Pro 或 A17 Pro 设备。安卓端最低搭载骁龙 8",
+      "title": "雷蛇毒蝰 V4 专业版 [碳纤维] 今日开售：重量降至约 47 克，1999 元",
+      "url": "https://www.ithome.com/1/038/839.htm",
+      "summary": "IT之家 12 月 8 日消息，雷蛇官方宣布，全新的毒蝰 V4 专业版 [碳纤维] 将于今晚 20:00 正式开售，官方定价 1999 元（IT之家注：炼狱蝰蛇 V4 Pro 碳纤维版此前已开售，同样 1999 元）。据雷蛇官方介绍，碳纤维版本的最大变化在于外壳材质。毒蝰 V4 专业版碳纤维版采用干式碳纤维外壳，重量进一步降至 47 克，相比普通版黑色款的 49 克减轻约 2 克。毒蝰 V4 专业版搭载第三代 Razer Focus Pro 50K 光学传感器，最高支持 50000 DPI，配备第四代 Razer 光学鼠标微动，标称寿命约 1 亿次点击，并采用 Razer 光学鼠标滚轮。京东雷蛇（Razer）毒蝰 V4 专业版 碳纤维无线鼠标碳纤维 47g 轻量化 50K 传感器 无线 8K 电竞游戏【拆封后不支持七无退货】1999 元直达链接京东雷蛇（Razer）炼狱蝰蛇 V4 专业版 碳纤维无线鼠标 49g 轻量化 50K 光学传感器 无线 8K【拆封后不支持七无退货】1999 元直达链接京东 11.11 无门槛红包 面额至高 26888 元，每天抽 3 次：点此抽红包。淘宝 11",
+      "short_summary": "IT之家 12 月 8 日消息，雷蛇官方宣布，全新的毒蝰 V4 专业版 [碳纤维] 将于今晚 20:00 正式开售，官方",
+      "detail": "IT之家 12 月 8 日消息，雷蛇官方宣布，全新的毒蝰 V4 专业版 [碳纤维] 将于今晚 20:00 正式开售，官方定价 1999 元（IT之家注：炼狱蝰蛇 V4 Pro 碳纤维版此前已开售，同样 1999 元）。据雷蛇官方介绍，碳纤维版本的最大变化在于外壳材质。毒蝰 V4 专业版碳纤维版采用干式碳纤维外壳，重量进一步降至 47 克，相比普通版黑色款的 49 克减轻约 2 克。毒蝰 V4 专业版搭载第三代 Razer Focus Pro 50K 光学传感器，最高支持 50000 DPI，配备第四代 Razer 光学鼠标微动，标称寿命约 1 亿次点击，并采用 Razer 光学鼠标滚轮。京东雷蛇（Razer）毒蝰 V4 专业版 碳纤维无线鼠标碳纤维 47g 轻量化 50K 传感器 无线 8K 电竞游戏【拆封后不支持七无退货】1999 元直达链接京东雷蛇（Razer）炼狱蝰蛇 V4 专业版 碳纤维无线鼠标 49g 轻量化 50K 光学传感器 无线 8K【拆封后不支持七无退货】1999 元直达链接京东 11.11 无门槛红包 面额至高 26888 元，每天抽 3 次：点此抽红包。淘宝 11",
       "source": "ITHome",
       "source_authority": 0.75,
       "date": "2026-12-08",
@@ -191,17 +202,6 @@
       "score": 0.685
     },
     {
-      "title": "2199 → 国补后 1159 元：虎牌 TIGER 进口 IH 电磁加热土锅釜电饭煲 12.12 新低",
-      "url": "https://www.ithome.com/1/038/675.htm",
-      "summary": "虎牌 TIGER 原装进口 IH 电磁加热土锅釜电饭煲 JKT-D10C-KZ 日常 2199 元，配 3 层土锅釜胆，支持双层 IH 电磁加热。今日京东自营 12.12 叠加下方优惠，PLUS 会员低至 1159 元即可入手。先领 8 折 12.12 补贴券：点此领券下单时选择“以旧换新” → 个护健康 → 电动牙刷（不回收）实付 1256 元晒单种草返 100 元 E 卡 *，折合仅需 1156 元新低：京东虎牌电饭煲 Pro 3L 原装进口 JKT-D10C-KZ 以旧换新 1256 元直达链接种草返 100 元 E 卡：此活动 1 个自然月内限申请 1 次，1 个自然年内限申请 4 次。此款配 3 层复合土锅釜胆：3 层 1.5mm 内胆：铝合金和纯铝的复合层内胆内外侧均有陶土颗粒土锅涂层有效导热和储蓄热量，让食物受热更均匀。锅内侧的远红外土锅涂层：在沸腾时提高远红外效果，可以产生如土锅般均匀细小的气泡。锅内土锅对流：提高远红外效果，在加热过程中产生均匀细小的气泡，让每一粒米都充分吸收水分。",
-      "short_summary": "虎牌 TIGER 原装进口 IH 电磁加热土锅釜电饭煲 JKT-D10C-KZ 日常 2199 元，配 3 层土锅釜胆，",
-      "detail": "虎牌 TIGER 原装进口 IH 电磁加热土锅釜电饭煲 JKT-D10C-KZ 日常 2199 元，配 3 层土锅釜胆，支持双层 IH 电磁加热。今日京东自营 12.12 叠加下方优惠，PLUS 会员低至 1159 元即可入手。先领 8 折 12.12 补贴券：点此领券下单时选择“以旧换新” → 个护健康 → 电动牙刷（不回收）实付 1256 元晒单种草返 100 元 E 卡 *，折合仅需 1156 元新低：京东虎牌电饭煲 Pro 3L 原装进口 JKT-D10C-KZ 以旧换新 1256 元直达链接种草返 100 元 E 卡：此活动 1 个自然月内限申请 1 次，1 个自然年内限申请 4 次。此款配 3 层复合土锅釜胆：3 层 1.5mm 内胆：铝合金和纯铝的复合层内胆内外侧均有陶土颗粒土锅涂层有效导热和储蓄热量，让食物受热更均匀。锅内侧的远红外土锅涂层：在沸腾时提高远红外效果，可以产生如土锅般均匀细小的气泡。锅内土锅对流：提高远红外效果，在加热过程中产生均匀细小的气泡，让每一粒米都充分吸收水分。",
-      "source": "ITHome",
-      "source_authority": 0.75,
-      "date": "2026-12-08",
-      "score": 0.665
-    },
-    {
       "title": "Beyond The Silicon Age: Part 1",
       "url": "https://semiengineering.com/beyond-the-silicon-age-part-1/",
       "summary": "How advanced manufacturing technologies are challenging traditional semiconductor production.\nThe post Beyond The Silicon Age: Part 1 appeared first on Semiconductor Engineering.",
@@ -211,31 +211,9 @@
       "source_authority": 0.85,
       "date": "2026-12-08",
       "score": 0.665
-    },
-    {
-      "title": "AI is raising concerns over digital security: tell us how you are responding",
-      "url": "https://www.theguardian.com/technology/2026/dec/07/ai-is-raising-concerns-over-digital-security-tell-us-how-you-are-responding",
-      "summary": "How do you feel about the recent run of cyber-attacks and warnings? Have you changed your behaviour? Are you using low-tech alternatives?   Concerns are growing about threats to the security of digital systems, amid a spate of cyber-attacks on high-profile businesses and institutions, warnings that AI is adding to the threat and fears about future vulnerabilities in encryption.Areas that are at risk include online shopping, internet banking, email privacy and corporate computer systems. Continue",
-      "short_summary": "How do you feel about the recent run of cyber-attacks and wa",
-      "detail": "How do you feel about the recent run of cyber-attacks and warnings? Have you changed your behaviour? Are you using low-tech alternatives?   Concerns are growing about threats to the security of digital systems, amid a spate of cyber-attacks on high-profile businesses and institutions, warnings that AI is adding to the threat and fears about future vulnerabilities in encryption.Areas that are at risk include online shopping, internet banking, email privacy and corporate computer systems. Continue",
-      "source": "The Guardian",
-      "source_authority": 0.85,
-      "date": "2026-12-07",
-      "score": 0.66
     }
   ],
   "category3": [
-    {
-      "title": "中芯国际联创谢志峰：存储芯片就是超级周期，没有泡沫！2032 年中美芯片产业并驾齐驱",
-      "url": "https://www.ithome.com/1/038/626.htm",
-      "summary": "IT之家 12 月 8 日消息，据中国基金报报道，记者专访了在半导体行业从业 40 年的上海安纳芯集成电路有限公司创始人兼董事长谢志峰。▲ 图源：上海科学与技术协会委员谢志峰微博截图报道提到，在谈及存储芯片是“超级周期”还是“超级泡沫”时，谢志峰直言，这就是超级周期，没有泡沫。需求方面，保守估计 5 年以后算力需求上涨 5—10 倍，但供给方面 5 年产能只能勉强翻倍。缺口怎么弥补？补不上，物理空间不可能。他表示，在全球集成电路 68 年的历史中，行业销售额的平均年增长率为 10% 左右。但去年到今年增长达 100%，其中 70%—80% 的增长来自产品涨价，20%—30% 来自销售量的增加。这在历史上从未有过。从摩尔定律来看，芯片产品应该是越做越便宜，大概每两年成本减半。在这种情况下，实际上利润应该是翻了 4 倍。造成这种现象的根本原因是 AI 超级周期来了。而从基本的供求关系来看，这不是泡沫，而是真实的需求。关于芯片关键核心技术攻关方面，谢志峰认为中国在集成电路的关键核心技术领域必须要突破，一定会突破，这没有退路。就是完全自己干，不需要依赖外国，决定性的自主安全可控。而且是全链条推",
-      "short_summary": "IT之家 12 月 8 日消息，据中国基金报报道，记者专访了在半导体行业从业 40 年的上海安纳芯集成电路有限公司创始人",
-      "detail": "IT之家 12 月 8 日消息，据中国基金报报道，记者专访了在半导体行业从业 40 年的上海安纳芯集成电路有限公司创始人兼董事长谢志峰。▲ 图源：上海科学与技术协会委员谢志峰微博截图报道提到，在谈及存储芯片是“超级周期”还是“超级泡沫”时，谢志峰直言，这就是超级周期，没有泡沫。需求方面，保守估计 5 年以后算力需求上涨 5—10 倍，但供给方面 5 年产能只能勉强翻倍。缺口怎么弥补？补不上，物理空间不可能。他表示，在全球集成电路 68 年的历史中，行业销售额的平均年增长率为 10% 左右。但去年到今年增长达 100%，其中 70%—80% 的增长来自产品涨价，20%—30% 来自销售量的增加。这在历史上从未有过。从摩尔定律来看，芯片产品应该是越做越便宜，大概每两年成本减半。在这种情况下，实际上利润应该是翻了 4 倍。造成这种现象的根本原因是 AI 超级周期来了。而从基本的供求关系来看，这不是泡沫，而是真实的需求。关于芯片关键核心技术攻关方面，谢志峰认为中国在集成电路的关键核心技术领域必须要突破，一定会突破，这没有退路。就是完全自己干，不需要依赖外国，决定性的自主安全可控。而且是全链条推",
-      "source": "ITHome",
-      "source_authority": 0.75,
-      "date": "2026-12-08",
-      "score": 0.83
-    },
     {
       "title": "How China Exploited a Loophole to Gain Access to Nvidia Chips and American Money",
       "url": "https://www.nytimes.com/2026/12/07/technology/nvidia-chips-wall-street-china-southeast-asia.html",
@@ -259,17 +237,6 @@
       "score": 0.7525
     },
     {
-      "title": "酷冷至尊冰神 G360 龙影 2 代水冷散热器性能版无光版发售，659 元",
-      "url": "https://www.ithome.com/1/038/635.htm",
-      "summary": "IT之家 12 月 8 日消息，酷冷至尊现已在京东上架冰神 G360 龙影 2 代性能版无光版一体式水冷散热器，定价为 659 元。京东酷冷至尊冰神 G360 龙影 2 代 CPU 水冷散热器 659 元直达链接该产品采用白色主色调，兼容 Intel LGA 1851/1700/1200/1150/1151/1155/1156 与 AMD AM5/AM4 平台。冷头尺寸为 92.5 x 87 x 39 mm，水泵厚度为 30 mm，外形纤薄。产品配备可互换的磁吸顶盖，包含白色基础顶盖、金属质感顶盖及白色 VRM 风扇款顶盖（尺寸 85.0 x 78.5 x 25.5 mm），并附带 2 个固定水冷管夹。该产品冷排采用铝材质，尺寸为 394 x 119.2 x 29 mm，厚度由 27 mm 增至 29 mm，有助于扩大热交换面积。水泵转速为 3400 ± 300 RPM，采用 4 Pin PWM 接口，噪声水平为 25 dB(A)，MTTF 大于 210,000 小时。该产品水冷管采用工业级 EPDM 材质，耐温测试达 150℃。随附的 VRM 风扇款顶盖转速范围为 690 ~ 400",
-      "short_summary": "IT之家 12 月 8 日消息，酷冷至尊现已在京东上架冰神 G360 龙影 2 代性能版无光版一体式水冷散热器，定价为 ",
-      "detail": "IT之家 12 月 8 日消息，酷冷至尊现已在京东上架冰神 G360 龙影 2 代性能版无光版一体式水冷散热器，定价为 659 元。京东酷冷至尊冰神 G360 龙影 2 代 CPU 水冷散热器 659 元直达链接该产品采用白色主色调，兼容 Intel LGA 1851/1700/1200/1150/1151/1155/1156 与 AMD AM5/AM4 平台。冷头尺寸为 92.5 x 87 x 39 mm，水泵厚度为 30 mm，外形纤薄。产品配备可互换的磁吸顶盖，包含白色基础顶盖、金属质感顶盖及白色 VRM 风扇款顶盖（尺寸 85.0 x 78.5 x 25.5 mm），并附带 2 个固定水冷管夹。该产品冷排采用铝材质，尺寸为 394 x 119.2 x 29 mm，厚度由 27 mm 增至 29 mm，有助于扩大热交换面积。水泵转速为 3400 ± 300 RPM，采用 4 Pin PWM 接口，噪声水平为 25 dB(A)，MTTF 大于 210,000 小时。该产品水冷管采用工业级 EPDM 材质，耐温测试达 150℃。随附的 VRM 风扇款顶盖转速范围为 690 ~ 400",
-      "source": "ITHome",
-      "source_authority": 0.75,
-      "date": "2026-12-08",
-      "score": 0.74
-    },
-    {
       "title": "Re-Architecting Analytics Around Workflows, Semiconductor-Specific Compute Engine",
       "url": "https://semiengineering.com/re-architecting-analytics-around-workflows-semiconductor-specific-compute-engine/",
       "summary": "A new architecture combines the data platform, scalable compute, agentic AI, and edge deployment. \nThe post Re-Architecting Analytics Around Workflows, Semiconductor-Specific Compute Engine appeared first on Semiconductor Engineering.",
@@ -281,15 +248,15 @@
       "score": 0.73
     },
     {
-      "title": "伯恩斯坦下调美光、三星电子、SK 海力士评级，预计内存市场到 2028 年回归常态",
-      "url": "https://www.ithome.com/1/038/670.htm",
-      "summary": "IT之家 12 月 8 日消息，投行伯恩斯坦下调美光、三星电子、SK 海力士评级，提示存储芯片价格见顶时间可能早于市场预期。伯恩斯坦分析师 Mark Li 下调了美光整体评级，目标价下调 41.5%，由 1,300 美元（IT之家注：现汇率约合 8,684 元人民币）降至 760 美元（现汇率约合 5,077 元人民币）。他预计 NAND 闪存价格将在六个月内触顶，DRAM 价格在十二个月内触顶，市场到 2028 年回归常态。其判断依据是现货价格走弱，订单下滑。伯恩斯坦同时下调其余两家目标价：三星电子由 44 万韩元（现汇率约合 2,228 元人民币）下调至 23 万韩元（现汇率约合 1,164 元人民币）；SK 海力士由 270 万韩元（现汇率约合 13,670 元人民币）下调至 160 万韩元（现汇率约合 8,101 元人民币）。Li 认为，相较于 HBM（高带宽内存），普通 DRAM 明年的价格与需求承压会更明显。",
-      "short_summary": "IT之家 12 月 8 日消息，投行伯恩斯坦下调美光、三星电子、SK 海力士评级，提示存储芯片价格见顶时间可能早于市场预",
-      "detail": "IT之家 12 月 8 日消息，投行伯恩斯坦下调美光、三星电子、SK 海力士评级，提示存储芯片价格见顶时间可能早于市场预期。伯恩斯坦分析师 Mark Li 下调了美光整体评级，目标价下调 41.5%，由 1,300 美元（IT之家注：现汇率约合 8,684 元人民币）降至 760 美元（现汇率约合 5,077 元人民币）。他预计 NAND 闪存价格将在六个月内触顶，DRAM 价格在十二个月内触顶，市场到 2028 年回归常态。其判断依据是现货价格走弱，订单下滑。伯恩斯坦同时下调其余两家目标价：三星电子由 44 万韩元（现汇率约合 2,228 元人民币）下调至 23 万韩元（现汇率约合 1,164 元人民币）；SK 海力士由 270 万韩元（现汇率约合 13,670 元人民币）下调至 160 万韩元（现汇率约合 8,101 元人民币）。Li 认为，相较于 HBM（高带宽内存），普通 DRAM 明年的价格与需求承压会更明显。",
-      "source": "ITHome",
-      "source_authority": 0.75,
+      "title": "Why nostalgia and retro tech went mainstream this year",
+      "url": "https://www.technologyreview.com/2026/12/08/1150606/nostalgia-retro-tech-mainstream/",
+      "summary": "Kari Lawler isn’t your typical twentysomething. Talk of the latest smartphone is not her vibe. But mention the Commodore Amiga A500, a computer released in 1987, and her eyes light up. Lawler, a YouTuber, has amassed 100,000 followers by tinkering with old technology, from Game Boys to early-1980s speech synthesizers.  As befits a streamer whose…",
+      "short_summary": "Kari Lawler isn’t your typical twentysomething. Talk of the ",
+      "detail": "Kari Lawler isn’t your typical twentysomething. Talk of the latest smartphone is not her vibe. But mention the Commodore Amiga A500, a computer released in 1987, and her eyes light up. Lawler, a YouTuber, has amassed 100,000 followers by tinkering with old technology, from Game Boys to early-1980s speech synthesizers.  As befits a streamer whose…",
+      "source": "MIT Tech Review",
+      "source_authority": 0.9,
       "date": "2026-12-08",
-      "score": 0.695
+      "score": 0.71
     },
     {
       "title": "Photonics Qualification Faces High-Volume Test",
@@ -314,6 +281,17 @@
       "score": 0.685
     },
     {
+      "title": "Nvidia made 'non-public' agreement with China, top lawyer tells Congress",
+      "url": "https://www.bbc.co.uk/news/articles/cqpv9xw7dg8zo?at_medium=RSS&at_campaign=rss",
+      "summary": "Nvidia's general counsel Tim Teter was questioned about the terms to which his company agreed when acquiring an Israeli firm.",
+      "short_summary": "Nvidia's general counsel Tim Teter was questioned about the ",
+      "detail": "Nvidia's general counsel Tim Teter was questioned about the terms to which his company agreed when acquiring an Israeli firm.",
+      "source": "BBC Tech",
+      "source_authority": 0.85,
+      "date": "2026-12-08",
+      "score": 0.6825
+    },
+    {
       "title": "The Public Interrogation of Jensen Huang",
       "url": "https://www.nytimes.com/2026/12/04/podcasts/the-daily/jensen-huang-hearing.html",
       "summary": "Huang, the reinstated chief executive of Nvidia, faced about three hours of fierce questioning. Here’s what happened.",
@@ -334,6 +312,17 @@
       "source_authority": 0.85,
       "date": "2026-12-08",
       "score": 0.645
+    },
+    {
+      "title": "From healthcare to AI: Schumer outlines Democrats’ priorities for next Congress",
+      "url": "https://www.theguardian.com/us-news/2026/dec/07/schumer-majority-leader-congress-democrat-priorities",
+      "summary": "The incoming Senate majority leader debuted his plans on the Senate floor, which include rewriting the tax code, ending Iran war and regulating AIThe incoming Senate majority leader Chuck Schumer on Monday announced a slate of priorities for when Democrats take control of the chamber next year, including undoing healthcare cuts, ending the war with Iran, rewriting the US tax code and regulating artificial intelligences.Schumer debuted his plans in a speech on the Senate floor, just over a month",
+      "short_summary": "The incoming Senate majority leader debuted his plans on the",
+      "detail": "The incoming Senate majority leader debuted his plans on the Senate floor, which include rewriting the tax code, ending Iran war and regulating AIThe incoming Senate majority leader Chuck Schumer on Monday announced a slate of priorities for when Democrats take control of the chamber next year, including undoing healthcare cuts, ending the war with Iran, rewriting the US tax code and regulating artificial intelligences.Schumer debuted his plans in a speech on the Senate floor, just over a month",
+      "source": "The Guardian",
+      "source_authority": 0.85,
+      "date": "2026-12-08",
+      "score": 0.63
     }
   ],
   "category4": [
@@ -360,37 +349,37 @@
       "score": 0.835
     },
     {
-      "title": "China Unveils Bulletproof Robot Soldier and Drone Carrier",
-      "url": "https://www.chosun.com/english/world-en/2026/12/07/EPX2YAIJKFFQFNQ5HTFMMDJBX4/",
-      "summary": "Article URL: https://www.chosun.com/english/world-en/2026/12/07/EPX2YAIJKFFQFNQ5HTFMMDJBX4/\nComments URL: https://news.ycombinator.com/item?id=50805752\nPoints: 2\n# Comments: 0",
-      "short_summary": "Article URL: https://www.chosun.com/english/world-en/2026/12",
-      "detail": "Article URL: https://www.chosun.com/english/world-en/2026/12/07/EPX2YAIJKFFQFNQ5HTFMMDJBX4/\nComments URL: https://news.ycombinator.com/item?id=50805752\nPoints: 2\n# Comments: 0",
-      "source": "Hacker News",
-      "source_authority": 0.8,
+      "title": "马斯克回应“万亿美元身家”：不代表银行账户里有 1 万亿美元现金，AI 和机器人将缩小贫富消费差距",
+      "url": "https://www.ithome.com/1/038/774.htm",
+      "summary": "IT之家 12 月 8 日消息，特斯拉 CEO 埃隆 · 马斯克在接受蒂姆 · 普尔（Tim Poll）采访时谈及个人财富、消费差距以及人工智能带来的社会变化。他表示，外界估算的巨额身家并不意味着自己拥有同等规模的现金。随着人工智能和机器人技术发展，商品与服务成本可能大幅下降，未来富人与普通人在实际消费体验上的差距也有望逐渐缩小。马斯克解释称，其个人财富主要来自持有的特斯拉、SpaceX 等公司的股份，同时还包括 Neuralink 和 The Boring Company 的权益。即使财富榜显示其身家达到 1 万亿美元（IT之家注：现汇率约合 6.68 万亿元人民币），也不意味着他的银行账户中真的有 1 万亿美元现金。马斯克指出，个人财富很大程度上取决于企业估值和所持股份的市场价值。如果集中出售大量股份，还可能对相关公司的股价造成影响，因此账面财富与实际可支配现金并不是同一概念。谈到财富带来的生活差异时，马斯克认为，未来自己能够拥有、而普通人无法获得的商品和服务将越来越少。他以智能手机和电子游戏为例称，自己已经很难买到明显优于普通消费者所使用的手机，也无法获得比其他玩家更高级的游戏体",
+      "short_summary": "IT之家 12 月 8 日消息，特斯拉 CEO 埃隆 · 马斯克在接受蒂姆 · 普尔（Tim Poll）采访时谈及个人财",
+      "detail": "IT之家 12 月 8 日消息，特斯拉 CEO 埃隆 · 马斯克在接受蒂姆 · 普尔（Tim Poll）采访时谈及个人财富、消费差距以及人工智能带来的社会变化。他表示，外界估算的巨额身家并不意味着自己拥有同等规模的现金。随着人工智能和机器人技术发展，商品与服务成本可能大幅下降，未来富人与普通人在实际消费体验上的差距也有望逐渐缩小。马斯克解释称，其个人财富主要来自持有的特斯拉、SpaceX 等公司的股份，同时还包括 Neuralink 和 The Boring Company 的权益。即使财富榜显示其身家达到 1 万亿美元（IT之家注：现汇率约合 6.68 万亿元人民币），也不意味着他的银行账户中真的有 1 万亿美元现金。马斯克指出，个人财富很大程度上取决于企业估值和所持股份的市场价值。如果集中出售大量股份，还可能对相关公司的股价造成影响，因此账面财富与实际可支配现金并不是同一概念。谈到财富带来的生活差异时，马斯克认为，未来自己能够拥有、而普通人无法获得的商品和服务将越来越少。他以智能手机和电子游戏为例称，自己已经很难买到明显优于普通消费者所使用的手机，也无法获得比其他玩家更高级的游戏体",
+      "source": "ITHome",
+      "source_authority": 0.75,
       "date": "2026-12-08",
-      "score": 0.675
+      "score": 0.8225
     },
     {
-      "title": "Building a Self-Contained Paperclip-Weight Flying Robot",
-      "url": "https://hackaday.com/2026/12/07/building-a-self-contained-paperclip-weight-flying-robot/",
-      "summary": "Article URL: https://hackaday.com/2026/12/07/building-a-self-contained-paperclip-weight-flying-robot/\nComments URL: https://news.ycombinator.com/item?id=50804056\nPoints: 2\n# Comments: 0",
-      "short_summary": "Article URL: https://hackaday.com/2026/12/07/building-a-self",
-      "detail": "Article URL: https://hackaday.com/2026/12/07/building-a-self-contained-paperclip-weight-flying-robot/\nComments URL: https://news.ycombinator.com/item?id=50804056\nPoints: 2\n# Comments: 0",
-      "source": "Hacker News",
-      "source_authority": 0.8,
+      "title": "司机在高速开辅助驾驶睡着，车辆冲入施工区酿事故被认定全责",
+      "url": "https://www.ithome.com/1/038/832.htm",
+      "summary": "IT之家 12 月 8 日消息，据公安部交通管理局昨日披露，11 月 7 日，溧宁高速杭州段。一名胡姓驾驶人开车行经借道施工路段时，直接冲入施工区域撞上防撞水马，车子顿时腾空而起随后落地，现场顿时水花漫天，十分惊险。经查，胡某开车时开启了辅助驾驶功能，随后自己疲劳犯困睡了过去，车子在无人控制的状态下径直冲入施工区酿成事故。交警认定，胡某负事故全部责任，应赔偿全部路产损失，其同时因疲劳驾驶被依法处罚。交警提醒，辅助驾驶不是自动驾驶、无人驾驶，在复杂路况、恶劣气象等条件下功能受限，且对一些物体尤其是异形障碍物做不到精准识别。广大驾驶人在使用此类功能时，切记自己是安全驾驶的第一责任主体，要全程集中注意、观察路况，不得脱手脱眼，不得疲劳驾驶、酒后驾驶，要做好随时接管车辆的准备。",
+      "short_summary": "IT之家 12 月 8 日消息，据公安部交通管理局昨日披露，11 月 7 日，溧宁高速杭州段。一名胡姓驾驶人开车行经借道",
+      "detail": "IT之家 12 月 8 日消息，据公安部交通管理局昨日披露，11 月 7 日，溧宁高速杭州段。一名胡姓驾驶人开车行经借道施工路段时，直接冲入施工区域撞上防撞水马，车子顿时腾空而起随后落地，现场顿时水花漫天，十分惊险。经查，胡某开车时开启了辅助驾驶功能，随后自己疲劳犯困睡了过去，车子在无人控制的状态下径直冲入施工区酿成事故。交警认定，胡某负事故全部责任，应赔偿全部路产损失，其同时因疲劳驾驶被依法处罚。交警提醒，辅助驾驶不是自动驾驶、无人驾驶，在复杂路况、恶劣气象等条件下功能受限，且对一些物体尤其是异形障碍物做不到精准识别。广大驾驶人在使用此类功能时，切记自己是安全驾驶的第一责任主体，要全程集中注意、观察路况，不得脱手脱眼，不得疲劳驾驶、酒后驾驶，要做好随时接管车辆的准备。",
+      "source": "ITHome",
+      "source_authority": 0.75,
       "date": "2026-12-08",
-      "score": 0.675
+      "score": 0.785
     },
     {
-      "title": "BCI robot arm control for everyday self-care",
-      "url": "https://twitter.com/neuralink/status/2130056273714696468",
-      "summary": "Article URL: https://twitter.com/neuralink/status/2130056273714696468\nComments URL: https://news.ycombinator.com/item?id=50801305\nPoints: 3\n# Comments: 0",
-      "short_summary": "Article URL: https://twitter.com/neuralink/status/2130056273",
-      "detail": "Article URL: https://twitter.com/neuralink/status/2130056273714696468\nComments URL: https://news.ycombinator.com/item?id=50801305\nPoints: 3\n# Comments: 0",
-      "source": "Hacker News",
-      "source_authority": 0.8,
+      "title": "国内首个智驾险在北京试点落地：首批覆盖小米、理想、赛力斯等八家车企",
+      "url": "https://www.ithome.com/1/038/822.htm",
+      "summary": "IT之家 12 月 8 日消息，据《财经》杂志今日报道，国内首个智能网联新能源汽车商业保险已在北京开启试点。该产品覆盖 L2 至 L4 级智能网联新能源汽车，首批纳入八家车企的 372 款 L2 级家用车型，包括北汽、理想、小米、赛力斯、蔚来、吉利、一汽和小鹏。此外，北汽的 L3 级车辆及卓越远方在北京高级别自动驾驶示范区运营的 L4 级车辆也在保障范围内。试点初期，该专属产品主要面向新能源新车。消费者在北京购买列入车型名录的智能网联新能源新车即可投保。搭载辅助驾驶的燃油车不适用，存量新能源车续保仍按现行保险执行。该产品以 2021 版新能源汽车商业保险为基础升级推出。区别于车企单独推出的智驾增值保障，此次试点打破了品牌壁垒，覆盖不同车企与不同驾驶自动化等级。主险针对性扩充了智能驾驶使用期间及人员方面的保障。保障场景将高速领航、城市领航、自动泊车及车辆停放、充电、OTA 升级等纳入责任范围。保障力度上，增设了附加软硬件升级损失险、智驾功能激活期间限额翻倍险。IT之家注：NOA 指领航驾驶辅助，车辆可按导航设定路线自动行驶。保障对象也扩展至车体外操纵人员及上下车人员。该产品与现行新能源车",
+      "short_summary": "IT之家 12 月 8 日消息，据《财经》杂志今日报道，国内首个智能网联新能源汽车商业保险已在北京开启试点。该产品覆盖 ",
+      "detail": "IT之家 12 月 8 日消息，据《财经》杂志今日报道，国内首个智能网联新能源汽车商业保险已在北京开启试点。该产品覆盖 L2 至 L4 级智能网联新能源汽车，首批纳入八家车企的 372 款 L2 级家用车型，包括北汽、理想、小米、赛力斯、蔚来、吉利、一汽和小鹏。此外，北汽的 L3 级车辆及卓越远方在北京高级别自动驾驶示范区运营的 L4 级车辆也在保障范围内。试点初期，该专属产品主要面向新能源新车。消费者在北京购买列入车型名录的智能网联新能源新车即可投保。搭载辅助驾驶的燃油车不适用，存量新能源车续保仍按现行保险执行。该产品以 2021 版新能源汽车商业保险为基础升级推出。区别于车企单独推出的智驾增值保障，此次试点打破了品牌壁垒，覆盖不同车企与不同驾驶自动化等级。主险针对性扩充了智能驾驶使用期间及人员方面的保障。保障场景将高速领航、城市领航、自动泊车及车辆停放、充电、OTA 升级等纳入责任范围。保障力度上，增设了附加软硬件升级损失险、智驾功能激活期间限额翻倍险。IT之家注：NOA 指领航驾驶辅助，车辆可按导航设定路线自动行驶。保障对象也扩展至车体外操纵人员及上下车人员。该产品与现行新能源车",
+      "source": "ITHome",
+      "source_authority": 0.75,
       "date": "2026-12-08",
-      "score": 0.675
+      "score": 0.71
     }
   ]
 }
