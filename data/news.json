@@ -2,26 +2,37 @@
   "date": "2026-12-10",
   "category1": [
     {
-      "title": "苹果发布最后通牒：证书颁发机构需在 2027 年 3 月 15 日前抛弃 P-256 密钥",
-      "url": "https://www.ithome.com/1/040/114.htm",
-      "summary": "IT之家 12 月 10 日消息，据科技媒体 Wccftech 今天报道，苹果今日悄然更新政策，要求证书颁发机构（CA）在 95 天内停止使用 ECDSA P-256 密钥，否则相关证书将在 iPhone 和 Mac 上遭到拦截。据报道，美国国家安全局（NSA）于 12 月 2 日发出警告，称部分前沿超级智能公司已私下披露了新的数学突破，可能威胁现有加密系统安全。同一天，亚马逊、Anthropic、苹果、Cloudflare、谷歌、Meta、微软、OpenAI 和甲骨文九家科技巨头联合签署承诺书，支持加快向后量子密码标准过渡。尽管 NSA 的技术建议仍允许将 3072 位 RSA 作为临时过渡方案，但该机构明确指出，低于 P-384 的椭圆曲线存在安全风险。这让密码学人士普遍怀疑，像 P-256 这样的 256 位椭圆曲线在面对 AI 破解时，可能变得更加脆弱。如今苹果已在 GitHub 将《Apple Root Program Policy》更新至 2.1 版本，正式将 ECDSA P-256 密钥从证书颁发机构（CA）允许使用范围中移除，并强烈建议 CA 停止在证书中使用这种密钥。",
-      "short_summary": "IT之家 12 月 10 日消息，据科技媒体 Wccftech 今天报道，苹果今日悄然更新政策，要求证书颁发机构（CA）",
-      "detail": "IT之家 12 月 10 日消息，据科技媒体 Wccftech 今天报道，苹果今日悄然更新政策，要求证书颁发机构（CA）在 95 天内停止使用 ECDSA P-256 密钥，否则相关证书将在 iPhone 和 Mac 上遭到拦截。据报道，美国国家安全局（NSA）于 12 月 2 日发出警告，称部分前沿超级智能公司已私下披露了新的数学突破，可能威胁现有加密系统安全。同一天，亚马逊、Anthropic、苹果、Cloudflare、谷歌、Meta、微软、OpenAI 和甲骨文九家科技巨头联合签署承诺书，支持加快向后量子密码标准过渡。尽管 NSA 的技术建议仍允许将 3072 位 RSA 作为临时过渡方案，但该机构明确指出，低于 P-384 的椭圆曲线存在安全风险。这让密码学人士普遍怀疑，像 P-256 这样的 256 位椭圆曲线在面对 AI 破解时，可能变得更加脆弱。如今苹果已在 GitHub 将《Apple Root Program Policy》更新至 2.1 版本，正式将 ECDSA P-256 密钥从证书颁发机构（CA）允许使用范围中移除，并强烈建议 CA 停止在证书中使用这种密钥。",
+      "title": "江波龙：已实现 30B-MoE 模型在智能手机上完整部署，PC 端 AI 模型规模提升 3.2 倍",
+      "url": "https://www.ithome.com/1/040/145.htm",
+      "summary": "IT之家 12 月 10 日消息，江波龙今日发布投资者关系活动记录表，其中披露端侧 AI 存储方案的最新进展。据介绍，公司通过自研 SPU 主控芯片与 HLC 技术等存储软硬件架构布局，已与 AMD、高通、紫光展锐、全志科技等多家主芯片厂商完成端侧 AI 存储方案适配，可高效识别并下沉温冷数据，降低终端设备的 DRAM 容量需求。基于与高通等合作伙伴的多方协作，目前已能够实现 30B-MoE 模型在智能手机上的完整部署。IT之家注：30B-MoE 指总参数量 300 亿的混合专家模型。与同等参数量的稠密模型相比，MoE 架构在推理时仅激活部分专家网络，单次计算量更低，但在内存占用和带宽调度上对终端存储提出更高要求。MoE 即混合专家模型，通过将任务拆分给多个专门化的子网络处理，在控制推理成本的同时扩展模型总容量。江波龙表示，在 AI 移动工作站及 AI PC 平台的测试数据中，搭载该智能软硬件架构的设备，AI PC 端模型规模提高约 3.2 倍，内存利用效率提升约 200%。公司称相关方案在成本优化及 AI 大模型本地化部署方面具备优势，已推出 HLC 高级缓存技术、AIDIMM、AI",
+      "short_summary": "IT之家 12 月 10 日消息，江波龙今日发布投资者关系活动记录表，其中披露端侧 AI 存储方案的最新进展。据介绍，公",
+      "detail": "IT之家 12 月 10 日消息，江波龙今日发布投资者关系活动记录表，其中披露端侧 AI 存储方案的最新进展。据介绍，公司通过自研 SPU 主控芯片与 HLC 技术等存储软硬件架构布局，已与 AMD、高通、紫光展锐、全志科技等多家主芯片厂商完成端侧 AI 存储方案适配，可高效识别并下沉温冷数据，降低终端设备的 DRAM 容量需求。基于与高通等合作伙伴的多方协作，目前已能够实现 30B-MoE 模型在智能手机上的完整部署。IT之家注：30B-MoE 指总参数量 300 亿的混合专家模型。与同等参数量的稠密模型相比，MoE 架构在推理时仅激活部分专家网络，单次计算量更低，但在内存占用和带宽调度上对终端存储提出更高要求。MoE 即混合专家模型，通过将任务拆分给多个专门化的子网络处理，在控制推理成本的同时扩展模型总容量。江波龙表示，在 AI 移动工作站及 AI PC 平台的测试数据中，搭载该智能软硬件架构的设备，AI PC 端模型规模提高约 3.2 倍，内存利用效率提升约 200%。公司称相关方案在成本优化及 AI 大模型本地化部署方面具备优势，已推出 HLC 高级缓存技术、AIDIMM、AI",
       "source": "ITHome",
       "source_authority": 0.75,
       "date": "2026-12-10",
-      "score": 0.96
+      "score": 0.945
     },
     {
-      "title": "DeepSeek 被曝正寻求 2500 亿美元 IPO 估值：计划春节前递交上市申请，2027 年冲刺科创板",
-      "url": "https://www.ithome.com/1/040/041.htm",
-      "summary": "北京时间 12 月 10 日，据路透社报道，两位知情人士称，DeepSeek 寻求在首次公开招股 (IPO) 中获得约 2500 亿美元的估值，计划在明年 2 月初前在上海提交上市文件。DeepSeek 计划在 2 月 6 日前提交 IPO 申请，这一天恰逢中国最大年度假期春节的开始。如果 DeepSeek 能够实现这一目标估值，那么该公司的估值将在几个月前的水平上增长近两倍。一位知情人士以及另外两位了解情况的人士称，DeepSeek 在 10 月结束的一轮融资中筹集了逾 1000 亿元人民币，投后估值超过 6000 亿元人民币 (约合 900 亿美元)。DeepSeek 获得了多家国有和民营投资者的支持。其实，DeepSeek 10 月份的融资估值较此前就已大幅提升。DeepSeek 两家中国投资者在 7 月提交的文件显示，DeepSeek 在 6 月首轮外部融资中筹集了 74 亿美元，当时的估值为 3508.8 亿元人民币 (约合 520 亿美元)。知情人士表示，DeepSeek 近几日已在内部讨论了 IPO 估值目标。其中一位知情人士称，DeepSeek 预计，涨价以及机构对其模",
-      "short_summary": "北京时间 12 月 10 日，据路透社报道，两位知情人士称，DeepSeek 寻求在首次公开招股 (IPO) 中获得约 ",
-      "detail": "北京时间 12 月 10 日，据路透社报道，两位知情人士称，DeepSeek 寻求在首次公开招股 (IPO) 中获得约 2500 亿美元的估值，计划在明年 2 月初前在上海提交上市文件。DeepSeek 计划在 2 月 6 日前提交 IPO 申请，这一天恰逢中国最大年度假期春节的开始。如果 DeepSeek 能够实现这一目标估值，那么该公司的估值将在几个月前的水平上增长近两倍。一位知情人士以及另外两位了解情况的人士称，DeepSeek 在 10 月结束的一轮融资中筹集了逾 1000 亿元人民币，投后估值超过 6000 亿元人民币 (约合 900 亿美元)。DeepSeek 获得了多家国有和民营投资者的支持。其实，DeepSeek 10 月份的融资估值较此前就已大幅提升。DeepSeek 两家中国投资者在 7 月提交的文件显示，DeepSeek 在 6 月首轮外部融资中筹集了 74 亿美元，当时的估值为 3508.8 亿元人民币 (约合 520 亿美元)。知情人士表示，DeepSeek 近几日已在内部讨论了 IPO 估值目标。其中一位知情人士称，DeepSeek 预计，涨价以及机构对其模",
+      "title": "Anthropic CEO 达里奥 · 阿莫代伊当选《时代》2026 年度人物",
+      "url": "https://www.ithome.com/1/040/150.htm",
+      "summary": "IT之家 12 月 10 日消息，当地时间 12 月 10 日，美国《时代》杂志（TIME）公布了 2026 年度人物，Anthropic 联合创始人兼 CEO 达里奥 · 阿莫代伊（Dario Amodei）当选。《时代》认为，随着人工智能能力持续提升，阿莫代伊及其领导的 Anthropic 正在成为影响全球人工智能发展进程的重要力量。阿莫代伊现年 43 岁。2015 年，他参与了后来促成 OpenAI 成立的一系列早期讨论，随后加入 OpenAI，参与大语言模型及 AI 安全研究。此后，他与妹妹丹妮拉 · 阿莫代伊（Daniela Amodei）等人离开 OpenAI，于 2021 年共同创立 Anthropic，丹妮拉目前担任公司总裁。《时代》年度人物并非荣誉头衔，而是对该年度对新闻事件影响最大者的认定。阿莫代伊掌管的 Anthropic，是本轮 AI 竞赛中最受关注的公司之一。《时代》杂志记者比利 · 佩里戈（Billy Perrigo）指出，Anthropic 创立之初是一家以人工智能安全研究为重点的实验室，如今已发展成为全球人工智能行业的重要企业，其 Claude 系列模型",
+      "short_summary": "IT之家 12 月 10 日消息，当地时间 12 月 10 日，美国《时代》杂志（TIME）公布了 2026 年度人物，",
+      "detail": "IT之家 12 月 10 日消息，当地时间 12 月 10 日，美国《时代》杂志（TIME）公布了 2026 年度人物，Anthropic 联合创始人兼 CEO 达里奥 · 阿莫代伊（Dario Amodei）当选。《时代》认为，随着人工智能能力持续提升，阿莫代伊及其领导的 Anthropic 正在成为影响全球人工智能发展进程的重要力量。阿莫代伊现年 43 岁。2015 年，他参与了后来促成 OpenAI 成立的一系列早期讨论，随后加入 OpenAI，参与大语言模型及 AI 安全研究。此后，他与妹妹丹妮拉 · 阿莫代伊（Daniela Amodei）等人离开 OpenAI，于 2021 年共同创立 Anthropic，丹妮拉目前担任公司总裁。《时代》年度人物并非荣誉头衔，而是对该年度对新闻事件影响最大者的认定。阿莫代伊掌管的 Anthropic，是本轮 AI 竞赛中最受关注的公司之一。《时代》杂志记者比利 · 佩里戈（Billy Perrigo）指出，Anthropic 创立之初是一家以人工智能安全研究为重点的实验室，如今已发展成为全球人工智能行业的重要企业，其 Claude 系列模型",
       "source": "ITHome",
       "source_authority": 0.75,
       "date": "2026-12-10",
-      "score": 0.885
+      "score": 0.9125
+    },
+    {
+      "title": "消息称月之暗面 Kimi 近期将发布旗下首款 Flash 模型，能用国产芯片推理",
+      "url": "https://www.ithome.com/1/040/134.htm",
+      "summary": "IT之家 12 月 10 日消息，据晚点 LatePost 今日报道，根据多个独立信源消息，月之暗面（Kimi）近期将发布首款 Flash 模型，目前已有体验版。这款 Flash 模型将能用国产芯片推理。Flash 模型通常是相比旗舰模型参数更小的模型，推理速度更快、成本更低。目前，除了 5520 亿总参数的 DeepSeek V4.1 Flash，其他主流 Flash 模型的参数规模多在 2000-4000 亿之间。一位了解研发情况的人士透露，实际上，Kimi K3、K3.1 Pro 在中端芯片上的运行效率也低，推理主要靠高端芯片。K3 发布三天后，Kimi 发布公告称用户请求量接近现有算力集群的承载上限，并一度暂停新用户付费订阅，将算力优先留给已有用户。报道称，今年 8 月，Kimi 内部就在讨论如何调整模型架构、降低成本。一位接近 Kimi 的人士说，Kimi 希望 Flash 和 DeepSeek 的同类模型一样快、一样便宜，同时尽可能保留 K3 的能力。在今年 11 月的第十七届财新峰会上，月之暗面金融行业与生态负责人徐天天表示，当前整个 AI 智能远远未达到上限。IT之家获",
+      "short_summary": "IT之家 12 月 10 日消息，据晚点 LatePost 今日报道，根据多个独立信源消息，月之暗面（Kimi）近期将发",
+      "detail": "IT之家 12 月 10 日消息，据晚点 LatePost 今日报道，根据多个独立信源消息，月之暗面（Kimi）近期将发布首款 Flash 模型，目前已有体验版。这款 Flash 模型将能用国产芯片推理。Flash 模型通常是相比旗舰模型参数更小的模型，推理速度更快、成本更低。目前，除了 5520 亿总参数的 DeepSeek V4.1 Flash，其他主流 Flash 模型的参数规模多在 2000-4000 亿之间。一位了解研发情况的人士透露，实际上，Kimi K3、K3.1 Pro 在中端芯片上的运行效率也低，推理主要靠高端芯片。K3 发布三天后，Kimi 发布公告称用户请求量接近现有算力集群的承载上限，并一度暂停新用户付费订阅，将算力优先留给已有用户。报道称，今年 8 月，Kimi 内部就在讨论如何调整模型架构、降低成本。一位接近 Kimi 的人士说，Kimi 希望 Flash 和 DeepSeek 的同类模型一样快、一样便宜，同时尽可能保留 K3 的能力。在今年 11 月的第十七届财新峰会上，月之暗面金融行业与生态负责人徐天天表示，当前整个 AI 智能远远未达到上限。IT之家获",
+      "source": "ITHome",
+      "source_authority": 0.75,
+      "date": "2026-12-10",
+      "score": 0.8825
     },
     {
       "title": "OpenAI says ChatGPT has new interventions for conversations involving a ‘risk of violence’ to others",
@@ -46,17 +57,6 @@
       "score": 0.8575
     },
     {
-      "title": "通义千问发布 Qwen-SVG：用纯 SVG 代码统一生成图像、视频、文字与音频",
-      "url": "https://www.ithome.com/1/040/101.htm",
-      "summary": "IT之家 12 月 10 日消息，通义千问团队今日发文，提出新的技术思路，也就是 Qwen-SVG 技术。这是一种以纯代码统一生成视觉、语言与音频的多模态技术方案。该技术通过结构化代码描述图像、视频、文字和声音，并将四类内容整合到同一份 SVG 文件中，再通过浏览器渲染和 JavaScript 解码，实现多模态内容生成。通义千问团队表示，多模态智能面临的核心挑战之一是不同模态之间的语义对齐。语言通过符号承载显式语义，视觉依靠像素记录时空变化，音频则通过波形刻画声学动态。传统视觉和音频生成通常需要将数据映射至隐空间提取语义，但这类表征往往较为隐式，难以直接解释和编辑。Qwen-SVG 希望通过显式、统一且可解释的代码表征弥合不同模态之间的语义鸿沟。IT之家注意到，其技术体系主要由四部分组成，分别负责图像、视频、语言和音频生成。视觉方面，CodeImage 使用 SVG 的 <path> 和基本图形构建物体，通过 <linearGradient> 等渐变元素表现光影和材质，并利用 <g> 对物体及其部件进行分组。这种方式不仅能够生成图像，还能根据代码结构定位和修改具体元素。视频方面，Cod",
-      "short_summary": "IT之家 12 月 10 日消息，通义千问团队今日发文，提出新的技术思路，也就是 Qwen-SVG 技术。这是一种以纯代",
-      "detail": "IT之家 12 月 10 日消息，通义千问团队今日发文，提出新的技术思路，也就是 Qwen-SVG 技术。这是一种以纯代码统一生成视觉、语言与音频的多模态技术方案。该技术通过结构化代码描述图像、视频、文字和声音，并将四类内容整合到同一份 SVG 文件中，再通过浏览器渲染和 JavaScript 解码，实现多模态内容生成。通义千问团队表示，多模态智能面临的核心挑战之一是不同模态之间的语义对齐。语言通过符号承载显式语义，视觉依靠像素记录时空变化，音频则通过波形刻画声学动态。传统视觉和音频生成通常需要将数据映射至隐空间提取语义，但这类表征往往较为隐式，难以直接解释和编辑。Qwen-SVG 希望通过显式、统一且可解释的代码表征弥合不同模态之间的语义鸿沟。IT之家注意到，其技术体系主要由四部分组成，分别负责图像、视频、语言和音频生成。视觉方面，CodeImage 使用 SVG 的 <path> 和基本图形构建物体，通过 <linearGradient> 等渐变元素表现光影和材质，并利用 <g> 对物体及其部件进行分组。这种方式不仅能够生成图像，还能根据代码结构定位和修改具体元素。视频方面，Cod",
-      "source": "ITHome",
-      "source_authority": 0.75,
-      "date": "2026-12-10",
-      "score": 0.83
-    },
-    {
       "title": "The Guy Behind Siri Wants to Make Online Shopping Less Scammy",
       "url": "https://www.wired.com/story/the-internet-sucks-but-better-things-are-possible-maybe/",
       "summary": "AI agents like Meta’s Muse and OpenAI’s Dots are buying a whole bunch of stuff this holiday season. Tom Gruber wants to make sure they’re acting in our best interests.",
@@ -68,6 +68,17 @@
       "score": 0.7925
     },
     {
+      "title": "Nscale’s Anthropic data center on hold as Nvidia’s austerity bites",
+      "url": "https://techcrunch.com/2026/12/10/nscales-anthropic-data-center-on-hold-as-nvidias-austerity-bites/",
+      "summary": "Nvidia's austerity era appears to be hitting Nscale, which says its halting construction at a data center being built for Anthropic.",
+      "short_summary": "Nvidia's austerity era appears to be hitting Nscale, which s",
+      "detail": "Nvidia's austerity era appears to be hitting Nscale, which says its halting construction at a data center being built for Anthropic.",
+      "source": "TechCrunch",
+      "source_authority": 0.95,
+      "date": "2026-12-10",
+      "score": 0.7825
+    },
+    {
       "title": "Claude’s new explore page will let you find artifacts created by your colleagues",
       "url": "https://techcrunch.com/2026/12/09/claudes-new-explore-page-will-let-you-find-artifacts-created-by-your-colleagues/",
       "summary": "Anthropic is also releasing a curated page of public artifacts.",
@@ -77,17 +88,6 @@
       "source_authority": 0.95,
       "date": "2026-12-10",
       "score": 0.78
-    },
-    {
-      "title": "A landmark report forecast AI doom by 2030. We checked if it’s on track",
-      "url": "https://www.technologyreview.com/2026/12/09/1151901/ai-2027-report-checked-if-on-track/",
-      "summary": "In April 2025, a nonprofit research group called the AI Futures Project released an influential report called “AI 2027,” which attempted to predict, in extreme detail, exactly how AI might develop over the following months and years. Its lead author Daniel Kokotajlo was a former OpenAI researcher whose previous attempt at prediction, “What 2026 Looks…",
-      "short_summary": "In April 2025, a nonprofit research group called the AI Futu",
-      "detail": "In April 2025, a nonprofit research group called the AI Futures Project released an influential report called “AI 2027,” which attempted to predict, in extreme detail, exactly how AI might develop over the following months and years. Its lead author Daniel Kokotajlo was a former OpenAI researcher whose previous attempt at prediction, “What 2026 Looks…",
-      "source": "MIT Tech Review",
-      "source_authority": 0.9,
-      "date": "2026-12-09",
-      "score": 0.755
     },
     {
       "title": "How Anthropic’s AI Discovery Ignited a Race to Protect the Internet",
@@ -125,26 +125,15 @@
       "score": 0.9225
     },
     {
-      "title": "Google is rolling out its Gemini AI agent for work",
-      "url": "https://www.theverge.com/tech/1052532/google-gemini-ai-agent-work-minis",
-      "summary": "Google is now globally rolling out the Gemini agent, a work-focused AI agent that can accomplish tasks inside Google Workspace products and other connected services like Slack, and it's also announcing that people will be able to make specialized \"Minis\" AI agents for individual or team use. The Gemini agent runs in the cloud, meaning […]",
-      "short_summary": "Google is now globally rolling out the Gemini agent, a work-",
-      "detail": "Google is now globally rolling out the Gemini agent, a work-focused AI agent that can accomplish tasks inside Google Workspace products and other connected services like Slack, and it's also announcing that people will be able to make specialized \"Minis\" AI agents for individual or team use. The Gemini agent runs in the cloud, meaning […]",
-      "source": "The Verge",
-      "source_authority": 0.9,
-      "date": "2026-12-09",
-      "score": 0.8
-    },
-    {
-      "title": "小米 2026 年度收官之作：Xiaomi 18 发布，搭载骁龙 8E6 芯片 + 徕卡“双 2 亿”影像，5499 元起",
-      "url": "https://www.ithome.com/1/040/111.htm",
-      "summary": "IT之家 12 月 10 日现场消息，在今晚的小米 18 旗舰新品发布会上，小米 2026 年度收官之作 —— Xiaomi 18 标准版手机正式发布。该机搭载第六代骁龙 8 至尊版处理器、徕卡“双 2 亿”影像系统，定价 5,499 元起、国补到手价 4,999 元起。12GB+256GB 规格：定价 5,499 元、国补到手价 4,999 元；12GB+512GB 规格：定价 5,999 元、首销优惠价 5,799 元、首销优惠 + 国补价 5,299 元；16GB+512GB 规格：定价 6,499 元、首销优惠价 6,299 元；16GB+1TB 规格：定价 7,499 元。小米集团合伙人 / 总裁、手机部总裁、小米品牌总经理卢伟冰表示，小米 18 标准版“稳稳用五年”。据介绍，小米 18 标准版采用 6.4″ 黄金尺寸设计，宣称“单手握持刚刚好”；辅以大微弧四曲中框 + 极简相机 DECO，同时拥有 50:50 均衡配重。新机还提供碎冰紫和黑 / 白三款全新配色。新机配备 Pro 级超级像素屏幕：标准版首次使用超级像素技术，全 RGB 无损排列；采用新一代 M11 发光体系，",
-      "short_summary": "IT之家 12 月 10 日现场消息，在今晚的小米 18 旗舰新品发布会上，小米 2026 年度收官之作 —— Xiao",
-      "detail": "IT之家 12 月 10 日现场消息，在今晚的小米 18 旗舰新品发布会上，小米 2026 年度收官之作 —— Xiaomi 18 标准版手机正式发布。该机搭载第六代骁龙 8 至尊版处理器、徕卡“双 2 亿”影像系统，定价 5,499 元起、国补到手价 4,999 元起。12GB+256GB 规格：定价 5,499 元、国补到手价 4,999 元；12GB+512GB 规格：定价 5,999 元、首销优惠价 5,799 元、首销优惠 + 国补价 5,299 元；16GB+512GB 规格：定价 6,499 元、首销优惠价 6,299 元；16GB+1TB 规格：定价 7,499 元。小米集团合伙人 / 总裁、手机部总裁、小米品牌总经理卢伟冰表示，小米 18 标准版“稳稳用五年”。据介绍，小米 18 标准版采用 6.4″ 黄金尺寸设计，宣称“单手握持刚刚好”；辅以大微弧四曲中框 + 极简相机 DECO，同时拥有 50:50 均衡配重。新机还提供碎冰紫和黑 / 白三款全新配色。新机配备 Pro 级超级像素屏幕：标准版首次使用超级像素技术，全 RGB 无损排列；采用新一代 M11 发光体系，",
-      "source": "ITHome",
-      "source_authority": 0.75,
+      "title": "Palantir alums hit $1.35B valuation betting on what AI coding tools miss",
+      "url": "https://techcrunch.com/2026/12/10/palantir-alums-hit-1-35b-valuation-betting-on-what-ai-coding-tools-miss/",
+      "summary": "Conduct's valuation has jumped 4.5-fold in less than six months as investors double down on AI-driven software modernization for enterprises.",
+      "short_summary": "Conduct's valuation has jumped 4.5-fold in less than six mon",
+      "detail": "Conduct's valuation has jumped 4.5-fold in less than six months as investors double down on AI-driven software modernization for enterprises.",
+      "source": "TechCrunch",
+      "source_authority": 0.95,
       "date": "2026-12-10",
-      "score": 0.7575
+      "score": 0.745
     },
     {
       "title": "At least 11 arrested at anti-datacenter protest outside New York AI summit",
@@ -158,15 +147,26 @@
       "score": 0.7425
     },
     {
-      "title": "联发科 11 月销售额 715 亿元新台币，同比增长 52.5%",
-      "url": "https://www.ithome.com/1/040/079.htm",
-      "summary": "IT之家 12 月 10 日消息，联发科今日发布公告，2026 年 11 月销售额 715 亿元新台币（IT之家注：现汇率约合 144.64 亿元人民币），同比增长 52.5%。联发科 2026 年 1~11 月累计销售额 5,959.22 亿元新台币（现汇率约合 1,205.55 亿元人民币），同比增长 9.4%。市场调查机构 CounterPoint Research 于 12 月 7 日更新季度追踪报告，称 2026 年第三季度全球智能手机 AP-SoC 芯片市场明显承压，联发科与高通当季芯片出货量均同比下滑超过 30%。细分到厂商方面，联发科虽然整体出货量下滑，但仍以 28% 市场份额排名第一。主流与入门级市场受存储短缺冲击，天玑 9000 系列终端销售放缓也拖累高端出货。2026 年第三季度，联发科推出天玑 9600 Pro 与 9600M；天玑 8550 则受 OPPO Reno 16 系列采用带动。",
-      "short_summary": "IT之家 12 月 10 日消息，联发科今日发布公告，2026 年 11 月销售额 715 亿元新台币（IT之家注：现汇",
-      "detail": "IT之家 12 月 10 日消息，联发科今日发布公告，2026 年 11 月销售额 715 亿元新台币（IT之家注：现汇率约合 144.64 亿元人民币），同比增长 52.5%。联发科 2026 年 1~11 月累计销售额 5,959.22 亿元新台币（现汇率约合 1,205.55 亿元人民币），同比增长 9.4%。市场调查机构 CounterPoint Research 于 12 月 7 日更新季度追踪报告，称 2026 年第三季度全球智能手机 AP-SoC 芯片市场明显承压，联发科与高通当季芯片出货量均同比下滑超过 30%。细分到厂商方面，联发科虽然整体出货量下滑，但仍以 28% 市场份额排名第一。主流与入门级市场受存储短缺冲击，天玑 9000 系列终端销售放缓也拖累高端出货。2026 年第三季度，联发科推出天玑 9600 Pro 与 9600M；天玑 8550 则受 OPPO Reno 16 系列采用带动。",
+      "title": "华为路由官宣升级鸿蒙 HarmonyOS 7 系统，新增星闪电竞专链、优化一键寒暑假模式等",
+      "url": "https://www.ithome.com/1/040/175.htm",
+      "summary": "IT之家 12 月 10 日消息，华为官方宣布，路由产品全新升级鸿蒙 HarmonyOS 7.0 系统，4 大新功能上线，包括：星闪电竞专链、寒暑假模式、网络诊断优化、上网周报。华为官方暂未公布版本升级推送时间，需以实际机型推送为准。参考IT之家此前报道，今年 6 月，华为终端 BG CEO 何刚发布了华为凌霄子母路由 Q7 电线版。其搭载星闪技术，提供星闪电竞专链功能，支持华为手机 / 平板直连，对比传统 WiFi，可降低游戏网络卡顿率。需要注意的是，星闪电竞专链和 WiFi 连接绑定（即和连接对应 WiFi 的路由才可建立星闪连接），未连接 WiFi 时，手机无法星闪连接路由器。另外，搭载 NearLink E1.0 的 MatePad Pro 13.2 2023 也已支持星闪电竞专链功能，这意味着更多初代星闪设备将支持这项新特性。",
+      "short_summary": "IT之家 12 月 10 日消息，华为官方宣布，路由产品全新升级鸿蒙 HarmonyOS 7.0 系统，4 大新功能上线",
+      "detail": "IT之家 12 月 10 日消息，华为官方宣布，路由产品全新升级鸿蒙 HarmonyOS 7.0 系统，4 大新功能上线，包括：星闪电竞专链、寒暑假模式、网络诊断优化、上网周报。华为官方暂未公布版本升级推送时间，需以实际机型推送为准。参考IT之家此前报道，今年 6 月，华为终端 BG CEO 何刚发布了华为凌霄子母路由 Q7 电线版。其搭载星闪技术，提供星闪电竞专链功能，支持华为手机 / 平板直连，对比传统 WiFi，可降低游戏网络卡顿率。需要注意的是，星闪电竞专链和 WiFi 连接绑定（即和连接对应 WiFi 的路由才可建立星闪连接），未连接 WiFi 时，手机无法星闪连接路由器。另外，搭载 NearLink E1.0 的 MatePad Pro 13.2 2023 也已支持星闪电竞专链功能，这意味着更多初代星闪设备将支持这项新特性。",
       "source": "ITHome",
       "source_authority": 0.75,
       "date": "2026-12-10",
-      "score": 0.7325
+      "score": 0.74
+    },
+    {
+      "title": "AI Startups Are Racing to Build a ‘Harness’ for Your Creative Apps",
+      "url": "https://www.wired.com/story/flora-ai-ivy-agent/",
+      "summary": "Flora’s new AI agent, Ivy, ditches the chatbot prompt box for a digital whiteboard that can connect to Photoshop and Figma.",
+      "short_summary": "Flora’s new AI agent, Ivy, ditches the chatbot prompt box fo",
+      "detail": "Flora’s new AI agent, Ivy, ditches the chatbot prompt box for a digital whiteboard that can connect to Photoshop and Figma.",
+      "source": "Wired",
+      "source_authority": 0.85,
+      "date": "2026-12-10",
+      "score": 0.735
     },
     {
       "title": "How to Future-Proof Careers in the Age of AI",
@@ -180,11 +180,22 @@
       "score": 0.71
     },
     {
-      "title": "2799 元小米 AI 眼镜 Pro 发布：1/2.76″大底传感器、支持 4K 全场景录制",
-      "url": "https://www.ithome.com/1/040/115.htm",
-      "summary": "IT之家 12 月 10 日现场消息，在今晚的发布会上，全新小米 AI 眼镜 Pro 正式登场，号称“第一人称 Vlog 相机”“主动式随身 AI 入口”，建议零售价 2799 元，首发国补价 2379.15 元，以旧换新至高补贴 100 元，限时送 Xiaomi Tag BLE 版。京东小米 AI 眼镜 pro 智能眼镜 第一人称 Vlog 相机 4K 全场景录制 精准眼动追踪 AI 翻译 舒适佩戴 长续航 2379.15 元直达链接小米 AI 眼镜 Pro 采用全新双尺寸设计（D 型方框、半圆小框），大小框面贴合面部弧度，适合各种脸型；还有经典黑、钢琴黑、透明棕配色可选。这款产品采用钛合金 12° 外翻转轴、镜框面弯设计，拥有 4mm 纤薄耳桥；全新升级 1/2.76″大底传感器，进光量提升 69%；支持 4K 全场景录制、AI 自适应防抖、动态照片、120 帧慢动作、延时录制。此外，小米 AI 眼镜 Pro 内置小米全生态控制中心，可一句话控制同生态产品；还支持杜比音效，听音乐、看视频更有沉浸感；可提供 16 小时综合续航，一整天都不用充电。2026 年数码家电政府补贴持续进行中",
-      "short_summary": "IT之家 12 月 10 日现场消息，在今晚的发布会上，全新小米 AI 眼镜 Pro 正式登场，号称“第一人称 Vlog",
-      "detail": "IT之家 12 月 10 日现场消息，在今晚的发布会上，全新小米 AI 眼镜 Pro 正式登场，号称“第一人称 Vlog 相机”“主动式随身 AI 入口”，建议零售价 2799 元，首发国补价 2379.15 元，以旧换新至高补贴 100 元，限时送 Xiaomi Tag BLE 版。京东小米 AI 眼镜 pro 智能眼镜 第一人称 Vlog 相机 4K 全场景录制 精准眼动追踪 AI 翻译 舒适佩戴 长续航 2379.15 元直达链接小米 AI 眼镜 Pro 采用全新双尺寸设计（D 型方框、半圆小框），大小框面贴合面部弧度，适合各种脸型；还有经典黑、钢琴黑、透明棕配色可选。这款产品采用钛合金 12° 外翻转轴、镜框面弯设计，拥有 4mm 纤薄耳桥；全新升级 1/2.76″大底传感器，进光量提升 69%；支持 4K 全场景录制、AI 自适应防抖、动态照片、120 帧慢动作、延时录制。此外，小米 AI 眼镜 Pro 内置小米全生态控制中心，可一句话控制同生态产品；还支持杜比音效，听音乐、看视频更有沉浸感；可提供 16 小时综合续航，一整天都不用充电。2026 年数码家电政府补贴持续进行中",
+      "title": "微软承认 Win11 更新引发蓝牙问题：无法正常拨打和接听电话，正着手修复",
+      "url": "https://www.ithome.com/1/040/177.htm",
+      "summary": "IT之家 12 月 10 日消息，微软已确认，部分用户在安装 Windows 11 安全更新 KB5135566 后出现蓝牙通话功能异常，无法通过蓝牙免提设备拨打或接听电话。据 BleepingComputer 报道，微软已在 Windows 发布健康状态页面及服务通知中确认这一问题。受影响的是蓝牙免提配置文件（Bluetooth Hands-Free Profile，HFP）功能，涉及 Windows 11 设备与手机之间的蓝牙免提通话连接。微软表示，部分设备虽然仍能正常配对并连接手机，但免提通话功能可能无法使用。在某些情况下，蓝牙免提音频设备的扬声器和麦克风端点也可能消失，或者无法正常启用。在使用微软手机连接（Phone Link）时，受影响的 Windows 11 用户无论连接 iPhone 还是 Android 手机，都可能发现应用中的拨号键盘无法使用，或者在“通话”选项卡中看到“无法连接到你的移动设备”等错误提示。微软指出，手机连接中的通知、短信等其他功能预计仍可正常运行，问题主要集中在蓝牙免提通话。微软目前正在调查并着手解决这一故障，同时计划更新手机连接应用，以恢复蓝牙通话",
+      "short_summary": "IT之家 12 月 10 日消息，微软已确认，部分用户在安装 Windows 11 安全更新 KB5135566 后出现",
+      "detail": "IT之家 12 月 10 日消息，微软已确认，部分用户在安装 Windows 11 安全更新 KB5135566 后出现蓝牙通话功能异常，无法通过蓝牙免提设备拨打或接听电话。据 BleepingComputer 报道，微软已在 Windows 发布健康状态页面及服务通知中确认这一问题。受影响的是蓝牙免提配置文件（Bluetooth Hands-Free Profile，HFP）功能，涉及 Windows 11 设备与手机之间的蓝牙免提通话连接。微软表示，部分设备虽然仍能正常配对并连接手机，但免提通话功能可能无法使用。在某些情况下，蓝牙免提音频设备的扬声器和麦克风端点也可能消失，或者无法正常启用。在使用微软手机连接（Phone Link）时，受影响的 Windows 11 用户无论连接 iPhone 还是 Android 手机，都可能发现应用中的拨号键盘无法使用，或者在“通话”选项卡中看到“无法连接到你的移动设备”等错误提示。微软指出，手机连接中的通知、短信等其他功能预计仍可正常运行，问题主要集中在蓝牙免提通话。微软目前正在调查并着手解决这一故障，同时计划更新手机连接应用，以恢复蓝牙通话",
+      "source": "ITHome",
+      "source_authority": 0.75,
+      "date": "2026-12-10",
+      "score": 0.695
+    },
+    {
+      "title": "华为发布 Pura X Max 阔折叠手机全球版，EMUI 16 系统",
+      "url": "https://www.ithome.com/1/040/143.htm",
+      "summary": "IT之家 12 月 10 日消息，华为今日在海外市场推出 Pura X Max 全球版。该机已于今年 4 月在中国发布，搭载麒麟 9030 Pro 芯片。据介绍，Pura X Max 是一款阔折叠手机，内屏为 7.7 英寸，分辨率为 1828 × 2584，支持 120Hz 高刷；外屏尺寸为 5.4 英寸，分辨率为 1264 × 1848，同样支持 120Hz 高刷。同时，该手机配备 5000 万像素光学防抖主摄，以及 5000 万像素 3.5 倍潜望长焦、1250 万像素超广角镜头。内屏和外屏的自拍摄像头均为 800 万像素。IT之家注意到，Pura X Max 全球版内置 5300mAh 电池，支持 66W 有线快充和 50W 无线充电。支持 IP58 和 IP59 级别的防尘防水，能够在最深 3 米的淡水中浸泡最长 30 分钟。该机搭载 EMUI 16 操作系统，提供冰晶白、午夜黑、波尔多红和橄榄金四种配色。",
+      "short_summary": "IT之家 12 月 10 日消息，华为今日在海外市场推出 Pura X Max 全球版。该机已于今年 4 月在中国发布，",
+      "detail": "IT之家 12 月 10 日消息，华为今日在海外市场推出 Pura X Max 全球版。该机已于今年 4 月在中国发布，搭载麒麟 9030 Pro 芯片。据介绍，Pura X Max 是一款阔折叠手机，内屏为 7.7 英寸，分辨率为 1828 × 2584，支持 120Hz 高刷；外屏尺寸为 5.4 英寸，分辨率为 1264 × 1848，同样支持 120Hz 高刷。同时，该手机配备 5000 万像素光学防抖主摄，以及 5000 万像素 3.5 倍潜望长焦、1250 万像素超广角镜头。内屏和外屏的自拍摄像头均为 800 万像素。IT之家注意到，Pura X Max 全球版内置 5300mAh 电池，支持 66W 有线快充和 50W 无线充电。支持 IP58 和 IP59 级别的防尘防水，能够在最深 3 米的淡水中浸泡最长 30 分钟。该机搭载 EMUI 16 操作系统，提供冰晶白、午夜黑、波尔多红和橄榄金四种配色。",
       "source": "ITHome",
       "source_authority": 0.75,
       "date": "2026-12-10",
@@ -211,20 +222,20 @@
       "source_authority": 0.85,
       "date": "2026-12-10",
       "score": 0.685
-    },
-    {
-      "title": "Former product chief at X launches trust infrastructure startup called Foil",
-      "url": "https://techcrunch.com/2026/12/09/former-product-chief-at-x-launches-trust-infrastructure-startup-called-foil/",
-      "summary": "A new startup seeks to help companies tell the difference between good bots and bad bots, as agents increasingly become integrated into the flow of digital life.",
-      "short_summary": "A new startup seeks to help companies tell the difference be",
-      "detail": "A new startup seeks to help companies tell the difference between good bots and bad bots, as agents increasingly become integrated into the flow of digital life.",
-      "source": "TechCrunch",
-      "source_authority": 0.95,
-      "date": "2026-12-10",
-      "score": 0.675
     }
   ],
   "category3": [
+    {
+      "title": "游戏延迟最高降低 74%，英伟达 Reflex 2 新技术可“提前展示”下一帧",
+      "url": "https://www.ithome.com/1/040/138.htm",
+      "summary": "IT之家 12 月 10 日消息，英伟达官方今日宣布，搭载 Frame Warp 技术的 NVIDIA Reflex 2 今日正式登陆 Embark Studios 旗下的《THE FINALS》游戏。Frame Warp 与低延迟技术协同工作，GeForce RTX GPU 和 RTX Spark 上的 PC 延迟最高可降低 74%，进一步提升 GeForce 玩家的多人游戏体验。2020 年，英伟达发布了 NVIDIA Reflex 低延迟技术套件，将 PC 延迟最高降低 50%，使玩家操作在游戏中生效所需的时间缩短一半。随着 NVIDIA Reflex 推出，英伟达着手通过直接集成到游戏引擎中的 SDK，优化从鼠标输入到画面显示的延迟管线。借助该 SDK，Reflex 低延迟模式能够更精准地调控 CPU 的工作节奏，避免其进度过度领先 GPU，使任务恰好在 GPU 准备开始处理时提交，从而有效消除渲染队列。此外，通过延后 CPU 开始工作的时间，系统可以在更接近帧提交至 GPU 渲染的时刻采集鼠标输入，进一步提升响应速度。此后，已有超过 200 款游戏支持 Reflex。英伟达表",
+      "short_summary": "IT之家 12 月 10 日消息，英伟达官方今日宣布，搭载 Frame Warp 技术的 NVIDIA Reflex 2",
+      "detail": "IT之家 12 月 10 日消息，英伟达官方今日宣布，搭载 Frame Warp 技术的 NVIDIA Reflex 2 今日正式登陆 Embark Studios 旗下的《THE FINALS》游戏。Frame Warp 与低延迟技术协同工作，GeForce RTX GPU 和 RTX Spark 上的 PC 延迟最高可降低 74%，进一步提升 GeForce 玩家的多人游戏体验。2020 年，英伟达发布了 NVIDIA Reflex 低延迟技术套件，将 PC 延迟最高降低 50%，使玩家操作在游戏中生效所需的时间缩短一半。随着 NVIDIA Reflex 推出，英伟达着手通过直接集成到游戏引擎中的 SDK，优化从鼠标输入到画面显示的延迟管线。借助该 SDK，Reflex 低延迟模式能够更精准地调控 CPU 的工作节奏，避免其进度过度领先 GPU，使任务恰好在 GPU 准备开始处理时提交，从而有效消除渲染队列。此外，通过延后 CPU 开始工作的时间，系统可以在更接近帧提交至 GPU 渲染的时刻采集鼠标输入，进一步提升响应速度。此后，已有超过 200 款游戏支持 Reflex。英伟达表",
+      "source": "ITHome",
+      "source_authority": 0.75,
+      "date": "2026-12-10",
+      "score": 0.8975
+    },
     {
       "title": "Jensen Huang to testify before the House intelligence committee",
       "url": "https://www.theguardian.com/technology/2026/dec/10/jensen-huang-testify-house-intelligence-committee",
@@ -281,28 +292,6 @@
       "score": 0.7225
     },
     {
-      "title": "美国 FCC 启动 6G 探索计划，AT&T、Verizon、T-Mobile 和 SpaceX 均表态支持",
-      "url": "https://www.ithome.com/1/040/104.htm",
-      "summary": "IT之家 12 月 10 日消息，美国联邦通信委员会（FCC）近日宣布启动「6G Now 创新系列」计划，将在 2027 年联合运营商、卫星公司、芯片制造商和研究人员，共同探讨 6G 标准的发展方向、商业化时间，以及可能面临的阻碍。IT之家注意到，AT&T、Verizon、T-Mobile 及 SpaceX 均表态支持该计划。相关企业认为，未来的 6G 网络不应仅局限于设备间的数据传输，还可以进一步具备环境感知能力。这项计划也和美国政府推动本土 6G 技术发展有关。FCC 主席 Brendan Carr 已表态支持相关工作，并将其视为升级美国通信基础设施的一部分。不过 6G 技术的实际应用仍面临不确定性。FCC 此次将重点放在技术成熟度和商业化进程上，意味着行业需要进一步明确哪些功能能够真正落地，而不只是停留在理论设想阶段。",
-      "short_summary": "IT之家 12 月 10 日消息，美国联邦通信委员会（FCC）近日宣布启动「6G Now 创新系列」计划，将在 2027",
-      "detail": "IT之家 12 月 10 日消息，美国联邦通信委员会（FCC）近日宣布启动「6G Now 创新系列」计划，将在 2027 年联合运营商、卫星公司、芯片制造商和研究人员，共同探讨 6G 标准的发展方向、商业化时间，以及可能面临的阻碍。IT之家注意到，AT&T、Verizon、T-Mobile 及 SpaceX 均表态支持该计划。相关企业认为，未来的 6G 网络不应仅局限于设备间的数据传输，还可以进一步具备环境感知能力。这项计划也和美国政府推动本土 6G 技术发展有关。FCC 主席 Brendan Carr 已表态支持相关工作，并将其视为升级美国通信基础设施的一部分。不过 6G 技术的实际应用仍面临不确定性。FCC 此次将重点放在技术成熟度和商业化进程上，意味着行业需要进一步明确哪些功能能够真正落地，而不只是停留在理论设想阶段。",
-      "source": "ITHome",
-      "source_authority": 0.75,
-      "date": "2026-12-10",
-      "score": 0.71
-    },
-    {
-      "title": "2799 元：雷蛇飓兽 V3 专业版 Signature Edition 手柄开售，支持 PS5/PC",
-      "url": "https://www.ithome.com/1/040/098.htm",
-      "summary": "IT之家 12 月 10 日消息，雷蛇飓兽 V3 专业版 Signature Edition 手柄今日于京东平台开售，新品拥有 PlayStation 官方认证，兼容 PS5/PC 平台，售价 2799 元。据介绍，这款手柄采用锻造镁合金材质，机身拥有镂空多边形结构设计，让重量更轻。配备激光蚀刻玻璃触控板、精密 TMR 摇杆，至高支持 2000Hz 轮询率。同时，该手柄配备 4 个可拆卸的鼠标点击式背键，拥有微纹理 TPU 防滑握把，支持 RAZER HYPERSPEED 低延迟无线技术。IT之家附该产品详细参数如下：该产品已在京东上架，售价 2799 元，官方提供 1 年质保，以及专属典藏礼盒。京东雷蛇（Razer）飓兽 V3 专业版 Signature Edition 游戏手柄 2799 元直达链接",
-      "short_summary": "IT之家 12 月 10 日消息，雷蛇飓兽 V3 专业版 Signature Edition 手柄今日于京东平台开售，新",
-      "detail": "IT之家 12 月 10 日消息，雷蛇飓兽 V3 专业版 Signature Edition 手柄今日于京东平台开售，新品拥有 PlayStation 官方认证，兼容 PS5/PC 平台，售价 2799 元。据介绍，这款手柄采用锻造镁合金材质，机身拥有镂空多边形结构设计，让重量更轻。配备激光蚀刻玻璃触控板、精密 TMR 摇杆，至高支持 2000Hz 轮询率。同时，该手柄配备 4 个可拆卸的鼠标点击式背键，拥有微纹理 TPU 防滑握把，支持 RAZER HYPERSPEED 低延迟无线技术。IT之家附该产品详细参数如下：该产品已在京东上架，售价 2799 元，官方提供 1 年质保，以及专属典藏礼盒。京东雷蛇（Razer）飓兽 V3 专业版 Signature Edition 游戏手柄 2799 元直达链接",
-      "source": "ITHome",
-      "source_authority": 0.75,
-      "date": "2026-12-10",
-      "score": 0.71
-    },
-    {
       "title": "Nvidia has reduced CEO Jensen Huang’s salary to $1",
       "url": "https://techcrunch.com/2026/12/09/nvidia-has-reduced-jensen-huangs-salary-to-1/",
       "summary": "In an 8-K notice filed after the closing bell on Wednesday, the company announced that CEO Jensen Huang's salary would be reduced to $1 through the end of the fiscal year.",
@@ -334,20 +323,20 @@
       "source_authority": 0.85,
       "date": "2026-12-10",
       "score": 0.665
+    },
+    {
+      "title": "Megaspeed denies links to man accused of diverting Nvidia chips to China",
+      "url": "https://www.bbc.co.uk/news/articles/c6jd7pvllve8o?at_medium=RSS&at_campaign=rss",
+      "summary": "Megaspeed's boss said a man claiming to act on the company's behalf was 'never authorised' to do so.",
+      "short_summary": "Megaspeed's boss said a man claiming to act on the company's",
+      "detail": "Megaspeed's boss said a man claiming to act on the company's behalf was 'never authorised' to do so.",
+      "source": "BBC Tech",
+      "source_authority": 0.85,
+      "date": "2026-12-10",
+      "score": 0.65
     }
   ],
   "category4": [
-    {
-      "title": "全志科技：已经实现 12nm 产品量产并积极推进 6nm 平台开发",
-      "url": "https://www.ithome.com/1/040/094.htm",
-      "summary": "IT之家 12 月 10 日消息，珠海全志科技股份有限公司今日发布投资者关系活动记录表，有投资者提问公司在支撑端侧 AI 的产品平台上有什么布局。全志科技官方回应称，公司正持续推进 12nm、6nm 等工艺平台产品的研发与落地。目前，公司已经实现 12nm 产品的量产并积极推进 6nm 平台的开发，旨在为后续支撑目标客户群体在端侧 AI 产品开发方面的需求。IT之家查询获悉，全志科技主营业务为系统级超大规模数模混合 SoC 及智能电源管理芯片的研发与设计，主要产品为智能终端应用处理器芯片和智能电源管理芯片，可广泛适用于智能硬件、智能机器人、智能家电、智能物联网、智能汽车电子、平板电脑、网络机顶盒以及电源模拟器件、无线通信模组等多个产品市场。",
-      "short_summary": "IT之家 12 月 10 日消息，珠海全志科技股份有限公司今日发布投资者关系活动记录表，有投资者提问公司在支撑端侧 AI",
-      "detail": "IT之家 12 月 10 日消息，珠海全志科技股份有限公司今日发布投资者关系活动记录表，有投资者提问公司在支撑端侧 AI 的产品平台上有什么布局。全志科技官方回应称，公司正持续推进 12nm、6nm 等工艺平台产品的研发与落地。目前，公司已经实现 12nm 产品的量产并积极推进 6nm 平台的开发，旨在为后续支撑目标客户群体在端侧 AI 产品开发方面的需求。IT之家查询获悉，全志科技主营业务为系统级超大规模数模混合 SoC 及智能电源管理芯片的研发与设计，主要产品为智能终端应用处理器芯片和智能电源管理芯片，可广泛适用于智能硬件、智能机器人、智能家电、智能物联网、智能汽车电子、平板电脑、网络机顶盒以及电源模拟器件、无线通信模组等多个产品市场。",
-      "source": "ITHome",
-      "source_authority": 0.75,
-      "date": "2026-12-10",
-      "score": 0.8225
-    },
     {
       "title": "Inside Neuralink’s brain-controlled robot arm",
       "url": "https://www.therobotreport.com/inside-neuralinks-brain-controlled-robot-arm/",
@@ -391,17 +380,6 @@
       "source_authority": 0.85,
       "date": "2026-12-10",
       "score": 0.775
-    },
-    {
-      "title": "Reflection Robotics’ new model aims to one-shot electronics manufacturing",
-      "url": "https://techcrunch.com/2026/12/09/reflection-robotics-new-model-aims-to-one-shot-electronics-manufacturing/",
-      "summary": "It’s been a season of hype for physical AI, but Reflection Robotics took a quieter approach. The team closed a $12 million seed round in July, co-led by Cota Capital and Fusion Fund, with plans to train a deep-learning model that could be quickly taught how to perform precise tasks. “We told him stay stealth […]",
-      "short_summary": "It’s been a season of hype for physical AI, but Reflection R",
-      "detail": "It’s been a season of hype for physical AI, but Reflection Robotics took a quieter approach. The team closed a $12 million seed round in July, co-led by Cota Capital and Fusion Fund, with plans to train a deep-learning model that could be quickly taught how to perform precise tasks. “We told him stay stealth […]",
-      "source": "TechCrunch",
-      "source_authority": 0.95,
-      "date": "2026-12-09",
-      "score": 0.76
     },
     {
       "title": "A surgeon’s take on J&J’s Monarch robot for kidney stones",
