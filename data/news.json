@@ -24,11 +24,11 @@
       "score": 0.9125
     },
     {
-      "title": "音乐生成模型 ACE Music v1 Flash 开源：可在 8GB 显存硬件上运行，最长 10 分钟",
-      "url": "https://www.ithome.com/1/040/982.htm",
-      "summary": "IT之家 12 月 12 日消息，ACE Music 宣布开源音乐生成模型 ACE Music v1 Flash。该模型是 ACE Music v1 专为本地推理训练的版本，以 Qwen3.5 2B 为基础，将其改造成循环 Transformer，能在本地电脑上以快于播放的速度流式生成整首歌曲。 根据描述和可选的歌词，生成最长 10 分钟的 48 kHz 立体声歌曲，支持 30 种语言演唱，也可以生成纯音乐。RTX 5090 上 4.4 秒、M5 Max 上 10.7 秒就能听到首段音频；一首 3 分 40 秒的歌只需 55 秒就能生成完毕。支持 Apple 芯片、英伟达、AMD、Vulkan 或 CPU，最低可在配备 8 GB 显存的笔记本 GPU 上运行Flash 可以先用 ABC 记谱法写出旋律和和弦，再按用户的修改生成音乐，也能翻唱用户提供的歌曲。IT之家附相关链接：GitHub：https://github.com/ACE-Music/ACE-Music-V1-FlashHugging Face：https://huggingface.co/ACE-Music/ACE-Mus",
-      "short_summary": "IT之家 12 月 12 日消息，ACE Music 宣布开源音乐生成模型 ACE Music v1 Flash。该模型",
-      "detail": "IT之家 12 月 12 日消息，ACE Music 宣布开源音乐生成模型 ACE Music v1 Flash。该模型是 ACE Music v1 专为本地推理训练的版本，以 Qwen3.5 2B 为基础，将其改造成循环 Transformer，能在本地电脑上以快于播放的速度流式生成整首歌曲。 根据描述和可选的歌词，生成最长 10 分钟的 48 kHz 立体声歌曲，支持 30 种语言演唱，也可以生成纯音乐。RTX 5090 上 4.4 秒、M5 Max 上 10.7 秒就能听到首段音频；一首 3 分 40 秒的歌只需 55 秒就能生成完毕。支持 Apple 芯片、英伟达、AMD、Vulkan 或 CPU，最低可在配备 8 GB 显存的笔记本 GPU 上运行Flash 可以先用 ABC 记谱法写出旋律和和弦，再按用户的修改生成音乐，也能翻唱用户提供的歌曲。IT之家附相关链接：GitHub：https://github.com/ACE-Music/ACE-Music-V1-FlashHugging Face：https://huggingface.co/ACE-Music/ACE-Mus",
+      "title": "华为张熙伟：明年国内大模型加速迈向 10T 级规模，昇腾会进一步提升软件生态易用性、支撑下一代模型预训练",
+      "url": "https://www.ithome.com/1/041/040.htm",
+      "summary": "IT之家 12 月 12 日现场消息，以“AI 新时代共建新生态”为主题的 2026 昇腾开源软件大会，今日在北京中关村国际创新中心举办。大会现场，华为副总裁、计算产品线总裁张熙伟发表致辞。他表示，AI 产业的发展充满想象和机遇，向上的高度源于向下的积累，昇腾将进一步与产业界深入实践交流，为开发者带来成就、为伙伴带来增长、为客户带来价值。IT之家在现场获悉，过去一年，越来越多客户和伙伴基于昇腾原生合作，推出有竞争力的模型和能力并开源反哺产业，如 DeepSeek、MiniMax、Kimi、GLM、讯飞星火、电信星辰等。明年，国内大模型参数规模从 T 级加速迈向 10T 级规模，昇腾超节点也已逐步成为国内大模型训练与推理部署的共同选择。昇腾会进一步提升软件生态易用性，围绕融合算子、并行加速、系统稳定性等方面持续构筑能力，支撑下一代模型的预训练，构建完整的昇腾原生生态。IT之家附致辞全文：很高兴跟大家再次相聚在中关村这片创新汇聚地，分享昇腾的最新进展，共同探讨 AI 演进的方向。去年年初，产业界对于昇腾的开放性和易用性仍有顾虑，为此，去年 8 月 5 日昇腾正式发布全面开源开放的战略，核心",
+      "short_summary": "IT之家 12 月 12 日现场消息，以“AI 新时代共建新生态”为主题的 2026 昇腾开源软件大会，今日在北京中关村",
+      "detail": "IT之家 12 月 12 日现场消息，以“AI 新时代共建新生态”为主题的 2026 昇腾开源软件大会，今日在北京中关村国际创新中心举办。大会现场，华为副总裁、计算产品线总裁张熙伟发表致辞。他表示，AI 产业的发展充满想象和机遇，向上的高度源于向下的积累，昇腾将进一步与产业界深入实践交流，为开发者带来成就、为伙伴带来增长、为客户带来价值。IT之家在现场获悉，过去一年，越来越多客户和伙伴基于昇腾原生合作，推出有竞争力的模型和能力并开源反哺产业，如 DeepSeek、MiniMax、Kimi、GLM、讯飞星火、电信星辰等。明年，国内大模型参数规模从 T 级加速迈向 10T 级规模，昇腾超节点也已逐步成为国内大模型训练与推理部署的共同选择。昇腾会进一步提升软件生态易用性，围绕融合算子、并行加速、系统稳定性等方面持续构筑能力，支撑下一代模型的预训练，构建完整的昇腾原生生态。IT之家附致辞全文：很高兴跟大家再次相聚在中关村这片创新汇聚地，分享昇腾的最新进展，共同探讨 AI 演进的方向。去年年初，产业界对于昇腾的开放性和易用性仍有顾虑，为此，去年 8 月 5 日昇腾正式发布全面开源开放的战略，核心",
       "source": "ITHome",
       "source_authority": 0.75,
       "date": "2026-12-12",
@@ -55,31 +55,9 @@
       "source_authority": 0.85,
       "date": "2026-12-12",
       "score": 0.735
-    },
-    {
-      "title": "Elizabeth Warren is sharpening her knives for the AI industry",
-      "url": "https://www.theverge.com/policy/1054194/elizabeth-warren-ai-jensen-huang",
-      "summary": "Sen. Elizabeth Warren (D-MA) is ready to use her power as incoming chair of the Senate Banking Committee to rein in AI - even if it means threatening executives with prison. \"Companies and executives shouldn't be able to escape civil and criminal accountability for harms their AI models cause,\" Warren said in a speech at […]",
-      "short_summary": "Sen. Elizabeth Warren (D-MA) is ready to use her power as in",
-      "detail": "Sen. Elizabeth Warren (D-MA) is ready to use her power as incoming chair of the Senate Banking Committee to rein in AI - even if it means threatening executives with prison. \"Companies and executives shouldn't be able to escape civil and criminal accountability for harms their AI models cause,\" Warren said in a speech at […]",
-      "source": "The Verge",
-      "source_authority": 0.9,
-      "date": "2026-12-11",
-      "score": 0.71
     }
   ],
   "category2": [
-    {
-      "title": "Humans Have Rights. Machines Do Not",
-      "url": "https://spectrum.ieee.org/human-vs-machine-rights",
-      "summary": "This story was originally published by Tech Policy Press.Last year, Character.AI asked a federal court in Florida to dismiss a wrongful-death suit, brought by the mother of a fourteen-year-old boy who had killed himself after months of conversation with its chatbot. The company made two arguments. One, that the chatbot’s words were speech that its users had a First Amendment right to receive. And two, that Character.AI was a service rather than a product — so product-liability law could not touc",
-      "short_summary": "This story was originally published by Tech Policy Press.Las",
-      "detail": "This story was originally published by Tech Policy Press.Last year, Character.AI asked a federal court in Florida to dismiss a wrongful-death suit, brought by the mother of a fourteen-year-old boy who had killed himself after months of conversation with its chatbot. The company made two arguments. One, that the chatbot’s words were speech that its users had a First Amendment right to receive. And two, that Character.AI was a service rather than a product — so product-liability law could not touc",
-      "source": "IEEE Spectrum",
-      "source_authority": 0.9,
-      "date": "2026-12-11",
-      "score": 0.8625
-    },
     {
       "title": "Google’s SynthID Detector is checking for C2PA metadata now",
       "url": "https://www.theverge.com/ai-artificial-intelligence/1055315/google-synthid-c2pa-ai-images-video",
@@ -90,6 +68,17 @@
       "source_authority": 0.9,
       "date": "2026-12-12",
       "score": 0.7475
+    },
+    {
+      "title": "微软停止向 Win10 用户推送 Microsoft 365 新功能，并计划回滚至 2608 版",
+      "url": "https://www.ithome.com/1/041/048.htm",
+      "summary": "IT之家 12 月 12 日消息，微软计划将部分运行 Windows 10、Windows Server 2019 和 Windows Server 2022 的设备上的 Microsoft 365 Apps 回滚至 2608 版。该版本是微软针对上述操作系统提供功能更新的最后一个版本，此后将不再获得新功能，但仍会继续接收安全更新。根据微软发布的 Microsoft 365 管理中心通知，部分设备上的 Microsoft 365 Apps 已经更新至高于 2608 的版本，可能因此出现性能和可靠性问题。为解决这一问题，微软将从 2026 年 12 月开始，将符合条件的设备回滚至包含最新安全更新的 2608 版。此次调整涉及 Microsoft 365 Apps 版本高于 2608，且通过云更新、Microsoft Intune、Windows Autopatch、组策略、第三方工具或脚本，以及 Office CDN 等方式管理更新的设备。微软预计于 2026 年 12 月上旬启动回滚，并在 2027 年 1 月下旬前完成。微软表示，此次回滚将作为常规计划更新执行，并遵循设备现有的更新策",
+      "short_summary": "IT之家 12 月 12 日消息，微软计划将部分运行 Windows 10、Windows Server 2019 和 ",
+      "detail": "IT之家 12 月 12 日消息，微软计划将部分运行 Windows 10、Windows Server 2019 和 Windows Server 2022 的设备上的 Microsoft 365 Apps 回滚至 2608 版。该版本是微软针对上述操作系统提供功能更新的最后一个版本，此后将不再获得新功能，但仍会继续接收安全更新。根据微软发布的 Microsoft 365 管理中心通知，部分设备上的 Microsoft 365 Apps 已经更新至高于 2608 的版本，可能因此出现性能和可靠性问题。为解决这一问题，微软将从 2026 年 12 月开始，将符合条件的设备回滚至包含最新安全更新的 2608 版。此次调整涉及 Microsoft 365 Apps 版本高于 2608，且通过云更新、Microsoft Intune、Windows Autopatch、组策略、第三方工具或脚本，以及 Office CDN 等方式管理更新的设备。微软预计于 2026 年 12 月上旬启动回滚，并在 2027 年 1 月下旬前完成。微软表示，此次回滚将作为常规计划更新执行，并遵循设备现有的更新策",
+      "source": "ITHome",
+      "source_authority": 0.75,
+      "date": "2026-12-12",
+      "score": 0.7325
     },
     {
       "title": "惠普发布 Z2 Mini G3a 迷你工作站：最高搭载 AMD 锐龙 AI Max+ PRO 495、192GB 内存",
@@ -125,11 +114,22 @@
       "score": 0.705
     },
     {
-      "title": "微软 Edge、谷歌 Chrome 支持全新 Web Install API，网页应用可直接点击安装",
-      "url": "https://www.ithome.com/1/040/985.htm",
-      "summary": "IT之家 12 月 12 日消息，微软于当地时间 12 月 10 日宣布，Edge 和 Chrome 浏览器现已支持全新的 Web Install API（网页应用安装接口）。这项功能由微软与 Chromium 开源社区合作开发，允许网站直接在自身页面中提供网页应用安装按钮，用户无需再专门寻找浏览器地址栏中的安装入口。安装 Web 网页应用并非新功能，但此前用户通常需要通过浏览器菜单或地址栏中的安装图标完成操作，开发者也难以灵活控制安装入口的展示位置和时机。微软表示，新 API 可以让开发者在网页应用自身的界面中添加安装按钮，方便用户发现并安装应用。具体来说，用户点击网页中的安装按钮后，浏览器会接管后续流程，并弹出安装确认窗口。微软还提供了演示应用，供开发者体验这一功能。微软强调，Web Install API 并不意味着网站可以在用户不知情的情况下安装应用。浏览器仍然掌握最终安装流程，用户必须明确确认安装操作，应用才会被安装到设备上。这项 API 还支持第三方应用目录网站发起安装请求。例如，用户在某个网页应用推荐平台中发现一款应用，可以直接从该平台触发安装流程，而不必先访问应用自身的",
-      "short_summary": "IT之家 12 月 12 日消息，微软于当地时间 12 月 10 日宣布，Edge 和 Chrome 浏览器现已支持全新",
-      "detail": "IT之家 12 月 12 日消息，微软于当地时间 12 月 10 日宣布，Edge 和 Chrome 浏览器现已支持全新的 Web Install API（网页应用安装接口）。这项功能由微软与 Chromium 开源社区合作开发，允许网站直接在自身页面中提供网页应用安装按钮，用户无需再专门寻找浏览器地址栏中的安装入口。安装 Web 网页应用并非新功能，但此前用户通常需要通过浏览器菜单或地址栏中的安装图标完成操作，开发者也难以灵活控制安装入口的展示位置和时机。微软表示，新 API 可以让开发者在网页应用自身的界面中添加安装按钮，方便用户发现并安装应用。具体来说，用户点击网页中的安装按钮后，浏览器会接管后续流程，并弹出安装确认窗口。微软还提供了演示应用，供开发者体验这一功能。微软强调，Web Install API 并不意味着网站可以在用户不知情的情况下安装应用。浏览器仍然掌握最终安装流程，用户必须明确确认安装操作，应用才会被安装到设备上。这项 API 还支持第三方应用目录网站发起安装请求。例如，用户在某个网页应用推荐平台中发现一款应用，可以直接从该平台触发安装流程，而不必先访问应用自身的",
+      "title": "Silent deliveries and sodden packages: tales from Britain’s parcel frontline",
+      "url": "https://www.theguardian.com/business/2026/dec/12/amazon-evri-couriers-britain-parcel-frontline",
+      "summary": "As the regulator Ofcom considers taking action to protect customers, readers reveal their battles with courier companiesDiana has spent years taking in parcels that are not hers.Delivered by Amazon, the packages are addressed to a care home less than 200 metres from her home in a south Oxfordshire village. Yet they keep arriving at her front door. Continue reading...",
+      "short_summary": "As the regulator Ofcom considers taking action to protect cu",
+      "detail": "As the regulator Ofcom considers taking action to protect customers, readers reveal their battles with courier companiesDiana has spent years taking in parcels that are not hers.Delivered by Amazon, the packages are addressed to a care home less than 200 metres from her home in a south Oxfordshire village. Yet they keep arriving at her front door. Continue reading...",
+      "source": "The Guardian",
+      "source_authority": 0.85,
+      "date": "2026-12-12",
+      "score": 0.705
+    },
+    {
+      "title": "消息称三星 Galaxy S27 Ultra 开启防窥后，亮度比上代提高 40%",
+      "url": "https://www.ithome.com/1/041/042.htm",
+      "summary": "IT之家 12 月 12 日消息，据博主 @i冰宇宙 今日爆料，三星 Galaxy S27 Ultra 的防窥屏 2.0  将带来改善：开启防窥后，亮度比上代提高 40%。IT之家注意到，消息源 Lanzuk 此前爆料称三星 Galaxy S27 Ultra 有望搭载升级版“隐私屏幕 2.0”，而 Galaxy S27 Pro 或将仅配备小幅改进的“隐私屏幕 1.0+”。在 Galaxy S26 Ultra 旗舰机型上，三星首次引入了“隐私屏幕”（Privacy Display）功能，通过特殊 OLED 面板控制像素光线的出射方向，从而收窄屏幕侧向可视角度，降低旁人偷看屏幕内容的可能性。不过作为代价，开启该功能后，部分 Galaxy S26 Ultra 用户反馈不仅会收窄可视角度，而且会降低屏幕清晰度。而最新消息称 2.0 版本有望改善这个屏幕显示问题，Galaxy S27 Ultra 将采用全新硬件方案；而 Galaxy S27 Pro 则可能沿用现有技术，仅进行轻度优化，防窥效果或与当前版本相近。据外媒 SAMMobile 透露，三星 Galaxy S27 Ultra 的屏幕峰值亮",
+      "short_summary": "IT之家 12 月 12 日消息，据博主 @i冰宇宙 今日爆料，三星 Galaxy S27 Ultra 的防窥屏 2.0",
+      "detail": "IT之家 12 月 12 日消息，据博主 @i冰宇宙 今日爆料，三星 Galaxy S27 Ultra 的防窥屏 2.0  将带来改善：开启防窥后，亮度比上代提高 40%。IT之家注意到，消息源 Lanzuk 此前爆料称三星 Galaxy S27 Ultra 有望搭载升级版“隐私屏幕 2.0”，而 Galaxy S27 Pro 或将仅配备小幅改进的“隐私屏幕 1.0+”。在 Galaxy S26 Ultra 旗舰机型上，三星首次引入了“隐私屏幕”（Privacy Display）功能，通过特殊 OLED 面板控制像素光线的出射方向，从而收窄屏幕侧向可视角度，降低旁人偷看屏幕内容的可能性。不过作为代价，开启该功能后，部分 Galaxy S26 Ultra 用户反馈不仅会收窄可视角度，而且会降低屏幕清晰度。而最新消息称 2.0 版本有望改善这个屏幕显示问题，Galaxy S27 Ultra 将采用全新硬件方案；而 Galaxy S27 Pro 则可能沿用现有技术，仅进行轻度优化，防窥效果或与当前版本相近。据外媒 SAMMobile 透露，三星 Galaxy S27 Ultra 的屏幕峰值亮",
       "source": "ITHome",
       "source_authority": 0.75,
       "date": "2026-12-12",
@@ -167,41 +167,52 @@
       "source_authority": 0.9,
       "date": "2026-12-12",
       "score": 0.65
-    },
-    {
-      "title": "Premier Inn, Gumtree and Jet2 among companies hit by latest cyber-attacks",
-      "url": "https://www.theguardian.com/technology/2026/dec/12/premier-inn-gumtree-jet2-cyber-attacks",
-      "summary": "Fresh reports of data breaches come shortly after Ryanair said customer data had been compromisedA spate of data breaches has hit companies including Wizz Air, Jet2, Premier Inn and Gumtree, which have been the latest to report cyber-attacks.The development comes hours after Ryanair said private customer data had been compromised on a third-party platform, while there have been a string of similar breaches in the UK and across the world. Experts have warned that AI is making these attacks more n",
-      "short_summary": "Fresh reports of data breaches come shortly after Ryanair sa",
-      "detail": "Fresh reports of data breaches come shortly after Ryanair said customer data had been compromisedA spate of data breaches has hit companies including Wizz Air, Jet2, Premier Inn and Gumtree, which have been the latest to report cyber-attacks.The development comes hours after Ryanair said private customer data had been compromised on a third-party platform, while there have been a string of similar breaches in the UK and across the world. Experts have warned that AI is making these attacks more n",
-      "source": "The Guardian",
-      "source_authority": 0.85,
-      "date": "2026-12-12",
-      "score": 0.63
     }
   ],
   "category3": [
     {
-      "title": "Meta 与英伟达把 Muse Spark Open 模型预训练提速 4 倍，其中一半来自软件优化",
-      "url": "https://www.ithome.com/1/040/991.htm",
-      "summary": "IT之家 12 月 12 日消息，据 PyTorch 官方博客昨日更新，Meta 的 PyTorch 团队与英伟达联合优化 TorchTitan 训练栈后，在 NVIDIA Vera Rubin NVL72 上，将基于 Muse Spark Open 预训练建模的工作负载相比最初的 NVIDIA GB300 NVL72 基线加速了 4 倍。团队的测试规模是配备 64 个 GPU 的单个机架、32000 序列长度、每步约 210 万个 token、8160 亿参数的混合专家（MoE）模型，在优化后的运行中使用强制平衡专家路由，在初始基线中使用学习路由，通过短时间基准运行测量稳态吞吐量，最终得到了如下的测试数据。Meta 与英伟达先在 GB300 硬件上的初始 MXFP8 基线做软件协同优化，就在原设备上获得了翻倍的吞吐量，11 月 19 日在 MXFP8 性能测试中测得每 GPU 每秒 5166 个 token，在 BF16 测试中测得每 GPU 每秒 3869 个 token；此后又在 Vera Rubin NVL72 上做进一步优化，最终让吞吐量再次翻倍，11 月 19 日在 MXF",
-      "short_summary": "IT之家 12 月 12 日消息，据 PyTorch 官方博客昨日更新，Meta 的 PyTorch 团队与英伟达联合优",
-      "detail": "IT之家 12 月 12 日消息，据 PyTorch 官方博客昨日更新，Meta 的 PyTorch 团队与英伟达联合优化 TorchTitan 训练栈后，在 NVIDIA Vera Rubin NVL72 上，将基于 Muse Spark Open 预训练建模的工作负载相比最初的 NVIDIA GB300 NVL72 基线加速了 4 倍。团队的测试规模是配备 64 个 GPU 的单个机架、32000 序列长度、每步约 210 万个 token、8160 亿参数的混合专家（MoE）模型，在优化后的运行中使用强制平衡专家路由，在初始基线中使用学习路由，通过短时间基准运行测量稳态吞吐量，最终得到了如下的测试数据。Meta 与英伟达先在 GB300 硬件上的初始 MXFP8 基线做软件协同优化，就在原设备上获得了翻倍的吞吐量，11 月 19 日在 MXFP8 性能测试中测得每 GPU 每秒 5166 个 token，在 BF16 测试中测得每 GPU 每秒 3869 个 token；此后又在 Vera Rubin NVL72 上做进一步优化，最终让吞吐量再次翻倍，11 月 19 日在 MXF",
+      "title": "Nvidia to stop selling GPUs to some \"regional cloud providers\"",
+      "url": "https://www.datacenterdynamics.com/en/news/nvidia-to-stop-selling-gpus-to-some-regional-cloud-providers-will-instead-supply-integrated-computer-systems/",
+      "summary": "Article URL: https://www.datacenterdynamics.com/en/news/nvidia-to-stop-selling-gpus-to-some-regional-cloud-providers-will-instead-supply-integrated-computer-systems/\nComments URL: https://news.ycombinator.com/item?id=50855516\nPoints: 25\n# Comments: 1",
+      "short_summary": "Article URL: https://www.datacenterdynamics.com/en/news/nvid",
+      "detail": "Article URL: https://www.datacenterdynamics.com/en/news/nvidia-to-stop-selling-gpus-to-some-regional-cloud-providers-will-instead-supply-integrated-computer-systems/\nComments URL: https://news.ycombinator.com/item?id=50855516\nPoints: 25\n# Comments: 1",
+      "source": "Hacker News",
+      "source_authority": 0.8,
+      "date": "2026-12-12",
+      "score": 0.845
+    },
+    {
+      "title": "Show HN: China has 90 B300 Nvidia GPUs which were located using UUIDs",
+      "url": "https://github.com/ninjahawk/china-gpu-tracker",
+      "summary": "Article URL: https://github.com/ninjahawk/china-gpu-tracker\nComments URL: https://news.ycombinator.com/item?id=50860304\nPoints: 5\n# Comments: 0",
+      "short_summary": "Article URL: https://github.com/ninjahawk/china-gpu-tracker\n",
+      "detail": "Article URL: https://github.com/ninjahawk/china-gpu-tracker\nComments URL: https://news.ycombinator.com/item?id=50860304\nPoints: 5\n# Comments: 0",
+      "source": "Hacker News",
+      "source_authority": 0.8,
+      "date": "2026-12-12",
+      "score": 0.82
+    },
+    {
+      "title": "Nvidia says it will keep ownership of AI servers sold to overseas clouds",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-10/nvidia-says-it-will-control-where-chips-are-used-keep-ownership",
+      "summary": "Article URL: https://www.bloomberg.com/news/articles/2026-12-10/nvidia-says-it-will-control-where-chips-are-used-keep-ownership\nComments URL: https://news.ycombinator.com/item?id=50854144\nPoints: 2\n# Comments: 0",
+      "short_summary": "Article URL: https://www.bloomberg.com/news/articles/2026-12",
+      "detail": "Article URL: https://www.bloomberg.com/news/articles/2026-12-10/nvidia-says-it-will-control-where-chips-are-used-keep-ownership\nComments URL: https://news.ycombinator.com/item?id=50854144\nPoints: 2\n# Comments: 0",
+      "source": "Hacker News",
+      "source_authority": 0.8,
+      "date": "2026-12-11",
+      "score": 0.785
+    },
+    {
+      "title": "消息称特斯拉 20 万美元年薪挖角三星工程师，底薪高出近 70%",
+      "url": "https://www.ithome.com/1/041/045.htm",
+      "summary": "IT之家 12 月 12 日消息，据韩媒《每日经济新闻》12 月 10 日报道，三星电子美国得州奥斯汀、泰勒工厂正面临资深工程师流失，特斯拉、台积电及多家 AI 数据中心运营商正在高薪挖角。报道称，一名拥有 5 年工作经验的三星工程师于 11 月跳槽特斯拉，获得 20 万美元（IT之家注：现汇率约合 133.8 万元人民币）基本年薪及股票期权。三星泰勒工厂同等资历工程师基本年薪约 12 万美元（现汇率约合 80.3 万元人民币），特斯拉开出的底薪高出近 70%，计入股权激励后总薪酬约为两倍。据报道，三星目前在奥斯汀雇用约 3000 人，在泰勒雇用约 1500 人。泰勒 Fab 1 已进入试生产阶段，计划 2027 年启动 2nm 芯片量产，熟悉设备安装与良率爬坡的资深工程师难以快速补充。台积电也在评估斥资 226 亿美元（现汇率约合 1,512.39 亿元人民币），在距三星泰勒工厂约 105 公里处建设一座 2nm 及以下工艺晶圆厂，计划 2031 年建成，预计招聘 2099 名员工。特斯拉同步推进涵盖晶圆制造、先进封装和测试的 TeraFab 项目。据IT之家 3 月 18 日报道，",
+      "short_summary": "IT之家 12 月 12 日消息，据韩媒《每日经济新闻》12 月 10 日报道，三星电子美国得州奥斯汀、泰勒工厂正面临资",
+      "detail": "IT之家 12 月 12 日消息，据韩媒《每日经济新闻》12 月 10 日报道，三星电子美国得州奥斯汀、泰勒工厂正面临资深工程师流失，特斯拉、台积电及多家 AI 数据中心运营商正在高薪挖角。报道称，一名拥有 5 年工作经验的三星工程师于 11 月跳槽特斯拉，获得 20 万美元（IT之家注：现汇率约合 133.8 万元人民币）基本年薪及股票期权。三星泰勒工厂同等资历工程师基本年薪约 12 万美元（现汇率约合 80.3 万元人民币），特斯拉开出的底薪高出近 70%，计入股权激励后总薪酬约为两倍。据报道，三星目前在奥斯汀雇用约 3000 人，在泰勒雇用约 1500 人。泰勒 Fab 1 已进入试生产阶段，计划 2027 年启动 2nm 芯片量产，熟悉设备安装与良率爬坡的资深工程师难以快速补充。台积电也在评估斥资 226 亿美元（现汇率约合 1,512.39 亿元人民币），在距三星泰勒工厂约 105 公里处建设一座 2nm 及以下工艺晶圆厂，计划 2031 年建成，预计招聘 2099 名员工。特斯拉同步推进涵盖晶圆制造、先进封装和测试的 TeraFab 项目。据IT之家 3 月 18 日报道，",
       "source": "ITHome",
       "source_authority": 0.75,
       "date": "2026-12-12",
-      "score": 0.9225
-    },
-    {
-      "title": "The Download: AI’s IVF gamble and Nvidia’s anti-smuggling plan",
-      "url": "https://www.technologyreview.com/2026/12/11/1152456/the-download-ai-ivf-biocreep-nvidia-chip-smuggling/",
-      "summary": "This is today’s edition of The Download, our weekday newsletter that provides a daily dose of what’s going on in the world of technology. AI is infiltrating IVF. We don’t know if it’s actually helping. Artificial intelligence is rapidly infiltrating medicine—and it might even be able to help people have babies.  That’s the hope of…",
-      "short_summary": "This is today’s edition of The Download, our weekday newslet",
-      "detail": "This is today’s edition of The Download, our weekday newsletter that provides a daily dose of what’s going on in the world of technology. AI is infiltrating IVF. We don’t know if it’s actually helping. Artificial intelligence is rapidly infiltrating medicine—and it might even be able to help people have babies.  That’s the hope of…",
-      "source": "MIT Tech Review",
-      "source_authority": 0.9,
-      "date": "2026-12-11",
-      "score": 0.755
+      "score": 0.7775
     }
   ],
   "category4": [
