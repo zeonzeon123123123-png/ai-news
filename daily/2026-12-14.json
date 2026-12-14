@@ -1,0 +1,240 @@
+{
+  "date": "2026-12-14",
+  "category1": [
+    {
+      "title": "戴盟再获数亿元战略融资，半年累计融资 10 亿",
+      "url": "https://www.ithome.com/1/041/684.htm",
+      "summary": "IT之家 12 月 14 日消息，戴盟机器人今日宣布完成数亿元战略轮融资。本轮投资方包括某全球光模块龙头、鲲鹏资本、湖南能源集团等头部产业资本，以及国信资本、天启资本等机构，老股东国中资本超额追投。IT之家了解到，本轮资金将主要用于触觉基础模型研发、Physical AI Data Infra 体系建设以及全球市场生态拓展。戴盟将于近期发布新一代「物理交互脑」，同时推出融合通用大模型的 Agentic 精细操作框架。结合界面新闻报道，包括本轮在内，戴盟机器人在 6 个月内连续完成多轮融资，累计金额达 10 亿元。",
+      "detail": "IT之家 12 月 14 日消息，戴盟机器人今日宣布完成数亿元战略轮融资。本轮投资方包括某全球光模块龙头、鲲鹏资本、湖南能源集团等头部产业资本，以及国信资本、天启资本等机构，老股东国中资本超额追投。IT之家了解到，本轮资金将主要用于触觉基础模型研发、Physical AI Data Infra 体系建设以及全球市场生态拓展。戴盟将于近期发布新一代「物理交互脑」，同时推出融合通用大模型的 Agentic 精细操作框架。结合界面新闻报道，包括本轮在内，戴盟机器人在 6 个月内连续完成多轮融资，累计金额达 10 亿元。",
+      "source": "ITHome",
+      "source_authority": 0.75,
+      "date": "2026-12-14",
+      "score": 0.8525
+    },
+    {
+      "title": "海光信息：新一代 DCU 深算四号已送样，满足大规模参数的模型训练及高并发云端推理场景",
+      "url": "https://www.ithome.com/1/041/745.htm",
+      "summary": "IT之家 12 月 14 日消息，海光信息今日公告，海光发布自主研发的新一代深度计算处理器（DCU）产品“深算四号（DCU-4G）”，目前处于客户送样及生态适配阶段。深算四号延续了海光 DCU 系列产品对主流 AI 计算生态的兼容性设计，采用多芯粒架构，主要面向大模型训练、高通量推理及多智能体协作等应用场景。据介绍，深算四号支持多层次的算力需求，拓展了显存容量与显存带宽，在指令集层面进行了专项增强，进一步提升了训推混合负载下的实际可用算力效率。依托海光 Hygon System Link（HSL）总线协议等互联技术，深算四号支持与海光 CPU 一致性互联，配合海光第二代 Scale-up 高速互连芯片，可支撑超节点产品设计方案，实现 P/D（Prefill / Decode）分离一体化部署，满足大规模参数的模型训练及高并发云端推理场景。截至目前，深算四号已完成内部功能测试与性能摸底，测试结果符合设计预期。公司已开始向部分重点客户及生态合作伙伴提供工程样片，用于开展软硬件适配与场景验证工作。IT之家注意到，海光信息今日宣布将在明日进行的光合组织 2026 人工智能创新大会 (HAIC 2",
+      "detail": "IT之家 12 月 14 日消息，海光信息今日公告，海光发布自主研发的新一代深度计算处理器（DCU）产品“深算四号（DCU-4G）”，目前处于客户送样及生态适配阶段。深算四号延续了海光 DCU 系列产品对主流 AI 计算生态的兼容性设计，采用多芯粒架构，主要面向大模型训练、高通量推理及多智能体协作等应用场景。据介绍，深算四号支持多层次的算力需求，拓展了显存容量与显存带宽，在指令集层面进行了专项增强，进一步提升了训推混合负载下的实际可用算力效率。依托海光 Hygon System Link（HSL）总线协议等互联技术，深算四号支持与海光 CPU 一致性互联，配合海光第二代 Scale-up 高速互连芯片，可支撑超节点产品设计方案，实现 P/D（Prefill / Decode）分离一体化部署，满足大规模参数的模型训练及高并发云端推理场景。截至目前，深算四号已完成内部功能测试与性能摸底，测试结果符合设计预期。公司已开始向部分重点客户及生态合作伙伴提供工程样片，用于开展软硬件适配与场景验证工作。IT之家注意到，海光信息今日宣布将在明日进行的光合组织 2026 人工智能创新大会 (HAIC 2",
+      "source": "ITHome",
+      "source_authority": 0.75,
+      "date": "2026-12-14",
+      "score": 0.8825
+    },
+    {
+      "title": "The Integration Of HBF Into GPU Memory Systems For MoE inference (Oxford)",
+      "url": "https://semiengineering.com/the-integration-of-hbf-into-gpu-memory-systems-for-moe-inference-oxford/",
+      "summary": "Researchers at the University of Oxford published “Latency Tolerant Integration of High-Bandwidth Flash for Capacity-Intensive LLM Inference on a Single GPU.” Abstract excerpt “Large Language Models (LLMs) have outgrown the memory of the GPUs that serve them, with recent Mixture-of-Experts (MoE) models requiring up to 5.8x the memory capacity of state-of-the-art GPUs. While High-Bandwidth Flash... » read more\nThe post The Integration Of HBF Into GPU Memory Systems For MoE inference (Oxford) appe",
+      "detail": "Researchers at the University of Oxford published “Latency Tolerant Integration of High-Bandwidth Flash for Capacity-Intensive LLM Inference on a Single GPU.” Abstract excerpt “Large Language Models (LLMs) have outgrown the memory of the GPUs that serve them, with recent Mixture-of-Experts (MoE) models requiring up to 5.8x the memory capacity of state-of-the-art GPUs. While High-Bandwidth Flash... » read more\nThe post The Integration Of HBF Into GPU Memory Systems For MoE inference (Oxford) appe",
+      "source": "SemiEngineering",
+      "source_authority": 0.85,
+      "date": "2026-12-14",
+      "score": 0.87
+    },
+    {
+      "title": "松延动力发布仿生机器人 X-Head 1 全身版，支持多模态仿生交互",
+      "url": "https://www.ithome.com/1/041/665.htm",
+      "summary": "IT之家 12 月 14 日消息，松延动力今日推出全新仿生机器人产品 X-Head 1 全身版，并发布基于该产品打造的 IP 形象“默渊”，这是松延动力首次为 X-Head 1 系列打造完整的仿生身形。据介绍，X-Head 1 全身版能够理解用户意图与语义信息，并借助仿生交互大模型，实现语音、口型、面部表情、眼神及头部动作的协调，呈现自然、细腻的情感表达。这款产品采用高紧凑型驱动架构，将头围控制在 56 厘米内，并在头颈部共集成 30 个主动自由度。针对高自由度头部的运动控制需求，团队自主研发底层控制系统。通过软硬件协同，单块驱动板最多可实现对 36 个微型伺服电机的统一调度，动作数据每秒最高更新 100 帧。官方表示，经过多轮迭代，目前“默渊”能够融合视觉、语音、文本等多模态信息，理解用户的意图与情绪，并结合自身人设，生成适宜的内在情绪与外在表达。▲ “默渊”的口型会随语音同步变化在交流中，“默渊”的交互系统会根据对话内容生成回应，它搭载的 Audio2Face、Audio2Gaze、Audio2HeadPose 等模型则会驱动面部、视线和头部姿态的变化，实现动作与语音的同步。▲ “",
+      "detail": "IT之家 12 月 14 日消息，松延动力今日推出全新仿生机器人产品 X-Head 1 全身版，并发布基于该产品打造的 IP 形象“默渊”，这是松延动力首次为 X-Head 1 系列打造完整的仿生身形。据介绍，X-Head 1 全身版能够理解用户意图与语义信息，并借助仿生交互大模型，实现语音、口型、面部表情、眼神及头部动作的协调，呈现自然、细腻的情感表达。这款产品采用高紧凑型驱动架构，将头围控制在 56 厘米内，并在头颈部共集成 30 个主动自由度。针对高自由度头部的运动控制需求，团队自主研发底层控制系统。通过软硬件协同，单块驱动板最多可实现对 36 个微型伺服电机的统一调度，动作数据每秒最高更新 100 帧。官方表示，经过多轮迭代，目前“默渊”能够融合视觉、语音、文本等多模态信息，理解用户的意图与情绪，并结合自身人设，生成适宜的内在情绪与外在表达。▲ “默渊”的口型会随语音同步变化在交流中，“默渊”的交互系统会根据对话内容生成回应，它搭载的 Audio2Face、Audio2Gaze、Audio2HeadPose 等模型则会驱动面部、视线和头部姿态的变化，实现动作与语音的同步。▲ “",
+      "source": "ITHome",
+      "source_authority": 0.75,
+      "date": "2026-12-14",
+      "score": 0.8225
+    },
+    {
+      "title": "Claude users’ biggest request is AI safety",
+      "url": "https://techcrunch.com/2026/12/13/claude-users-biggest-request-is-ai-safety/",
+      "summary": "Anthropic asked 490,074 Claude and Claude Code users about how AI has affected their lives and what they want from the company.",
+      "detail": "Anthropic asked 490,074 Claude and Claude Code users about how AI has affected their lives and what they want from the company.",
+      "source": "TechCrunch",
+      "source_authority": 0.95,
+      "date": "2026-12-14",
+      "score": 0.82
+    },
+    {
+      "title": "Anthropic boss says 'we don't know how' AI models work",
+      "url": "https://www.bbc.co.uk/news/articles/cr0qjxl5dkwdo?at_medium=RSS&at_campaign=rss",
+      "summary": "\"It's a little bit more like growing a plant than it is like designing a bridge,\" Amodei told the BBC's US news partner CBS.",
+      "detail": "\"It's a little bit more like growing a plant than it is like designing a bridge,\" Amodei told the BBC's US news partner CBS.",
+      "source": "BBC Tech",
+      "source_authority": 0.85,
+      "date": "2026-12-14",
+      "score": 0.795
+    },
+    {
+      "title": "The Vast Shadow Stock Market That Most People Can’t Partake In",
+      "url": "https://www.nytimes.com/2026/12/14/technology/private-market-start-up-ipo.html",
+      "summary": "Privately held start-ups have matured into a major investment arena with trillion-dollar companies like OpenAI. But only the wealthy can access them.",
+      "detail": "Privately held start-ups have matured into a major investment arena with trillion-dollar companies like OpenAI. But only the wealthy can access them.",
+      "source": "NYT",
+      "source_authority": 0.9,
+      "date": "2026-12-14",
+      "score": 0.7775
+    },
+    {
+      "title": "New Approaches Open The Door To Mass-Market Chiplets",
+      "url": "https://semiengineering.com/new-approaches-open-the-door-to-mass-market-chiplets/",
+      "summary": "Standardized interfaces, packaging advances, and better visibility into multi-die systems are making reusable chiplets more commercially viable.\nThe post New Approaches Open The Door To Mass-Market Chiplets appeared first on Semiconductor Engineering.",
+      "detail": "Standardized interfaces, packaging advances, and better visibility into multi-die systems are making reusable chiplets more commercially viable.\nThe post New Approaches Open The Door To Mass-Market Chiplets appeared first on Semiconductor Engineering.",
+      "source": "SemiEngineering",
+      "source_authority": 0.85,
+      "date": "2026-12-14",
+      "score": 0.775
+    }
+  ],
+  "category2": [
+    {
+      "title": "Doctors are getting paid $500 an hour to create AI clones of themselves",
+      "url": "https://www.technologyreview.com/2026/12/14/1152751/doctors-are-getting-paid-500-an-hour-to-create-ai-clones-of-themselves/",
+      "summary": "Drug companies pay billions of dollars to doctors each year for market research, trying to understand why they prescribe the way they do, but a wave of startups is betting that they’ll try a cheaper and faster approach: paying to interview AI clones of those doctors instead of the real thing. The startups interview doctors…",
+      "detail": "Drug companies pay billions of dollars to doctors each year for market research, trying to understand why they prescribe the way they do, but a wave of startups is betting that they’ll try a cheaper and faster approach: paying to interview AI clones of those doctors instead of the real thing. The startups interview doctors…",
+      "source": "MIT Tech Review",
+      "source_authority": 0.9,
+      "date": "2026-12-14",
+      "score": 0.845
+    },
+    {
+      "title": "Android 发行版 GrapheneOS 已实验性支持谷歌 Pixel 11 系列智能手机",
+      "url": "https://www.ithome.com/1/041/638.htm",
+      "summary": "IT之家 12 月 14 日消息，据 GrapheneOS 官方公告，该 Android 发行版已于当地时间 12 月 10 日的版本中提供了对 Google（谷歌）Pixel 11、Pixel 11 Pro、Pixel 11 Pro XL、Pixel 11 Pro Fold 四款智能手机的实验性支持。GrapheneOS 对 Pixel 11 系列的适配此前卡关 MTE（内存标记扩展），该功能对 GrapheneOS 主打的安全性至关重要。随着上游 Android 恢复支持 MTE，适配工作也得以继续推进。此外，GrapheneOS 官方提到，对摩托罗拉 Signature 27 智能手机的适配仍处于“进行时”，需待正在进行的固件改动发布后才能完成。参考https://x.com/GrapheneOS/status/2130730960992022655",
+      "detail": "IT之家 12 月 14 日消息，据 GrapheneOS 官方公告，该 Android 发行版已于当地时间 12 月 10 日的版本中提供了对 Google（谷歌）Pixel 11、Pixel 11 Pro、Pixel 11 Pro XL、Pixel 11 Pro Fold 四款智能手机的实验性支持。GrapheneOS 对 Pixel 11 系列的适配此前卡关 MTE（内存标记扩展），该功能对 GrapheneOS 主打的安全性至关重要。随着上游 Android 恢复支持 MTE，适配工作也得以继续推进。此外，GrapheneOS 官方提到，对摩托罗拉 Signature 27 智能手机的适配仍处于“进行时”，需待正在进行的固件改动发布后才能完成。参考https://x.com/GrapheneOS/status/2130730960992022655",
+      "source": "ITHome",
+      "source_authority": 0.75,
+      "date": "2026-12-14",
+      "score": 0.7325
+    },
+    {
+      "title": "Microsoft Outage Affects Cloud Services, a Month After Major Disruption",
+      "url": "https://www.nytimes.com/2026/12/14/technology/microsoft-azure-outage-meta-instagram-down.html",
+      "summary": "Problems with Azure, Microsoft’s cloud computing service, were mostly resolved by Monday morning and did not appear to be caused by a security breach, the company said. Meta services were also briefly down.",
+      "detail": "Problems with Azure, Microsoft’s cloud computing service, were mostly resolved by Monday morning and did not appear to be caused by a security breach, the company said. Meta services were also briefly down.",
+      "source": "NYT",
+      "source_authority": 0.9,
+      "date": "2026-12-14",
+      "score": 0.7275
+    },
+    {
+      "title": "Plan for 1m datacenters in space would come at ‘significant cost’ to humans and environment",
+      "url": "https://www.theguardian.com/us-news/2026/dec/13/trump-approval-1m-space-datacenters-reckless-experts-say",
+      "summary": "FCC approved SpaceX Starmind network with no environmental review because space is not US territoryAdvocates say the decision by the Trump administration’s Federal Communications Commission (FCC) to approve the permit request for SpaceX’s Starmind network of a million orbital datacenters is “stunning” because, they allege, the agency is required by federal law to order an environmental review under National Environmental Policy Act (Nepa).The FCC in its approval dismissed that claim, in part sta",
+      "detail": "FCC approved SpaceX Starmind network with no environmental review because space is not US territoryAdvocates say the decision by the Trump administration’s Federal Communications Commission (FCC) to approve the permit request for SpaceX’s Starmind network of a million orbital datacenters is “stunning” because, they allege, the agency is required by federal law to order an environmental review under National Environmental Policy Act (Nepa).The FCC in its approval dismissed that claim, in part sta",
+      "source": "The Guardian",
+      "source_authority": 0.85,
+      "date": "2026-12-13",
+      "score": 0.7225
+    },
+    {
+      "title": "UK accuses Russia of launching major cyber-attack on energy sector",
+      "url": "https://www.theguardian.com/technology/2026/dec/14/uk-accuses-russia-of-launching-major-cyber-attack-on-energy-sector",
+      "summary": "PM promises ‘robust response’ to first known attack of its kind against Britain by hacking group linked to FSBHow ‘FSB Centre 16’ has escalated Russian cyber-attacks against UKRussia launched a major cyber-attack on British energy systems, the UK has said, the first known strike of its kind against Britain by a state-sponsored hacking group linked to Russian intelligence.Andy Burnham said the UK would place sanctions on FSB Centre 16 for the attempted targeting of the UK’s energy sector in June,",
+      "detail": "PM promises ‘robust response’ to first known attack of its kind against Britain by hacking group linked to FSBHow ‘FSB Centre 16’ has escalated Russian cyber-attacks against UKRussia launched a major cyber-attack on British energy systems, the UK has said, the first known strike of its kind against Britain by a state-sponsored hacking group linked to Russian intelligence.Andy Burnham said the UK would place sanctions on FSB Centre 16 for the attempted targeting of the UK’s energy sector in June,",
+      "source": "The Guardian",
+      "source_authority": 0.85,
+      "date": "2026-12-14",
+      "score": 0.705
+    },
+    {
+      "title": "Meta users around world report problems accessing Instagram, Facebook and WhatsApp",
+      "url": "https://www.theguardian.com/technology/2026/dec/14/meta-down-instagram-facebook-whatsapp-outage-reported-us-australia",
+      "summary": "Tens of thousands have reported issues accessing social media platforms, according to outage tracker DowndetectorBusiness live – latest updatesTens of thousands of users across the globe have reported issues accessing Facebook, Instagram and WhatsApp.More than 40,000 users had reported problems with Instagram during the early hours of Monday, with users experiencing trouble using the app, accessing their timelines and posting content, , according to outage tracker site Downdetector. Continue rea",
+      "detail": "Tens of thousands have reported issues accessing social media platforms, according to outage tracker DowndetectorBusiness live – latest updatesTens of thousands of users across the globe have reported issues accessing Facebook, Instagram and WhatsApp.More than 40,000 users had reported problems with Instagram during the early hours of Monday, with users experiencing trouble using the app, accessing their timelines and posting content, , according to outage tracker site Downdetector. Continue rea",
+      "source": "The Guardian",
+      "source_authority": 0.85,
+      "date": "2026-12-14",
+      "score": 0.705
+    },
+    {
+      "title": "Accelerating Processing-Using-DRAM Through Dynamic Number Representation Selection (ETH Zurich, NYU)",
+      "url": "https://semiengineering.com/accelerating-processing-using-dram-through-dynamic-number-representation-selection-eth-zurich-nyu/",
+      "summary": "Researchers at ETH Zurich and New York University (NYU) published “PolyPUM: High Performance Processing-Using-DRAM via Dynamic Number Representation Selection.” Abstract excerpt “Processing-using-DRAM (PUD) uses analog DRAM operation to perform massively parallel logic operations with high throughput and energy efficiency at low area cost. Many PUD architectures use a single, static number representation, bit-serial binary, whose... » read more\nThe post Accelerating Processing-Using-DRAM Through",
+      "detail": "Researchers at ETH Zurich and New York University (NYU) published “PolyPUM: High Performance Processing-Using-DRAM via Dynamic Number Representation Selection.” Abstract excerpt “Processing-using-DRAM (PUD) uses analog DRAM operation to perform massively parallel logic operations with high throughput and energy efficiency at low area cost. Many PUD architectures use a single, static number representation, bit-serial binary, whose... » read more\nThe post Accelerating Processing-Using-DRAM Through",
+      "source": "SemiEngineering",
+      "source_authority": 0.85,
+      "date": "2026-12-14",
+      "score": 0.63
+    },
+    {
+      "title": "小米手环 10 Pro 新版本内测启动：澎湃 OS 4 视觉升级，支付宝新增极速支付",
+      "url": "https://www.ithome.com/1/041/748.htm",
+      "summary": "IT之家 12 月 14 日消息，小米官方今日宣布，小米手环 10 Pro 新版本内测启动，本次“先锋体验计划”特邀招募 300 名米粉。IT之家附升级相关内容如下：升级内容：全新的小米澎湃 OS 4 视觉升级支付宝新增极速支付功能（需在手环端主动绑定支付宝并开启该功能、使用碰一下支付可无需二次确认直接支付）运动结束提醒体验优化健康研究空间不足新增同步提示支持萌宠表盘，4 只小萌宠住进表盘市场，抬腕就能看参与方式：前往小米社区 App-我的-内测中心，报名“小米手环 10 Pro 新版本内测”项目后续报名通过的用户将自动进入内测圈，用户可前往小米社区 App-内测中心查看活动时间：报名时间：2026 年 12 月 14 日 18:00 - 12 月 14 日 20:00，内测名额有限，报满后将暂停报名活动时间：2026 年 12 月 15 日 15:00 - 12 月 22 日 24:00预计在 2026 年 12 月 15 日上午 15 点前推送新版本",
+      "detail": "IT之家 12 月 14 日消息，小米官方今日宣布，小米手环 10 Pro 新版本内测启动，本次“先锋体验计划”特邀招募 300 名米粉。IT之家附升级相关内容如下：升级内容：全新的小米澎湃 OS 4 视觉升级支付宝新增极速支付功能（需在手环端主动绑定支付宝并开启该功能、使用碰一下支付可无需二次确认直接支付）运动结束提醒体验优化健康研究空间不足新增同步提示支持萌宠表盘，4 只小萌宠住进表盘市场，抬腕就能看参与方式：前往小米社区 App-我的-内测中心，报名“小米手环 10 Pro 新版本内测”项目后续报名通过的用户将自动进入内测圈，用户可前往小米社区 App-内测中心查看活动时间：报名时间：2026 年 12 月 14 日 18:00 - 12 月 14 日 20:00，内测名额有限，报满后将暂停报名活动时间：2026 年 12 月 15 日 15:00 - 12 月 22 日 24:00预计在 2026 年 12 月 15 日上午 15 点前推送新版本",
+      "source": "ITHome",
+      "source_authority": 0.75,
+      "date": "2026-12-14",
+      "score": 0.62
+    },
+    {
+      "title": "In 2027, Apple could launch smart glasses and so many iPhones",
+      "url": "https://techcrunch.com/2026/12/13/next-year-apple-could-launch-smart-glasses-and-so-many-iphones/",
+      "summary": "Apple will mark the 20-year anniversary of the iPhone with a barrage of new products.",
+      "detail": "Apple will mark the 20-year anniversary of the iPhone with a barrage of new products.",
+      "source": "TechCrunch",
+      "source_authority": 0.95,
+      "date": "2026-12-14",
+      "score": 0.615
+    }
+  ],
+  "category3": [
+    {
+      "title": "消息称三星电子将于明年 3 月全球首次量产 HBM4E",
+      "url": "https://www.ithome.com/1/041/635.htm",
+      "summary": "IT之家 12 月 14 日消息，据韩媒 Sedaily 报道，三星电子将于明年 3 月成为全球首家量产第七代 HBM 产品 HBM4E 的存储半导体企业。为了配合英伟达下一代人工智能加速器“Vera Rubin Ultra”的上市，三星电子将原定于明年上半年的量产时间提前了约 3 个月。IT之家从报道获悉，三星电子已向主要供应链合作伙伴通报了调整后的生产日程，将 HBM4E 的量产时间从原定的明年上半年提前至明年 3 月左右。此前，三星电子曾在第三季度业绩发布电话会议上表示，将于明年上半年启动 HBM4E 量产，并从下半年开始正式扩大产能。三星电子今年 5 月在全球首次向客户供应了将 12 颗 DRAM 芯片（裸片，Core Die）垂直堆叠而成的 12 层 HBM4E 样品后，一直在验证量产所需的工艺技术。三星电子的 HBM4E 以 12 层堆叠为基准，单颗容量达 48GB，较 HBM4 提升 33%，传输速率最高可达 16Gbps。相关阅读：《传三星电子 12Hi HBM4E 内存已通过英伟达等主要客户质量验证测试》《超 HBM3E 当前价 3 倍：消息称三星电子为 2027 年",
+      "detail": "IT之家 12 月 14 日消息，据韩媒 Sedaily 报道，三星电子将于明年 3 月成为全球首家量产第七代 HBM 产品 HBM4E 的存储半导体企业。为了配合英伟达下一代人工智能加速器“Vera Rubin Ultra”的上市，三星电子将原定于明年上半年的量产时间提前了约 3 个月。IT之家从报道获悉，三星电子已向主要供应链合作伙伴通报了调整后的生产日程，将 HBM4E 的量产时间从原定的明年上半年提前至明年 3 月左右。此前，三星电子曾在第三季度业绩发布电话会议上表示，将于明年上半年启动 HBM4E 量产，并从下半年开始正式扩大产能。三星电子今年 5 月在全球首次向客户供应了将 12 颗 DRAM 芯片（裸片，Core Die）垂直堆叠而成的 12 层 HBM4E 样品后，一直在验证量产所需的工艺技术。三星电子的 HBM4E 以 12 层堆叠为基准，单颗容量达 48GB，较 HBM4 提升 33%，传输速率最高可达 16Gbps。相关阅读：《传三星电子 12Hi HBM4E 内存已通过英伟达等主要客户质量验证测试》《超 HBM3E 当前价 3 倍：消息称三星电子为 2027 年",
+      "source": "ITHome",
+      "source_authority": 0.75,
+      "date": "2026-12-14",
+      "score": 0.8725
+    },
+    {
+      "title": "内存飙涨冲击 AI 芯片成本：消息称韩企 HyperAccel 拟将加速器预期定价上调 50%",
+      "url": "https://www.ithome.com/1/041/679.htm",
+      "summary": "IT之家 12 月 14 日消息，韩媒 THE ELEC 当地时间 11 日报道称，该国 AI ASIC 设计企业 HyperAccel 计划将其人工智能加速器新品 Bertha 的 PCIe AIC 预期定价从 5000 美元左右提升至最高 7500 美元，涨幅达到 50%。Bertha 基于三星晶圆代工的 4nm 工艺，片外 LPDDR5X 缓存带宽 546GB/s，容量 128GB 或 256GB。这里提到的 5000 美元和 7500 美元对应的都是 128GB 配置。像 HyperAccel 这样的企业体量较小，在与上游供应商的谈判中处于较不利位置，更难以应对存储器“超级周期”带来的 DRAM 成本上升。即使 Bertha 使用了通用 DRAM 而不是 HBM，承受的成本压力也逼迫企业大幅调价。报道指出，HyperAccel 计划 2027H2 全面投产 Bertha，月产能约为 1000 张 PCIe AIC。参考https://www.thelec.kr/news/articleView.html?idxno=66699相关阅读：《韩企 HyperAccel 4nm AI",
+      "detail": "IT之家 12 月 14 日消息，韩媒 THE ELEC 当地时间 11 日报道称，该国 AI ASIC 设计企业 HyperAccel 计划将其人工智能加速器新品 Bertha 的 PCIe AIC 预期定价从 5000 美元左右提升至最高 7500 美元，涨幅达到 50%。Bertha 基于三星晶圆代工的 4nm 工艺，片外 LPDDR5X 缓存带宽 546GB/s，容量 128GB 或 256GB。这里提到的 5000 美元和 7500 美元对应的都是 128GB 配置。像 HyperAccel 这样的企业体量较小，在与上游供应商的谈判中处于较不利位置，更难以应对存储器“超级周期”带来的 DRAM 成本上升。即使 Bertha 使用了通用 DRAM 而不是 HBM，承受的成本压力也逼迫企业大幅调价。报道指出，HyperAccel 计划 2027H2 全面投产 Bertha，月产能约为 1000 张 PCIe AIC。参考https://www.thelec.kr/news/articleView.html?idxno=66699相关阅读：《韩企 HyperAccel 4nm AI",
+      "source": "ITHome",
+      "source_authority": 0.75,
+      "date": "2026-12-14",
+      "score": 0.845
+    },
+    {
+      "title": "海光信息预告：明日 HAIC 2026 大会发布芯片新品",
+      "url": "https://www.ithome.com/1/041/643.htm",
+      "summary": "IT之家 12 月 14 日消息，海光信息今日宣布将在明日进行的光合组织 2026 人工智能创新大会 (HAIC 2026) 上发布芯片新品。从配图展示的芯片设计来看，新品不太可能是 CPU，更应该是海光深度计算处理器 (DCU) 产品。▲ 特写相关阅读：《曝海光信息本月发布国产高端 GPU 深算四号，新一代超节点有望对标国际主流旗舰级产品》",
+      "detail": "IT之家 12 月 14 日消息，海光信息今日宣布将在明日进行的光合组织 2026 人工智能创新大会 (HAIC 2026) 上发布芯片新品。从配图展示的芯片设计来看，新品不太可能是 CPU，更应该是海光深度计算处理器 (DCU) 产品。▲ 特写相关阅读：《曝海光信息本月发布国产高端 GPU 深算四号，新一代超节点有望对标国际主流旗舰级产品》",
+      "source": "ITHome",
+      "source_authority": 0.75,
+      "date": "2026-12-14",
+      "score": 0.82
+    },
+    {
+      "title": "Sandboxed AI Agents Discover GPU Side Channels For Communication",
+      "url": "https://semiengineering.com/sandboxed-ai-agents-discover-gpu-side-channels-for-communication/",
+      "summary": "Researchers at Pivotal Research, MATS, George Washington University, and Intelligence Security Laboratories (ISL) published “Sandboxed Agents Autonomously Discover Ways To Communicate Through Hardware Side Channels.” Abstract excerpt “We evaluated the capability of six open-weights models to autonomously establish a communication channel by placing two agents in separate sandboxes on the same physical host.” Find the... » read more\nThe post Sandboxed AI Agents Discover GPU Side Channels For Comm",
+      "detail": "Researchers at Pivotal Research, MATS, George Washington University, and Intelligence Security Laboratories (ISL) published “Sandboxed Agents Autonomously Discover Ways To Communicate Through Hardware Side Channels.” Abstract excerpt “We evaluated the capability of six open-weights models to autonomously establish a communication channel by placing two agents in separate sandboxes on the same physical host.” Find the... » read more\nThe post Sandboxed AI Agents Discover GPU Side Channels For Comm",
+      "source": "SemiEngineering",
+      "source_authority": 0.85,
+      "date": "2026-12-14",
+      "score": 0.63
+    },
+    {
+      "title": "The Jensen Huang Scandal Was Years in the Making—and Couldn’t Have Happened Without Trump",
+      "url": "https://www.wired.com/story/the-jensen-huang-scandal-was-years-in-the-making-and-couldnt-have-happened-without-trump/",
+      "summary": "Here is your step-by-step guide to how Nvidia and the Trump administration built China’s illicit chip pipeline and cashed in.",
+      "detail": "Here is your step-by-step guide to how Nvidia and the Trump administration built China’s illicit chip pipeline and cashed in.",
+      "source": "Wired",
+      "source_authority": 0.85,
+      "date": "2026-12-14",
+      "score": 0.69
+    },
+    {
+      "title": "Integration Of MicroLED Chiplets Using Fluidic Self-Assembly",
+      "url": "https://semiengineering.com/integration-of-microled-chiplets-using-fluidic-self-assembly/",
+      "summary": "Researchers at Technische Universität Ilmenau and Friedrich Schiller University Jena published “Microscopic light-emitting diode integration by fluidic self-assembly.” Abstract excerpt “Here we present the FSA of microscopic light-emitting diodes (microLEDs) onto molten-solder-based receptor arrays, in which the chiplets attach, self-align and form electrical connections autonomously. MicroLEDs with dimensions 18 × 18 × 2 µm3 are assembled with a 99.77% yield... » read more\nThe post Integration",
+      "detail": "Researchers at Technische Universität Ilmenau and Friedrich Schiller University Jena published “Microscopic light-emitting diode integration by fluidic self-assembly.” Abstract excerpt “Here we present the FSA of microscopic light-emitting diodes (microLEDs) onto molten-solder-based receptor arrays, in which the chiplets attach, self-align and form electrical connections autonomously. MicroLEDs with dimensions 18 × 18 × 2 µm3 are assembled with a 99.77% yield... » read more\nThe post Integration",
+      "source": "SemiEngineering",
+      "source_authority": 0.85,
+      "date": "2026-12-14",
+      "score": 0.63
+    }
+  ],
+  "category4": []
+}
