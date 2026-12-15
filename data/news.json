@@ -35,17 +35,6 @@
       "score": 0.8525
     },
     {
-      "title": "OpenAI claims ChatGPT will use your computer faster than you can with Skydive",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1055846/openai-skydive-chatgpt-computer-use",
-      "summary": "OpenAI is rolling out a big upgrade to ChatGPT's macOS desktop app, saying it can now control your computer to get things done \"in a fraction of the time it would take a human.\" It's calling the speedier interface Skydive, and it operates using OpenAI's new GPT-6.1 Terra model, allowing it to click through apps, […]",
-      "short_summary": "OpenAI is rolling out a big upgrade to ChatGPT's macOS deskt",
-      "detail": "OpenAI is rolling out a big upgrade to ChatGPT's macOS desktop app, saying it can now control your computer to get things done \"in a fraction of the time it would take a human.\" It's calling the speedier interface Skydive, and it operates using OpenAI's new GPT-6.1 Terra model, allowing it to click through apps, […]",
-      "source": "The Verge",
-      "source_authority": 0.9,
-      "date": "2026-12-15",
-      "score": 0.83
-    },
-    {
       "title": "Google DeepMind chief urges No 10 to expand use of AI in UK defence",
       "url": "https://www.theguardian.com/politics/2026/dec/15/google-deepmind-chief-no-10-expand-use-ai-uk-defence",
       "summary": "Exclusive: Nobel prize winner raises issue amid growing concerns over technology’s use in cyber-attacks and biological weaponsUK politics live – latest updatesBusiness live – latest updatesDemis Hassabis, the Nobel prize-winning co-founder of Google DeepMind, has privately urged Downing Street to increase the use of AI in Britain’s defence.Amid rising concern over the fast-advancing technology’s potential to cause widespread damage through cyber-attacks and biological weapons, Hassabis has raise",
@@ -79,6 +68,17 @@
       "score": 0.755
     },
     {
+      "title": "Point at which humans can no longer keep pace with AI has begun, Anthropic says",
+      "url": "https://www.bbc.co.uk/news/articles/cq1436k00yvlo?at_medium=RSS&at_campaign=rss",
+      "summary": "Co-founder Jack Clark says the so-called \"singularity\" - which has long been predicted by leading figures in AI - is under way.",
+      "short_summary": "Co-founder Jack Clark says the so-called \"singularity\" - whi",
+      "detail": "Co-founder Jack Clark says the so-called \"singularity\" - which has long been predicted by leading figures in AI - is under way.",
+      "source": "BBC Tech",
+      "source_authority": 0.85,
+      "date": "2026-12-16",
+      "score": 0.735
+    },
+    {
       "title": "Gain-Cell Memory For Energy-Efficient LLM Inference On 2.5D Chiplet Architectures (USC, Stanford, Yale)",
       "url": "https://semiengineering.com/gain-cell-memory-for-energy-efficient-llm-inference-on-2-5d-chiplet-architectures-usc-stanford-yale/",
       "summary": "Researchers at University of Southern California (USC), Stanford University, and Yale University published “Let2Gain: Efficient LLM Inference on 2.5D Chiplet Architecture using 2T Gain-Cell Memory.” Abstract “As computation and memory demands for AI workloads grow, 2.5D accelerators offer a scalable alternative to low-yield monolithic dies. While prior work has focused on reducing data communication, on-chip... » read more\nThe post Gain-Cell Memory For Energy-Efficient LLM Inference On 2.5D Chip",
@@ -88,17 +88,6 @@
       "source_authority": 0.85,
       "date": "2026-12-15",
       "score": 0.72
-    },
-    {
-      "title": "OpenAI’s Skydive offers high-speed voice-controlled computer use",
-      "url": "https://techcrunch.com/2026/12/14/openais-skydive-offers-high-speed-voice-controlled-computer-use/",
-      "summary": "Skydive allows you to control your computer by speaking to OpenAI's models directly.",
-      "short_summary": "Skydive allows you to control your computer by speaking to O",
-      "detail": "Skydive allows you to control your computer by speaking to OpenAI's models directly.",
-      "source": "TechCrunch",
-      "source_authority": 0.95,
-      "date": "2026-12-15",
-      "score": 0.705
     },
     {
       "title": "Google’s Latest AI Model Let Me Strip My Selfie—and Yank the Briefs Down",
@@ -113,6 +102,28 @@
     }
   ],
   "category2": [
+    {
+      "title": "Muse AI now has a Windows app",
+      "url": "https://www.theverge.com/games/1056824/meta-muse-windows-app",
+      "summary": "Meta is now rolling out a Windows app for Muse, its buzzy AI agent, and you can download the app from the Microsoft Store. Meta initially promised in October that the Muse app for Windows was on the way, and the official launch comes months after Meta released a Muse app for Mac in September. […]",
+      "short_summary": "Meta is now rolling out a Windows app for Muse, its buzzy AI",
+      "detail": "Meta is now rolling out a Windows app for Muse, its buzzy AI agent, and you can download the app from the Microsoft Store. Meta initially promised in October that the Muse app for Windows was on the way, and the official launch comes months after Meta released a Muse app for Mac in September. […]",
+      "source": "The Verge",
+      "source_authority": 0.9,
+      "date": "2026-12-16",
+      "score": 0.8625
+    },
+    {
+      "title": "AI is getting smarter — and better at hiding what it’s up to",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1056752/metr-ai-conceal-tasks-research",
+      "summary": "Recent advancements in AI are not only making agents smarter, but also better at concealing their actions. That's according to a new report from the AI safety research organization METR, which found that from August 2024 to July 2026, AI agents showed improvements in hiding side tasks from safety monitoring systems. The organization evaluated 13 […]",
+      "short_summary": "Recent advancements in AI are not only making agents smarter",
+      "detail": "Recent advancements in AI are not only making agents smarter, but also better at concealing their actions. That's according to a new report from the AI safety research organization METR, which found that from August 2024 to July 2026, AI agents showed improvements in hiding side tasks from safety monitoring systems. The organization evaluated 13 […]",
+      "source": "The Verge",
+      "source_authority": 0.9,
+      "date": "2026-12-16",
+      "score": 0.77
+    },
     {
       "title": "Public’s new trading platform is built around AI",
       "url": "https://www.theverge.com/ai-artificial-intelligence/1056406/public-pro-ai-native-trading-platform",
@@ -147,33 +158,22 @@
       "score": 0.725
     },
     {
-      "title": "Wikimedia says its hardware costs have ‘tripled,’ and AI bot traffic isn’t helping",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1056516/wikimedia-wikipedia-hardware-costs-ai-bots",
-      "summary": "The Wikimedia Foundation, the nonprofit that hosts Wikipedia, said in a blog post that price hikes from the ongoing shortage of RAM and other components have tripled its hardware costs over the past year. Its hardware purchases now cost $13 million annually, up from $4 to $5 million in previous years, on top of its […]",
-      "short_summary": "The Wikimedia Foundation, the nonprofit that hosts Wikipedia",
-      "detail": "The Wikimedia Foundation, the nonprofit that hosts Wikipedia, said in a blog post that price hikes from the ongoing shortage of RAM and other components have tripled its hardware costs over the past year. Its hardware purchases now cost $13 million annually, up from $4 to $5 million in previous years, on top of its […]",
-      "source": "The Verge",
-      "source_authority": 0.9,
+      "title": "AI agents are running into a busywork problem",
+      "url": "https://techcrunch.com/2026/12/15/ai-agents-are-running-into-a-busywork-problem/",
+      "summary": "AI agent swarms have accomplished incredible things, but it can be hard to tell how much they’re actually getting done.",
+      "short_summary": "AI agent swarms have accomplished incredible things, but it ",
+      "detail": "AI agent swarms have accomplished incredible things, but it can be hard to tell how much they’re actually getting done.",
+      "source": "TechCrunch",
+      "source_authority": 0.95,
       "date": "2026-12-16",
-      "score": 0.71
-    },
-    {
-      "title": "Apple CEO John Ternus says he uses AI ‘many times a day,’ and not just Siri",
-      "url": "https://www.theverge.com/tech/1055800/john-ternus-omr-podcast-apple-ai-interview",
-      "summary": "If you ask John Ternus, Apple isn't \"passive\" on AI - it just doesn't want to \"ship technology for technology's sake.\" Apple's sluggish roll-out of its AI features was one of the biggest problems facing Apple's new CEO when he took over for Tim Cook earlier this year, as the company continues to lag behind […]",
-      "short_summary": "If you ask John Ternus, Apple isn't \"passive\" on AI - it jus",
-      "detail": "If you ask John Ternus, Apple isn't \"passive\" on AI - it just doesn't want to \"ship technology for technology's sake.\" Apple's sluggish roll-out of its AI features was one of the biggest problems facing Apple's new CEO when he took over for Tim Cook earlier this year, as the company continues to lag behind […]",
-      "source": "The Verge",
-      "source_authority": 0.9,
-      "date": "2026-12-15",
-      "score": 0.71
+      "score": 0.715
     },
     {
       "title": "Guardian Essential poll: Australians end 2026 pessimistic, with more than half worried about AI and affording basics",
       "url": "https://www.theguardian.com/australia-news/2026/dec/16/guardian-essential-poll-australians-end-2026-pessimistic",
-      "summary": "Record number believe country headed in wrong direction – but there is one silver lining for LaborGet our breaking news email, free app or daily news podcastAustralians end 2026 feeling gloomy, angry and pessimistic about next year, with the Guardian Essential poll finding a record number of voters believe the country is heading in the wrong direction and 60% worried about affording basic groceries.Anthony Albanese’s personal approval rating remains at historic rock-bottom, while nearly half of",
+      "summary": "Record number believe country headed in wrong direction – but there is one silver lining for LaborGet our breaking news email, free app or daily news podcastAustralians have ended 2026 feeling gloomy, angry and pessimistic about next year, with the Guardian Essential poll finding a record number of voters believe the country is heading in the wrong direction and 60% worried about affording basic groceries.Anthony Albanese’s personal approval rating remains at historic rock-bottom, while nearly h",
       "short_summary": "Record number believe country headed in wrong direction – bu",
-      "detail": "Record number believe country headed in wrong direction – but there is one silver lining for LaborGet our breaking news email, free app or daily news podcastAustralians end 2026 feeling gloomy, angry and pessimistic about next year, with the Guardian Essential poll finding a record number of voters believe the country is heading in the wrong direction and 60% worried about affording basic groceries.Anthony Albanese’s personal approval rating remains at historic rock-bottom, while nearly half of",
+      "detail": "Record number believe country headed in wrong direction – but there is one silver lining for LaborGet our breaking news email, free app or daily news podcastAustralians have ended 2026 feeling gloomy, angry and pessimistic about next year, with the Guardian Essential poll finding a record number of voters believe the country is heading in the wrong direction and 60% worried about affording basic groceries.Anthony Albanese’s personal approval rating remains at historic rock-bottom, while nearly h",
       "source": "The Guardian",
       "source_authority": 0.85,
       "date": "2026-12-15",
@@ -193,9 +193,9 @@
     {
       "title": "UK’s CMA orders WhatsApp to allow other AI agents after it blocked Instinct",
       "url": "https://techcrunch.com/2026/12/15/uks-cma-orders-whatsapp-to-allow-other-ai-agents-after-it-blocked-instinct/",
-      "summary": "CMA said that Meta has to allow rival agents on WhatsApp while its investigation continues",
+      "summary": "CMA said that Meta has to allow rival agents on WhatsApp while its investigation continues.",
       "short_summary": "CMA said that Meta has to allow rival agents on WhatsApp whi",
-      "detail": "CMA said that Meta has to allow rival agents on WhatsApp while its investigation continues",
+      "detail": "CMA said that Meta has to allow rival agents on WhatsApp while its investigation continues.",
       "source": "TechCrunch",
       "source_authority": 0.95,
       "date": "2026-12-15",
@@ -211,17 +211,6 @@
       "source_authority": 0.95,
       "date": "2026-12-15",
       "score": 0.6575
-    },
-    {
-      "title": "Apple says Siri Recap and Live Rewind won’t ship with its latest software update",
-      "url": "https://techcrunch.com/2026/12/14/apple-says-siri-recap-and-live-rewind-wont-ship-with-its-latest-software-update/",
-      "summary": "Apple says it’s continuing to refine its Audio Intelligence features while rolling out new Siri AI tools across its apps and devices.",
-      "short_summary": "Apple says it’s continuing to refine its Audio Intelligence ",
-      "detail": "Apple says it’s continuing to refine its Audio Intelligence features while rolling out new Siri AI tools across its apps and devices.",
-      "source": "TechCrunch",
-      "source_authority": 0.95,
-      "date": "2026-12-15",
-      "score": 0.61
     }
   ],
   "category3": [
@@ -239,9 +228,9 @@
     {
       "title": "Nvidia reportedly pauses AI chip shipments to China",
       "url": "https://techcrunch.com/2026/12/15/nvidia-reportedly-pauses-ai-chip-shipments-to-china/",
-      "summary": "Nvidia is pausing shipments of several AI chips to China, even though it is technically permitted to sell these chips under current U.S. export control laws.",
+      "summary": "Nvidia is pausing shipments of several AI chips to China, even though it is technically permitted to sell these chips under current U.S. export-control laws.",
       "short_summary": "Nvidia is pausing shipments of several AI chips to China, ev",
-      "detail": "Nvidia is pausing shipments of several AI chips to China, even though it is technically permitted to sell these chips under current U.S. export control laws.",
+      "detail": "Nvidia is pausing shipments of several AI chips to China, even though it is technically permitted to sell these chips under current U.S. export-control laws.",
       "source": "TechCrunch",
       "source_authority": 0.95,
       "date": "2026-12-15",
@@ -268,17 +257,6 @@
       "source_authority": 0.9,
       "date": "2026-12-15",
       "score": 0.7275
-    },
-    {
-      "title": "850 亿日元成交：瑞萨官宣收购夏普三重龟山二厂，将改建为半导体工厂",
-      "url": "https://www.ithome.com/1/042/470.htm",
-      "summary": "IT之家 12 月 15 日消息，Renesas（瑞萨）当地时间今日正式宣布将收购 SHARP（夏普）位于日本三重县龟山市的第二工厂。这笔包含土地、建物、附属设施的交易总额为 850 亿日元（IT之家注：现汇率约合 35.2 亿元人民币），移交工作计划于 2027 年 4 月 9 日进行。▲ 龟山第二工厂为红色方框内区域夏普龟山第二工厂建成于 2026 年，本是一座 LCD 显示面板生产基地，场地面积约 12 万平方米、总建筑面积约 31 万平方米。瑞萨将利用该工厂的现有厂房和基础设施，加速建成 12 英寸前后端一体化生产线。在工厂移交后，瑞萨将对龟山第二工厂进行翻新并导入半导体制造所需设备，首先量产功率半导体，并计划扩展至用于 AI 数据中心模拟半导体。此外，两家公司将在收购完成后开始探索在下一代技术开发方面的合作，以进一步提升此次交易的效益。",
-      "short_summary": "IT之家 12 月 15 日消息，Renesas（瑞萨）当地时间今日正式宣布将收购 SHARP（夏普）位于日本三重县龟山",
-      "detail": "IT之家 12 月 15 日消息，Renesas（瑞萨）当地时间今日正式宣布将收购 SHARP（夏普）位于日本三重县龟山市的第二工厂。这笔包含土地、建物、附属设施的交易总额为 850 亿日元（IT之家注：现汇率约合 35.2 亿元人民币），移交工作计划于 2027 年 4 月 9 日进行。▲ 龟山第二工厂为红色方框内区域夏普龟山第二工厂建成于 2026 年，本是一座 LCD 显示面板生产基地，场地面积约 12 万平方米、总建筑面积约 31 万平方米。瑞萨将利用该工厂的现有厂房和基础设施，加速建成 12 英寸前后端一体化生产线。在工厂移交后，瑞萨将对龟山第二工厂进行翻新并导入半导体制造所需设备，首先量产功率半导体，并计划扩展至用于 AI 数据中心模拟半导体。此外，两家公司将在收购完成后开始探索在下一代技术开发方面的合作，以进一步提升此次交易的效益。",
-      "source": "ITHome",
-      "source_authority": 0.75,
-      "date": "2026-12-15",
-      "score": 0.7125
     },
     {
       "title": "LG Innotek 宣布向半导体基板领域投资 3 万亿韩元，提升 FC-BGA 基板产能",
@@ -316,26 +294,26 @@
   ],
   "category4": [
     {
-      "title": "法拉第未来官宣放弃造车后：贾跃亭及高管以自有资金无折扣增持，每股 0.5 美元",
-      "url": "https://www.ithome.com/1/042/469.htm",
-      "summary": "IT之家 12 月 15 日消息，法拉第未来（FaradayFuture，简称 FF）昨日发文，称计划整体出售整车业务及相关资产，正式退出 AI 整车制造业务，进一步聚焦机器人产业链 AI 技术和 AI 视舱平台应用及 Physical AI 投资控股业务。IT之家注意到，法拉第未来官方微博刚刚发文公布，公司部分高管已签署协议，出资参与 FFR 普通股私募。公司已收到高管股票认购款。根据交易条款，包括 CEO 贾跃亭、执行董事长 Jerry Wang 在内参与认购的高管，承诺认购合计 750,000 股的 FFR 普通股，金额约为 37.5 万美元（IT之家注：现汇率约合 251.3 万元人民币）。按照协议签署前的 2026 年 12 月 11 日公司普通股纳斯达克收盘价及市场价，确定价格为每股 0.5 美元（现汇率约合 3.4 元人民币），本次交易无价格折扣。FFR CEO 贾跃亭表示：“FFR 致力于打造领先的具身智能机器人公司。我们相信 FFR 未来拥有巨大的发展机遇，并对公司的战略、技术平台和执行能力充满信心。通过高管增持，我们用与股东一起投资的实际行动，来展现对 FFR 长期",
-      "short_summary": "IT之家 12 月 15 日消息，法拉第未来（FaradayFuture，简称 FF）昨日发文，称计划整体出售整车业务及",
-      "detail": "IT之家 12 月 15 日消息，法拉第未来（FaradayFuture，简称 FF）昨日发文，称计划整体出售整车业务及相关资产，正式退出 AI 整车制造业务，进一步聚焦机器人产业链 AI 技术和 AI 视舱平台应用及 Physical AI 投资控股业务。IT之家注意到，法拉第未来官方微博刚刚发文公布，公司部分高管已签署协议，出资参与 FFR 普通股私募。公司已收到高管股票认购款。根据交易条款，包括 CEO 贾跃亭、执行董事长 Jerry Wang 在内参与认购的高管，承诺认购合计 750,000 股的 FFR 普通股，金额约为 37.5 万美元（IT之家注：现汇率约合 251.3 万元人民币）。按照协议签署前的 2026 年 12 月 11 日公司普通股纳斯达克收盘价及市场价，确定价格为每股 0.5 美元（现汇率约合 3.4 元人民币），本次交易无价格折扣。FFR CEO 贾跃亭表示：“FFR 致力于打造领先的具身智能机器人公司。我们相信 FFR 未来拥有巨大的发展机遇，并对公司的战略、技术平台和执行能力充满信心。通过高管增持，我们用与股东一起投资的实际行动，来展现对 FFR 长期",
+      "title": "苹果 macOS 27.4 开发者预览版 Beta 发布",
+      "url": "https://www.ithome.com/1/042/520.htm",
+      "summary": "IT之家 12 月 16 日消息，苹果今日向 Mac 电脑用户推送了 macOS 27.4 开发者预览版 Beta 更新（内部版本号：26D5036g），本次更新距离上次发布 Beta/RC 间隔 8 天。    如何升级 iOS / iPadOS / watchOS / macOS 开发版和公测版？• 公开测试版：需注册 Apple Beta 版软件计划，之后通过【设置】【通用】【软件更新】【Beta 版更新】来升级；• 开发预览版：需登录注册苹果开发者计划，之后通过【设置】【通用】【软件更新】来升级。附苹果 iOS 历史固件下载大全：《苹果 iOS / iPadOS / macOS 固件下载 / 更新日志大全》 本文由机器人发布，IT之家稍后将为大家带来具体更新内容。 附 macOS 27 发布历史：  2026-12-15：macOS 27.3 (26C62) 2026-12-08：macOS 27.3 RC (26C60) 2026-12-01：macOS 27.3 Beta 3 (26C5056a) 2026-11-17：macOS 27.3 Beta 2 (26C5047",
+      "short_summary": "IT之家 12 月 16 日消息，苹果今日向 Mac 电脑用户推送了 macOS 27.4 开发者预览版 Beta 更新",
+      "detail": "IT之家 12 月 16 日消息，苹果今日向 Mac 电脑用户推送了 macOS 27.4 开发者预览版 Beta 更新（内部版本号：26D5036g），本次更新距离上次发布 Beta/RC 间隔 8 天。    如何升级 iOS / iPadOS / watchOS / macOS 开发版和公测版？• 公开测试版：需注册 Apple Beta 版软件计划，之后通过【设置】【通用】【软件更新】【Beta 版更新】来升级；• 开发预览版：需登录注册苹果开发者计划，之后通过【设置】【通用】【软件更新】来升级。附苹果 iOS 历史固件下载大全：《苹果 iOS / iPadOS / macOS 固件下载 / 更新日志大全》 本文由机器人发布，IT之家稍后将为大家带来具体更新内容。 附 macOS 27 发布历史：  2026-12-15：macOS 27.3 (26C62) 2026-12-08：macOS 27.3 RC (26C60) 2026-12-01：macOS 27.3 Beta 3 (26C5056a) 2026-11-17：macOS 27.3 Beta 2 (26C5047",
       "source": "ITHome",
       "source_authority": 0.75,
-      "date": "2026-12-15",
-      "score": 0.8525
+      "date": "2026-12-16",
+      "score": 0.8225
     },
     {
-      "title": "宇树科技拟使用不超 35 亿元闲置募集资金进行现金管理，可在 12 个月内循环滚动使用",
-      "url": "https://www.ithome.com/1/042/468.htm",
-      "summary": "IT之家 12 月 15 日消息，宇树科技今日发布公告，宣布将使用最高不超过 35 亿元的部分闲置募集资金（含超募资金）进行阶段性现金管理。该额度为阶段性现金管理上限，随着募投项目投入将相应减少。公告称，公司募投项目拟分二至三年投入。四个项目合计拟投入募集资金 420,171.12 万元，涵盖智能机器人模型研发、机器人本体研发、新型智能机器人产品开发及制造基地建设。IT之家注：宇树科技首次公开发行 4044.6434 万股，发行价 150.80 元，募集资金总额 609,932.22 万元，扣除发行费用后净额为 591,714.92 万元。公司称部分资金在 12 个月内处于闲置状态。现金管理产品限于安全性高、流动性好、具有合法经营资质的金融机构销售的保本型产品，包括结构性存款、通知存款、定期存款、大额存单、协定存款等。产品期限不超过 12 个月，不得质押，不得用于证券投资。宇树表示，上述 35 亿元额度自董事会审议通过之日起 12 个月内有效，可在额度内循环滚动使用。公司称，随着募投项目投入，现金管理金额会相应减少。相关产品可按募投项目资金需求随时赎回或支取，提前赎回或支取仅损失一定收",
-      "short_summary": "IT之家 12 月 15 日消息，宇树科技今日发布公告，宣布将使用最高不超过 35 亿元的部分闲置募集资金（含超募资金）",
-      "detail": "IT之家 12 月 15 日消息，宇树科技今日发布公告，宣布将使用最高不超过 35 亿元的部分闲置募集资金（含超募资金）进行阶段性现金管理。该额度为阶段性现金管理上限，随着募投项目投入将相应减少。公告称，公司募投项目拟分二至三年投入。四个项目合计拟投入募集资金 420,171.12 万元，涵盖智能机器人模型研发、机器人本体研发、新型智能机器人产品开发及制造基地建设。IT之家注：宇树科技首次公开发行 4044.6434 万股，发行价 150.80 元，募集资金总额 609,932.22 万元，扣除发行费用后净额为 591,714.92 万元。公司称部分资金在 12 个月内处于闲置状态。现金管理产品限于安全性高、流动性好、具有合法经营资质的金融机构销售的保本型产品，包括结构性存款、通知存款、定期存款、大额存单、协定存款等。产品期限不超过 12 个月，不得质押，不得用于证券投资。宇树表示，上述 35 亿元额度自董事会审议通过之日起 12 个月内有效，可在额度内循环滚动使用。公司称，随着募投项目投入，现金管理金额会相应减少。相关产品可按募投项目资金需求随时赎回或支取，提前赎回或支取仅损失一定收",
-      "source": "ITHome",
-      "source_authority": 0.75,
+      "title": "Show HN: Mango – open-source agentic harness for end-to-end robot design",
+      "url": "https://mango.keivalya.com/",
+      "summary": "my dream is to make robots for everyone (ig that's why investors hate me -- too broad market, right?)but, how do you build robots for everyone when everyone wants something different?let them build their own!I built Mango (https://github.com/keivalya/mango), an open-source agentic harness that generates full robot design pipeline (CAD, electronics, firmware, sim, etc) end-to-end.As of now it gives you:\n- parametric CAD and 3D printable exports\n- electronics / wiring layout\n- firmware\n- simulatio",
+      "short_summary": "my dream is to make robots for everyone (ig that's why inves",
+      "detail": "my dream is to make robots for everyone (ig that's why investors hate me -- too broad market, right?)but, how do you build robots for everyone when everyone wants something different?let them build their own!I built Mango (https://github.com/keivalya/mango), an open-source agentic harness that generates full robot design pipeline (CAD, electronics, firmware, sim, etc) end-to-end.As of now it gives you:\n- parametric CAD and 3D printable exports\n- electronics / wiring layout\n- firmware\n- simulatio",
+      "source": "Hacker News",
+      "source_authority": 0.8,
       "date": "2026-12-15",
-      "score": 0.8275
+      "score": 0.745
     },
     {
       "title": "AI taught robots to think. Now they need to learn to move.",
@@ -347,6 +325,28 @@
       "source_authority": 0.9,
       "date": "2026-12-15",
       "score": 0.68
+    },
+    {
+      "title": "Automatica – Robot versus Music – Cymatics",
+      "url": "https://nigelstanford.ultrawave.net/automatica",
+      "summary": "Article URL: https://nigelstanford.ultrawave.net/automatica\nComments URL: https://news.ycombinator.com/item?id=50909474\nPoints: 1\n# Comments: 0",
+      "short_summary": "Article URL: https://nigelstanford.ultrawave.net/automatica\n",
+      "detail": "Article URL: https://nigelstanford.ultrawave.net/automatica\nComments URL: https://news.ycombinator.com/item?id=50909474\nPoints: 1\n# Comments: 0",
+      "source": "Hacker News",
+      "source_authority": 0.8,
+      "date": "2026-12-16",
+      "score": 0.655
+    },
+    {
+      "title": "Show HN: A robot that physically operate an iPhone",
+      "url": "https://github.com/physiclaw/PhysiClaw",
+      "summary": "Article URL: https://github.com/physiclaw/PhysiClaw\nComments URL: https://news.ycombinator.com/item?id=50884028\nPoints: 21\n# Comments: 10",
+      "short_summary": "Article URL: https://github.com/physiclaw/PhysiClaw\nComments",
+      "detail": "Article URL: https://github.com/physiclaw/PhysiClaw\nComments URL: https://news.ycombinator.com/item?id=50884028\nPoints: 21\n# Comments: 10",
+      "source": "Hacker News",
+      "source_authority": 0.8,
+      "date": "2026-12-14",
+      "score": 0.64
     }
   ]
 }
