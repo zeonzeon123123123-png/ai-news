@@ -13,11 +13,22 @@
       "score": 0.89
     },
     {
+      "title": "States Sue A.I. Companies Over ‘Ultrahazardous Activity’",
+      "url": "https://www.nytimes.com/2026/12/16/technology/ai-lawsuit-states-new-mexico.html",
+      "summary": "A group of states led by New Mexico urged a federal court to force OpenAI, Anthropic and others to more safely develop technology they compared to nuclear weapons.",
+      "short_summary": "A group of states led by New Mexico urged a federal court to",
+      "detail": "A group of states led by New Mexico urged a federal court to force OpenAI, Anthropic and others to more safely develop technology they compared to nuclear weapons.",
+      "source": "NYT",
+      "source_authority": 0.9,
+      "date": "2026-12-16",
+      "score": 0.8725
+    },
+    {
       "title": "‘Another tone-deaf decision’: Temper Trap says Albanese used hit song without permission to promote AI agenda",
       "url": "https://www.theguardian.com/music/2026/dec/16/url-temper-trap-albanese-sweet-dispositon-song-ai-video-sam-altman",
-      "summary": "In a video that has since been deleted, the Australian prime minister used a cover of Sweet Disposition, the original version of which is soundtracking the anti-AI campaign No AI’s to TakeGet our weekend culture and lifestyle emailAustralian rock band the Temper Trap have criticised prime minister Anthony Albanese after a cover of their song Sweet Disposition was used on footage of his meeting with OpenAI CEO Sam Altman, saying it was being used “to promote an AI agenda that potentially undermin",
+      "summary": "In a video that has since been deleted, the Australian prime minister used a cover of Sweet Disposition, the original version of which is soundtracking the anti-AI campaign No AI’s to TakeGet our weekend culture and lifestyle emailAustralian rock band the Temper Trap have criticised the prime minister, Anthony Albanese, after a cover of their song Sweet Disposition was used on footage of his meeting with OpenAI’s CEO, Sam Altman, saying it was being used “to promote an AI agenda that potentially",
       "short_summary": "In a video that has since been deleted, the Australian prime",
-      "detail": "In a video that has since been deleted, the Australian prime minister used a cover of Sweet Disposition, the original version of which is soundtracking the anti-AI campaign No AI’s to TakeGet our weekend culture and lifestyle emailAustralian rock band the Temper Trap have criticised prime minister Anthony Albanese after a cover of their song Sweet Disposition was used on footage of his meeting with OpenAI CEO Sam Altman, saying it was being used “to promote an AI agenda that potentially undermin",
+      "detail": "In a video that has since been deleted, the Australian prime minister used a cover of Sweet Disposition, the original version of which is soundtracking the anti-AI campaign No AI’s to TakeGet our weekend culture and lifestyle emailAustralian rock band the Temper Trap have criticised the prime minister, Anthony Albanese, after a cover of their song Sweet Disposition was used on footage of his meeting with OpenAI’s CEO, Sam Altman, saying it was being used “to promote an AI agenda that potentially",
       "source": "The Guardian",
       "source_authority": 0.85,
       "date": "2026-12-16",
@@ -35,28 +46,6 @@
       "score": 0.8275
     },
     {
-      "title": "Anthropic 联合创始人克拉克：明年 AI 带来的冲击感将是今年的十倍",
-      "url": "https://www.ithome.com/1/042/966.htm",
-      "summary": "IT之家 12 月 16 日消息，当地时间 12 月 15 日，英国天空新闻发布了对 Anthropic 联合创始人杰克 · 克拉克（Jack Clark）的专访。 克拉克表示，2027 年人工智能的发展节奏与带来的体感冲击将是 2026 年的十倍，并预计 AI 将像颠覆编程领域一样，对科学研究与机器人领域带来变革性影响。是的，明年给人的感觉将是今年的十倍。所以趁圣诞节多睡会儿觉吧，我自己也打算这么做。在科研领域，他以 2026 年 AI 在数学研究中的进展作为早期例证，并称 AI 系统将直接开展前沿科学研究，推动人类进入“一个新的发现时代”。IT之家注意到，克拉克还将 AI 实现“递归自我改进（RSI）”的潜在时间节点从此前的预测提前至 2027 年，并收回了早年关于“AI 导致人类灭绝存在非零概率”的说法，称此前措辞“过于轻率（overly flippant）”，认为人类具有极强的韧性，不会因此灭绝，但仍强调需重点防范生物安全等现实风险。",
-      "short_summary": "IT之家 12 月 16 日消息，当地时间 12 月 15 日，英国天空新闻发布了对 Anthropic 联合创始人杰克",
-      "detail": "IT之家 12 月 16 日消息，当地时间 12 月 15 日，英国天空新闻发布了对 Anthropic 联合创始人杰克 · 克拉克（Jack Clark）的专访。 克拉克表示，2027 年人工智能的发展节奏与带来的体感冲击将是 2026 年的十倍，并预计 AI 将像颠覆编程领域一样，对科学研究与机器人领域带来变革性影响。是的，明年给人的感觉将是今年的十倍。所以趁圣诞节多睡会儿觉吧，我自己也打算这么做。在科研领域，他以 2026 年 AI 在数学研究中的进展作为早期例证，并称 AI 系统将直接开展前沿科学研究，推动人类进入“一个新的发现时代”。IT之家注意到，克拉克还将 AI 实现“递归自我改进（RSI）”的潜在时间节点从此前的预测提前至 2027 年，并收回了早年关于“AI 导致人类灭绝存在非零概率”的说法，称此前措辞“过于轻率（overly flippant）”，认为人类具有极强的韧性，不会因此灭绝，但仍强调需重点防范生物安全等现实风险。",
-      "source": "ITHome",
-      "source_authority": 0.75,
-      "date": "2026-12-16",
-      "score": 0.8225
-    },
-    {
-      "title": "TRAE 匿名模型 Kuka-T 身份揭晓：字节火山方舟基于 Seed 模型打造的 Coze-2.2-Turbo",
-      "url": "https://www.ithome.com/1/042/944.htm",
-      "summary": "IT之家 12 月 16 日消息，字节跳动旗下 AI 编程工具 TRAE 于 12 月 3 日上线匿名大语言模型 Kuka-T，全部用户限免两周。IT之家注意到，TRAE 今日公布了 TRAE 匿名模型 Kuka-T 身份，是火山方舟基于 Seed 模型打造的 Coze-2.2-Turbo。据介绍，Coze-2.2-Turbo 专为企业生产场景打造，围绕 Coding 与 Agent 两大方向进行专项优化，全面提升数据分析、代码开发及 Agent 任务执行能力，同时进一步提升 Token 使用效率。官方宣称，目前该模型已在全栈开发、游戏开发、芯片开发等实际工程场景中得到客户充分验证。延伸阅读TRAE 是字节跳动推出的 AI 原生 IDE（智能开发环境），深度集成 Doubao、Kimi、DeepSeek 等前沿模型；而火山方舟则是火山引擎推出的一站式大模型服务平台，提供模型精调、推理、评测等全方位功能与服务。Kuka-T 的免费体验活动时间为 12 月 3 日 12:00 至 12 月 17 日 12:00，期间使用 Kuka-T 完成任务所消耗的 Token 由 TRAE 承担，但设",
-      "short_summary": "IT之家 12 月 16 日消息，字节跳动旗下 AI 编程工具 TRAE 于 12 月 3 日上线匿名大语言模型 Kuk",
-      "detail": "IT之家 12 月 16 日消息，字节跳动旗下 AI 编程工具 TRAE 于 12 月 3 日上线匿名大语言模型 Kuka-T，全部用户限免两周。IT之家注意到，TRAE 今日公布了 TRAE 匿名模型 Kuka-T 身份，是火山方舟基于 Seed 模型打造的 Coze-2.2-Turbo。据介绍，Coze-2.2-Turbo 专为企业生产场景打造，围绕 Coding 与 Agent 两大方向进行专项优化，全面提升数据分析、代码开发及 Agent 任务执行能力，同时进一步提升 Token 使用效率。官方宣称，目前该模型已在全栈开发、游戏开发、芯片开发等实际工程场景中得到客户充分验证。延伸阅读TRAE 是字节跳动推出的 AI 原生 IDE（智能开发环境），深度集成 Doubao、Kimi、DeepSeek 等前沿模型；而火山方舟则是火山引擎推出的一站式大模型服务平台，提供模型精调、推理、评测等全方位功能与服务。Kuka-T 的免费体验活动时间为 12 月 3 日 12:00 至 12 月 17 日 12:00，期间使用 Kuka-T 完成任务所消耗的 Token 由 TRAE 承担，但设",
-      "source": "ITHome",
-      "source_authority": 0.75,
-      "date": "2026-12-16",
-      "score": 0.8
-    },
-    {
       "title": "The New York Times reaches AI licensing deal with Google",
       "url": "https://www.theverge.com/tech/1056950/nyt-google-ai-licensing-deal",
       "summary": "The New York Times has struck an AI content licensing deal with Google, the publisher announced on Tuesday. Under the multiyear agreement, Google can train its AI models on the NYT's articles, as well as include summaries and excerpts of them across its AI products, according to TheWrap. This marks the second AI licensing agreement […]",
@@ -68,22 +57,11 @@
       "score": 0.7925
     },
     {
-      "title": "Google DeepMind chief urges No 10 to expand use of AI in UK defence",
-      "url": "https://www.theguardian.com/politics/2026/dec/15/google-deepmind-chief-no-10-expand-use-ai-uk-defence",
-      "summary": "Exclusive: Nobel prize winner raises issue amid growing concerns over technology’s use in cyber-attacks and biological weaponsUK politics live – latest updatesBusiness live – latest updatesDemis Hassabis, the Nobel prize-winning co-founder of Google DeepMind, has privately urged Downing Street to increase the use of AI in Britain’s defence.Amid rising concern over the fast-advancing technology’s potential to cause widespread damage through cyber-attacks and biological weapons, Hassabis has raise",
-      "short_summary": "Exclusive: Nobel prize winner raises issue amid growing conc",
-      "detail": "Exclusive: Nobel prize winner raises issue amid growing concerns over technology’s use in cyber-attacks and biological weaponsUK politics live – latest updatesBusiness live – latest updatesDemis Hassabis, the Nobel prize-winning co-founder of Google DeepMind, has privately urged Downing Street to increase the use of AI in Britain’s defence.Amid rising concern over the fast-advancing technology’s potential to cause widespread damage through cyber-attacks and biological weapons, Hassabis has raise",
-      "source": "The Guardian",
-      "source_authority": 0.85,
-      "date": "2026-12-15",
-      "score": 0.7875
-    },
-    {
-      "title": "不限品牌、机型：荣耀 CEO 李健宣布体验店推出六大免费服务，含贴膜、保养、测血压、赠饮等",
-      "url": "https://www.ithome.com/1/042/898.htm",
-      "summary": "IT之家 12 月 16 日现场消息，在今天的 2026 荣耀全球创作者盛典暨腰果派对上，荣耀终端股份有限公司 CEO 李健宣布荣耀体验店推出六大不限品牌、不限机型的免费服务：免费贴膜免费保养免费测血压免费打印照片免费充电免费赠饮据IT之家今日早些时候报道，在活动现场，荣耀 CEO 李健公布了荣耀旗舰产品线的最新市场成绩单：在中国市场，荣耀 Magic9 系列持续位居 2026 年安卓旗舰新机销量第一；在首个海外上市市场马来西亚，也拿下当地 26 年 Q4 旗舰新机销量第一。李健在现场指出，尽管今年全球智能手机行业普遍面临存储芯片涨价带来的成本压力，荣耀在头部国产手机厂商中仍实现了海外销量唯一正增长。",
-      "short_summary": "IT之家 12 月 16 日现场消息，在今天的 2026 荣耀全球创作者盛典暨腰果派对上，荣耀终端股份有限公司 CEO ",
-      "detail": "IT之家 12 月 16 日现场消息，在今天的 2026 荣耀全球创作者盛典暨腰果派对上，荣耀终端股份有限公司 CEO 李健宣布荣耀体验店推出六大不限品牌、不限机型的免费服务：免费贴膜免费保养免费测血压免费打印照片免费充电免费赠饮据IT之家今日早些时候报道，在活动现场，荣耀 CEO 李健公布了荣耀旗舰产品线的最新市场成绩单：在中国市场，荣耀 Magic9 系列持续位居 2026 年安卓旗舰新机销量第一；在首个海外上市市场马来西亚，也拿下当地 26 年 Q4 旗舰新机销量第一。李健在现场指出，尽管今年全球智能手机行业普遍面临存储芯片涨价带来的成本压力，荣耀在头部国产手机厂商中仍实现了海外销量唯一正增长。",
+      "title": "脉脉：74.1% 职场人曾自费使用 AI，AI 科学家平均月薪 13.5 万元居首",
+      "url": "https://www.ithome.com/1/043/035.htm",
+      "summary": "IT之家 12 月 16 日消息，脉脉 12 月 11 日发布的《2026 年度新经济人才趋势报告》显示，2026 年前十个月新经济行业新发岗位量同比增长 26.2%，其中 AI 岗位同比增长 173.1%，占新经济行业新发岗位总量的比例从 2025 年同期的 19.2% 升至 41.6%，相当于每 5 个新发岗位中约有 2 个与 AI 相关。薪酬方面，AI 岗位整体高于新经济行业平均水平。报告显示，2026 年前 10 个月，新发 AI 岗位平均月薪为 60691 元，高于新经济行业整体的 51742 元。从岗位结构来看，AI 应用开发岗位占 AI 岗位总量的 63.1%，是招聘需求最大的类别。AI 技术底座和 AI 业务效能岗位分列第二、第三位，三类岗位的人才供需比分别为 1.32、0.71 和 3.09。其中，AI 技术底座人才供不应求，基础大模型相关人才仍然紧缺。城市方面，北京新发 AI 岗位占当地全部新发岗位的比例达到 52.1%，是报告统计的十大新发岗位量城市中唯一超过半数的城市。深圳和上海的新发 AI 岗位量同比增幅分别达到 262.7% 和 251.8%，位居前两位。A",
+      "short_summary": "IT之家 12 月 16 日消息，脉脉 12 月 11 日发布的《2026 年度新经济人才趋势报告》显示，2026 年前",
+      "detail": "IT之家 12 月 16 日消息，脉脉 12 月 11 日发布的《2026 年度新经济人才趋势报告》显示，2026 年前十个月新经济行业新发岗位量同比增长 26.2%，其中 AI 岗位同比增长 173.1%，占新经济行业新发岗位总量的比例从 2025 年同期的 19.2% 升至 41.6%，相当于每 5 个新发岗位中约有 2 个与 AI 相关。薪酬方面，AI 岗位整体高于新经济行业平均水平。报告显示，2026 年前 10 个月，新发 AI 岗位平均月薪为 60691 元，高于新经济行业整体的 51742 元。从岗位结构来看，AI 应用开发岗位占 AI 岗位总量的 63.1%，是招聘需求最大的类别。AI 技术底座和 AI 业务效能岗位分列第二、第三位，三类岗位的人才供需比分别为 1.32、0.71 和 3.09。其中，AI 技术底座人才供不应求，基础大模型相关人才仍然紧缺。城市方面，北京新发 AI 岗位占当地全部新发岗位的比例达到 52.1%，是报告统计的十大新发岗位量城市中唯一超过半数的城市。深圳和上海的新发 AI 岗位量同比增幅分别达到 262.7% 和 251.8%，位居前两位。A",
       "source": "ITHome",
       "source_authority": 0.75,
       "date": "2026-12-16",
@@ -101,6 +79,17 @@
       "score": 0.78
     },
     {
+      "title": "‘I Didn’t Betray Anyone’: Mira Murati on Building an OpenAI Competitor and Her Hollywood Portrayal",
+      "url": "https://www.wired.com/story/mira-murati-talks-openai-intelligent-machines-and-artificial-movie/",
+      "summary": "The Thinking Machines cofounder discusses her bid to build an open-weight AI powerhouse, her startup’s latest, humbler fundraising ambitions and Artificial.",
+      "short_summary": "The Thinking Machines cofounder discusses her bid to build a",
+      "detail": "The Thinking Machines cofounder discusses her bid to build an open-weight AI powerhouse, her startup’s latest, humbler fundraising ambitions and Artificial.",
+      "source": "Wired",
+      "source_authority": 0.85,
+      "date": "2026-12-16",
+      "score": 0.755
+    },
+    {
       "title": "Point at which humans can no longer keep pace with AI has begun, Anthropic says",
       "url": "https://www.bbc.co.uk/news/articles/cq1436k00yvlo?at_medium=RSS&at_campaign=rss",
       "summary": "Co-founder Jack Clark says the so-called \"singularity\" - which has long been predicted by leading figures in AI - is under way.",
@@ -110,20 +99,20 @@
       "source_authority": 0.85,
       "date": "2026-12-16",
       "score": 0.735
-    }
-  ],
-  "category2": [
+    },
     {
-      "title": "微软延长 Windows 经典版 Outlook 支持期限：至少持续至 2035 年",
-      "url": "https://www.ithome.com/1/042/970.htm",
-      "summary": "IT之家 12 月 16 日消息，微软宣布，将 Windows 经典版 Outlook（Classic Outlook）的支持期限从原定的 2029 年延长至“至少 2035 年”，以便企业和个人用户有更充裕的时间迁移至新版 Outlook。根据微软 12 月 16 日发布的 Microsoft 365 消息中心公告（编号 MC1594989），此次调整旨在使经典版 Outlook 的支持时间与本地部署版 Exchange Server 的扩展支持时间表保持一致。微软表示，经典版 Outlook 和新版 Outlook 将继续作为受支持的桌面应用，同时继续获得 Copilot 功能及视觉体验方面的更新。IT之家注意到，除了延长支持期限，微软还调整了新版 Outlook 的迁移安排。此前微软计划于 2027 年 3 月启动自动迁移，将用户切换至新版 Outlook。此次公告确认，不再计划按原定时间自动切换，企业管理员将继续掌握组织内部的迁移时间和策略。微软还计划从 2027 年 1 月开始推出一项新功能，允许管理员将经典版 Outlook 中现有的切换开关替换为启动按钮。用户点击该按钮后",
-      "short_summary": "IT之家 12 月 16 日消息，微软宣布，将 Windows 经典版 Outlook（Classic Outlook）",
-      "detail": "IT之家 12 月 16 日消息，微软宣布，将 Windows 经典版 Outlook（Classic Outlook）的支持期限从原定的 2029 年延长至“至少 2035 年”，以便企业和个人用户有更充裕的时间迁移至新版 Outlook。根据微软 12 月 16 日发布的 Microsoft 365 消息中心公告（编号 MC1594989），此次调整旨在使经典版 Outlook 的支持时间与本地部署版 Exchange Server 的扩展支持时间表保持一致。微软表示，经典版 Outlook 和新版 Outlook 将继续作为受支持的桌面应用，同时继续获得 Copilot 功能及视觉体验方面的更新。IT之家注意到，除了延长支持期限，微软还调整了新版 Outlook 的迁移安排。此前微软计划于 2027 年 3 月启动自动迁移，将用户切换至新版 Outlook。此次公告确认，不再计划按原定时间自动切换，企业管理员将继续掌握组织内部的迁移时间和策略。微软还计划从 2027 年 1 月开始推出一项新功能，允许管理员将经典版 Outlook 中现有的切换开关替换为启动按钮。用户点击该按钮后",
+      "title": "开源模拟器 / 虚拟化工具 QEMU 11.2 发布：支持英特尔 APX 指令模拟、新增安全控制机制",
+      "url": "https://www.ithome.com/1/043/069.htm",
+      "summary": "IT之家 12 月 16 日消息，据科技媒体 Linuxiac 今天报道，开源计算机模拟器及虚拟化软件 QEMU 11.2 现已发布，新增对英特尔 APX 的支持，引入新的安全控制机制，并扩展 ARM 与 RISC-V 的模拟能力。x86 方面，QEMU 的微型代码生成器（IT之家注：TCG）如今可以模拟英特尔 APX 指令，包含 NCI、NDD 和 NF 等特性。采用 AMD 安全加密虚拟化（SEV）技术的虚拟机也新增了对 debug-swap 和安全时间戳计数器（Secure TSC）功能的支持。同时，本次更新在 ARM 模拟方面迎来重大升级，新增 9 项架构特性的支持，引入 Cortex-M85 CPU 模型及两款全新的开发板模型。树莓派 4 Model B 则新增随机数生成器、温度传感器、PCI 控制器及以太网设备的模拟支持。RISC-V 方面，新版本新增 Milk-V Duo 和服务器平台参考板的支持，引入新的指令集扩展，并对 KVM 状态管理及迁移功能作出多项改进。高通 Hexagon 模拟能力也得到大幅扩展，新增 5 款 CPU 模型，并支持模拟骁龙 X2 Elite 等",
+      "short_summary": "IT之家 12 月 16 日消息，据科技媒体 Linuxiac 今天报道，开源计算机模拟器及虚拟化软件 QEMU 11.",
+      "detail": "IT之家 12 月 16 日消息，据科技媒体 Linuxiac 今天报道，开源计算机模拟器及虚拟化软件 QEMU 11.2 现已发布，新增对英特尔 APX 的支持，引入新的安全控制机制，并扩展 ARM 与 RISC-V 的模拟能力。x86 方面，QEMU 的微型代码生成器（IT之家注：TCG）如今可以模拟英特尔 APX 指令，包含 NCI、NDD 和 NF 等特性。采用 AMD 安全加密虚拟化（SEV）技术的虚拟机也新增了对 debug-swap 和安全时间戳计数器（Secure TSC）功能的支持。同时，本次更新在 ARM 模拟方面迎来重大升级，新增 9 项架构特性的支持，引入 Cortex-M85 CPU 模型及两款全新的开发板模型。树莓派 4 Model B 则新增随机数生成器、温度传感器、PCI 控制器及以太网设备的模拟支持。RISC-V 方面，新版本新增 Milk-V Duo 和服务器平台参考板的支持，引入新的指令集扩展，并对 KVM 状态管理及迁移功能作出多项改进。高通 Hexagon 模拟能力也得到大幅扩展，新增 5 款 CPU 模型，并支持模拟骁龙 X2 Elite 等",
       "source": "ITHome",
       "source_authority": 0.75,
       "date": "2026-12-16",
-      "score": 0.8675
-    },
+      "score": 0.7325
+    }
+  ],
+  "category2": [
     {
       "title": "Muse AI now has a Windows app",
       "url": "https://www.theverge.com/games/1056824/meta-muse-windows-app",
@@ -134,17 +123,6 @@
       "source_authority": 0.9,
       "date": "2026-12-16",
       "score": 0.8625
-    },
-    {
-      "title": "亿咖通 Flyme Auto 座舱累计装车量将破 400 万辆里程碑，11 月新增超 17 万辆",
-      "url": "https://www.ithome.com/1/042/965.htm",
-      "summary": "IT之家 12 月 16 日消息，亿咖通科技今日宣布，11 月，Flyme Auto 座舱新增装机 174,010 辆，1-11 月装机量超 1,676,000 辆，全球累计搭载超 3,943,000 辆，即将破 400 万辆里程碑。据IT之家此前报道，魅族 Flyme Auto 车载软件系统发布于 2023 年 3 月，支持无缝接力、手机辅助 OTA、手机-汽车硬件互通共享硬件能力，支持手机寻车，支持平行视窗、小窗展示、跨端可见即可说等软件功能。今年 6 月，亿咖通科技控股在纳斯达克宣布，已签署最终收购协议，将收购 Flyme 软件业务，包括 Flyme Auto 智能座舱操作系统和跨终端 Flyme 操作系统两大核心产品。亿咖通科技表示，将持续支持 Flyme 平台及全系操作系统的迭代升级，并重点推进 AI Agent 版本研发。年内，魅族现有手机用户将迎来大规模系统升级，全新 Flyme Auto 3.0 车载系统也将正式发布，进一步提升产品体验与智能化能力。",
-      "short_summary": "IT之家 12 月 16 日消息，亿咖通科技今日宣布，11 月，Flyme Auto 座舱新增装机 174,010 辆，",
-      "detail": "IT之家 12 月 16 日消息，亿咖通科技今日宣布，11 月，Flyme Auto 座舱新增装机 174,010 辆，1-11 月装机量超 1,676,000 辆，全球累计搭载超 3,943,000 辆，即将破 400 万辆里程碑。据IT之家此前报道，魅族 Flyme Auto 车载软件系统发布于 2023 年 3 月，支持无缝接力、手机辅助 OTA、手机-汽车硬件互通共享硬件能力，支持手机寻车，支持平行视窗、小窗展示、跨端可见即可说等软件功能。今年 6 月，亿咖通科技控股在纳斯达克宣布，已签署最终收购协议，将收购 Flyme 软件业务，包括 Flyme Auto 智能座舱操作系统和跨终端 Flyme 操作系统两大核心产品。亿咖通科技表示，将持续支持 Flyme 平台及全系操作系统的迭代升级，并重点推进 AI Agent 版本研发。年内，魅族现有手机用户将迎来大规模系统升级，全新 Flyme Auto 3.0 车载系统也将正式发布，进一步提升产品体验与智能化能力。",
-      "source": "ITHome",
-      "source_authority": 0.75,
-      "date": "2026-12-16",
-      "score": 0.8475
     },
     {
       "title": "AI is getting smarter — and better at hiding what it’s up to",
@@ -167,6 +145,17 @@
       "source_authority": 0.9,
       "date": "2026-12-16",
       "score": 0.77
+    },
+    {
+      "title": "荣耀官宣 X 系列手机累计用户突破 1.7 亿，全新 X90 Pro Max“年年有鱼”外观同步公开",
+      "url": "https://www.ithome.com/1/043/072.htm",
+      "summary": "IT之家 12 月 16 日消息，荣耀手机官方今日宣布，旗下 X 系列手机的累计用户已突破 1.7 亿（官方数据为 171,364,405）。荣耀官方还顺势公布了即将发布的荣耀 X90 Pro Max 的红色外观。可以看到，新机换用了星环设计，镜组中心位置印有“X SERIES”的字样，机身则有“年年有鱼”的主题图案。据IT之家今日早些时候报道，在今天的 2026 荣耀全球创作者盛典暨腰果派对上，荣耀终端股份有限公司 CEO 李健宣布荣耀 X90 Pro Max 即刻开启预约，该机号称“史上最强荣耀 X 系列”。爆料显示，该机配备 6.96 / 7 英寸 1.5K 超大屏、内置 13500mAh± 超大电池（支持 90W 快充），搭载常规中低端处理器，支持 N79 5G 频段，配色有幻夜黑 / 月影白 / 年年有鱼，暂定 12 月登场。",
+      "short_summary": "IT之家 12 月 16 日消息，荣耀手机官方今日宣布，旗下 X 系列手机的累计用户已突破 1.7 亿（官方数据为 17",
+      "detail": "IT之家 12 月 16 日消息，荣耀手机官方今日宣布，旗下 X 系列手机的累计用户已突破 1.7 亿（官方数据为 171,364,405）。荣耀官方还顺势公布了即将发布的荣耀 X90 Pro Max 的红色外观。可以看到，新机换用了星环设计，镜组中心位置印有“X SERIES”的字样，机身则有“年年有鱼”的主题图案。据IT之家今日早些时候报道，在今天的 2026 荣耀全球创作者盛典暨腰果派对上，荣耀终端股份有限公司 CEO 李健宣布荣耀 X90 Pro Max 即刻开启预约，该机号称“史上最强荣耀 X 系列”。爆料显示，该机配备 6.96 / 7 英寸 1.5K 超大屏、内置 13500mAh± 超大电池（支持 90W 快充），搭载常规中低端处理器，支持 N79 5G 频段，配色有幻夜黑 / 月影白 / 年年有鱼，暂定 12 月登场。",
+      "source": "ITHome",
+      "source_authority": 0.75,
+      "date": "2026-12-16",
+      "score": 0.7575
     },
     {
       "title": "Apple halts release of controversial watch features allowing users to record AI summaries of nearby conversations",
@@ -222,20 +211,20 @@
       "source_authority": 0.85,
       "date": "2026-12-16",
       "score": 0.705
-    }
-  ],
-  "category3": [
+    },
     {
-      "title": "GDDR6 显存成本大涨，曝 AMD Radeon RX 9000 系列显卡计划 2027 年 Q1 涨价",
-      "url": "https://www.ithome.com/1/042/915.htm",
-      "summary": "IT之家 12 月 16 日消息，据博板堂今日爆料，AMD 已通知合作伙伴，配备 GDDR6 显存的 Radeon RX 9000 系列显卡将在 2027 年第一季度迎来新一轮涨价，执行时间指向 1 月。涨价的核心原因是上游显存颗粒采购成本持续攀升。博板堂信息显示，GDDR6 显存颗粒的官方报价预计将从约 50 美元上涨至 60 美元（IT之家注：现汇率约合 402.4 元人民币）左右，涨幅约 20%。显存与 GPU 通常以“套件”形式供货，颗粒涨价将直接推高这一套件的供应成本，进而传导至显卡成品价格。AMD 尚未公布各型号的具体涨价幅度。RX 9000 系列中，RX 9070 XT、RX 9070、RX 9070 GRE 及 RX 9060 XT 等主要型号均搭载 GDDR6 显存。因此，本轮显存成本上涨所影响的并非个别产品，而是覆盖了该系列的主流产品线。在此之前，华擎已在本月对多款 Radeon 显卡执行了调价，其中 RX 9070 XT 16GB 上调 250 元，RX 9070 GRE 上调 350 元。",
-      "short_summary": "IT之家 12 月 16 日消息，据博板堂今日爆料，AMD 已通知合作伙伴，配备 GDDR6 显存的 Radeon RX",
-      "detail": "IT之家 12 月 16 日消息，据博板堂今日爆料，AMD 已通知合作伙伴，配备 GDDR6 显存的 Radeon RX 9000 系列显卡将在 2027 年第一季度迎来新一轮涨价，执行时间指向 1 月。涨价的核心原因是上游显存颗粒采购成本持续攀升。博板堂信息显示，GDDR6 显存颗粒的官方报价预计将从约 50 美元上涨至 60 美元（IT之家注：现汇率约合 402.4 元人民币）左右，涨幅约 20%。显存与 GPU 通常以“套件”形式供货，颗粒涨价将直接推高这一套件的供应成本，进而传导至显卡成品价格。AMD 尚未公布各型号的具体涨价幅度。RX 9000 系列中，RX 9070 XT、RX 9070、RX 9070 GRE 及 RX 9060 XT 等主要型号均搭载 GDDR6 显存。因此，本轮显存成本上涨所影响的并非个别产品，而是覆盖了该系列的主流产品线。在此之前，华擎已在本月对多款 Radeon 显卡执行了调价，其中 RX 9070 XT 16GB 上调 250 元，RX 9070 GRE 上调 350 元。",
+      "title": "Nextorage 发布 14 合 1 雷电 5 扩展坞：双雷电 5 下行、双 HDMI",
+      "url": "https://www.ithome.com/1/043/084.htm",
+      "summary": "IT之家 12 月 16 日消息，日本企业 Nextorage 正逐步将其业务范围从存储模组扩展到更广阔的领域，当地时间今天推出的 14 合 1 雷电 5 扩展坞 NX-DKT08PRO 便是一个例证。该设备三维 156×96×45.2 (mm)，质量约 700g，采用 180W DC 供电，设有安全锁孔。其上行侧提供 1 个雷电 5 接口，支持 140W USB PD 供电。而在下行侧，NX-DKT08PRO 提供 2 个雷电 5 (30W + 15W)、4 个 USB-A 10Gbps (2×7.5W + 2×4.5W)、1 个 USB-C 10Gbps (7.5W)、2 个 HDMI 2.1 (TMDS)、2.5GbE RJ-45、UHS-II SD 读卡器、UHS-II microSD 读卡器、3.5mm 音频插孔 (24bit/192kHz)。Nextorage NX-DKT08PRO 扩展坞即将于当地时间明日发售，预计含税价格为 47,980 日元（IT之家注：现汇率约合 1,988 元人民币）。",
+      "short_summary": "IT之家 12 月 16 日消息，日本企业 Nextorage 正逐步将其业务范围从存储模组扩展到更广阔的领域，当地时间",
+      "detail": "IT之家 12 月 16 日消息，日本企业 Nextorage 正逐步将其业务范围从存储模组扩展到更广阔的领域，当地时间今天推出的 14 合 1 雷电 5 扩展坞 NX-DKT08PRO 便是一个例证。该设备三维 156×96×45.2 (mm)，质量约 700g，采用 180W DC 供电，设有安全锁孔。其上行侧提供 1 个雷电 5 接口，支持 140W USB PD 供电。而在下行侧，NX-DKT08PRO 提供 2 个雷电 5 (30W + 15W)、4 个 USB-A 10Gbps (2×7.5W + 2×4.5W)、1 个 USB-C 10Gbps (7.5W)、2 个 HDMI 2.1 (TMDS)、2.5GbE RJ-45、UHS-II SD 读卡器、UHS-II microSD 读卡器、3.5mm 音频插孔 (24bit/192kHz)。Nextorage NX-DKT08PRO 扩展坞即将于当地时间明日发售，预计含税价格为 47,980 日元（IT之家注：现汇率约合 1,988 元人民币）。",
       "source": "ITHome",
       "source_authority": 0.75,
       "date": "2026-12-16",
-      "score": 0.9225
-    },
+      "score": 0.695
+    }
+  ],
+  "category3": [
     {
       "title": "Nvidia’s Jensen Huang ‘admits to more affairs with foreign nationals’",
       "url": "https://www.theguardian.com/technology/2026/dec/16/nvidia-jensen-huang-admits-more-affairs-foreign-nationals-reports",
@@ -248,15 +237,15 @@
       "score": 0.855
     },
     {
-      "title": "17999 元联想 AI 主机 P7 (技术预览版) 开售：此芯 P1 SoC + 后摩 M50 dNPU",
-      "url": "https://www.ithome.com/1/042/945.htm",
-      "summary": "IT之家 12 月 16 日消息，联想 AI 主机 P7 今日在联想官网首发上市，配备 80GB 内存、1TB PCle 4.0 SSD，售价 17999 元。联想 AI 主机 P7 采用异构设计，搭载此芯 P1 12 核 Arm SoC（32GB 内存）+ 后摩漫界 M50 独立 NPU（48GB 内存），支持移动电源供电。IT之家注意到，此芯 P1 可提供 12 核 CPU、Mali GPU、45TOPS NPU；后摩漫界 M50 则拥有 160 TOPS INT8 算力。两者相结合，至高可运行 125B MOE 大模型。",
-      "short_summary": "IT之家 12 月 16 日消息，联想 AI 主机 P7 今日在联想官网首发上市，配备 80GB 内存、1TB PCle",
-      "detail": "IT之家 12 月 16 日消息，联想 AI 主机 P7 今日在联想官网首发上市，配备 80GB 内存、1TB PCle 4.0 SSD，售价 17999 元。联想 AI 主机 P7 采用异构设计，搭载此芯 P1 12 核 Arm SoC（32GB 内存）+ 后摩漫界 M50 独立 NPU（48GB 内存），支持移动电源供电。IT之家注意到，此芯 P1 可提供 12 核 CPU、Mali GPU、45TOPS NPU；后摩漫界 M50 则拥有 160 TOPS INT8 算力。两者相结合，至高可运行 125B MOE 大模型。",
+      "title": "寒武纪回应“网传大客户取消订单、芯片产能被减少”：目前公司经营、研发工作有序推进",
+      "url": "https://www.ithome.com/1/043/068.htm",
+      "summary": "IT之家 12 月 16 日消息，有投资者今日在互动平台向寒武纪提问，今日有各种小作文写公司，例如“专家调研称寒武纪等国产芯片多次测试预训练全部失败”“公司大客户取消了寒武纪的订单”“寒武纪芯片产能被减少”等等。希望公司能及时给予回应。寒武纪今日回应称，目前公司经营、研发工作有序推进。对于任何捏造、散布传播不实信息的行为，公司将保留追究相关人员法律责任的权利。据IT之家此前报道，寒武纪 2026 年第三季度（2026 年 7 月～2026 年 9 月）营业总收入 35.31 亿元，同比增长 104.47%；归母净利润 14.04 亿元，同比增长 147.74%。",
+      "short_summary": "IT之家 12 月 16 日消息，有投资者今日在互动平台向寒武纪提问，今日有各种小作文写公司，例如“专家调研称寒武纪等国",
+      "detail": "IT之家 12 月 16 日消息，有投资者今日在互动平台向寒武纪提问，今日有各种小作文写公司，例如“专家调研称寒武纪等国产芯片多次测试预训练全部失败”“公司大客户取消了寒武纪的订单”“寒武纪芯片产能被减少”等等。希望公司能及时给予回应。寒武纪今日回应称，目前公司经营、研发工作有序推进。对于任何捏造、散布传播不实信息的行为，公司将保留追究相关人员法律责任的权利。据IT之家此前报道，寒武纪 2026 年第三季度（2026 年 7 月～2026 年 9 月）营业总收入 35.31 亿元，同比增长 104.47%；归母净利润 14.04 亿元，同比增长 147.74%。",
       "source": "ITHome",
       "source_authority": 0.75,
       "date": "2026-12-16",
-      "score": 0.855
+      "score": 0.8475
     },
     {
       "title": "Nvidia reportedly pauses AI chip shipments to China",
@@ -281,6 +270,17 @@
       "score": 0.8225
     },
     {
+      "title": "意法扩大同亚马逊 AWS 合作：第二笔数十亿美元订单聚焦激光器",
+      "url": "https://www.ithome.com/1/043/070.htm",
+      "summary": "IT之家 12 月 16 日消息，STMicroelectronics（意法半导体）当地时间今日宣布进一步深化与 AWS（亚马逊云科技）的战略合作，两家企业签署了第二份价值数十亿美元的商业协议。根据新的协议，意法将为 AWS 开发和大规模供应用于 AI 数据中心光互连的磷化铟 (InP) 连续波激光器；意法还向 AWS 进一步授予 1,360 万股普通股的认股权证，初始行权价格为每股 40.7966 美元。IT之家注意到，意法与 AWS 双方在今年 2 月签署的首份数十亿美元协议覆盖混合信号处理、MCU、模拟和电源集成电路等产品类别，今天的新协议则聚焦高速高效数据传输所需的激光器，合作版图进一步扩展。此外，意法半导体今日还宣布将收购法国企业 Almae 磷化铟激光技术，并推出号称“业界最全面”的云光互连半导体技术平台 ST Lumiere。该平台包括磷化铟激光器、光子集成电路 (PIC)、BiCMOS 电子集成电路 (EIC)、配备 eNVM 的 STM32 MCU，意法还在建设光学先进封装产能。",
+      "short_summary": "IT之家 12 月 16 日消息，STMicroelectronics（意法半导体）当地时间今日宣布进一步深化与 AWS",
+      "detail": "IT之家 12 月 16 日消息，STMicroelectronics（意法半导体）当地时间今日宣布进一步深化与 AWS（亚马逊云科技）的战略合作，两家企业签署了第二份价值数十亿美元的商业协议。根据新的协议，意法将为 AWS 开发和大规模供应用于 AI 数据中心光互连的磷化铟 (InP) 连续波激光器；意法还向 AWS 进一步授予 1,360 万股普通股的认股权证，初始行权价格为每股 40.7966 美元。IT之家注意到，意法与 AWS 双方在今年 2 月签署的首份数十亿美元协议覆盖混合信号处理、MCU、模拟和电源集成电路等产品类别，今天的新协议则聚焦高速高效数据传输所需的激光器，合作版图进一步扩展。此外，意法半导体今日还宣布将收购法国企业 Almae 磷化铟激光技术，并推出号称“业界最全面”的云光互连半导体技术平台 ST Lumiere。该平台包括磷化铟激光器、光子集成电路 (PIC)、BiCMOS 电子集成电路 (EIC)、配备 eNVM 的 STM32 MCU，意法还在建设光学先进封装产能。",
+      "source": "ITHome",
+      "source_authority": 0.75,
+      "date": "2026-12-16",
+      "score": 0.795
+    },
+    {
       "title": "The key questions US Commerce Secretary Lutnick could face over Nvidia scandal",
       "url": "https://www.bbc.co.uk/news/articles/cm742kd8j9qyo?at_medium=RSS&at_campaign=rss",
       "summary": "Howard Lutnick will testify before the Senate Banking Committee and can expect to be pressed on Nvidia's chips and China.",
@@ -301,20 +301,31 @@
       "source_authority": 0.85,
       "date": "2026-12-16",
       "score": 0.665
+    },
+    {
+      "title": "New-gas powered US datacenters could add equivalent emissions to Germany’s annual amount, study finds",
+      "url": "https://www.theguardian.com/environment/2026/dec/16/us-datacenters-emissions-canada-germany",
+      "summary": "At least 130 new gas-fired power plants are planned to meet AI datacenters’ growing energy needs, potentially releasing 864m tons of greenhouse gas emissions a yearThe galloping pace of new datacenter construction in the US will add at least 130 new gas-fired power plants that will emit as much planet-heating pollution as Canada or Germany, a new analysis has found.The surging growth of datacenters to service the artificial intelligence industry will require as much as 191 gigawatts of new elect",
+      "short_summary": "At least 130 new gas-fired power plants are planned to meet ",
+      "detail": "At least 130 new gas-fired power plants are planned to meet AI datacenters’ growing energy needs, potentially releasing 864m tons of greenhouse gas emissions a yearThe galloping pace of new datacenter construction in the US will add at least 130 new gas-fired power plants that will emit as much planet-heating pollution as Canada or Germany, a new analysis has found.The surging growth of datacenters to service the artificial intelligence industry will require as much as 191 gigawatts of new elect",
+      "source": "The Guardian",
+      "source_authority": 0.85,
+      "date": "2026-12-16",
+      "score": 0.63
+    },
+    {
+      "title": "‘Deepfake’ and ‘AI slop’ among new terms added to British Sign Language",
+      "url": "https://www.theguardian.com/society/2026/dec/16/deepfake-ai-slop-new-terms-british-sign-language",
+      "summary": "Team behind 100 new AI-related signs hope they will give deaf people greater ability to discuss the technology“Deepfake”, “AI slop” and “machine learning” have been added as terms to British Sign Language, which has been updated with 100 new AI-related words and phrases.Previously, users of BSL had to fingerspell these terms, letter by letter. A group of deaf teachers, sign linguists and computer experts, supported by the Royal Society and the University of Edinburgh, has now developed the signs",
+      "short_summary": "Team behind 100 new AI-related signs hope they will give dea",
+      "detail": "Team behind 100 new AI-related signs hope they will give deaf people greater ability to discuss the technology“Deepfake”, “AI slop” and “machine learning” have been added as terms to British Sign Language, which has been updated with 100 new AI-related words and phrases.Previously, users of BSL had to fingerspell these terms, letter by letter. A group of deaf teachers, sign linguists and computer experts, supported by the Royal Society and the University of Edinburgh, has now developed the signs",
+      "source": "The Guardian",
+      "source_authority": 0.85,
+      "date": "2026-12-16",
+      "score": 0.63
     }
   ],
   "category4": [
-    {
-      "title": "不用真人洗车：曝特斯拉要用人形机器人给 Cybercab 做清洁，马斯克点赞“100 分”",
-      "url": "https://www.ithome.com/1/042/964.htm",
-      "summary": "IT之家 12 月 16 日消息，特斯拉投资者兼财经自媒体创作者 Dave Lee 今日在社交平台 X 上爆料称，到 2027 年底，可能会看到特斯拉 Optimus 人形机器人在特斯拉私人超级充电站给 Cybercab 无人驾驶出租车进行洗车。随后，特斯拉 CEO 埃隆 · 马斯克回复了一个 💯 表情。也许还不止于洗车，特斯拉车辆工程副总裁拉尔斯 · 莫拉维（Lars Moravy）和 Cybercab 项目负责人埃里克 · 厄利（Eric Earley）在今年 10 月接受 Munro Live 采访时表示，特斯拉计划利用 Optimus 人形机器人为无人驾驶出租车插拔充电枪，同时继续研发自动化程度更高的无线充电系统。两人表示：“希望 Optimus 很快就能帮我们完成这项工作。”马斯克曾在特斯拉 2026 年度股东大会上表示，从长远来看，Optimus 人形机器人预计将占特斯拉收入的 80%。“我认为这也是未来令人惊叹的一部分。谁不想拥有自己的个人 C-3PO 或 R2-D2 呢？我觉得每个人都会想要这样的东西，”他强调说。（IT之家注：C-3PO 和 R2-D2 都是《星球大战",
-      "short_summary": "IT之家 12 月 16 日消息，特斯拉投资者兼财经自媒体创作者 Dave Lee 今日在社交平台 X 上爆料称，到 2",
-      "detail": "IT之家 12 月 16 日消息，特斯拉投资者兼财经自媒体创作者 Dave Lee 今日在社交平台 X 上爆料称，到 2027 年底，可能会看到特斯拉 Optimus 人形机器人在特斯拉私人超级充电站给 Cybercab 无人驾驶出租车进行洗车。随后，特斯拉 CEO 埃隆 · 马斯克回复了一个 💯 表情。也许还不止于洗车，特斯拉车辆工程副总裁拉尔斯 · 莫拉维（Lars Moravy）和 Cybercab 项目负责人埃里克 · 厄利（Eric Earley）在今年 10 月接受 Munro Live 采访时表示，特斯拉计划利用 Optimus 人形机器人为无人驾驶出租车插拔充电枪，同时继续研发自动化程度更高的无线充电系统。两人表示：“希望 Optimus 很快就能帮我们完成这项工作。”马斯克曾在特斯拉 2026 年度股东大会上表示，从长远来看，Optimus 人形机器人预计将占特斯拉收入的 80%。“我认为这也是未来令人惊叹的一部分。谁不想拥有自己的个人 C-3PO 或 R2-D2 呢？我觉得每个人都会想要这样的东西，”他强调说。（IT之家注：C-3PO 和 R2-D2 都是《星球大战",
-      "source": "ITHome",
-      "source_authority": 0.75,
-      "date": "2026-12-16",
-      "score": 0.875
-    },
     {
       "title": "UK’s first robotic stone carving factory aims to revive dwindling craft",
       "url": "https://www.theguardian.com/technology/2026/dec/16/first-robot-stone-carving-factory",
@@ -336,6 +347,17 @@
       "source_authority": 0.75,
       "date": "2026-12-16",
       "score": 0.785
+    },
+    {
+      "title": "全地形负载达 70kg、可翻越 1m 高台，云深处发布大型轮足机器人山猫 P50",
+      "url": "https://www.ithome.com/1/043/078.htm",
+      "summary": "IT之家 12 月 16 日消息，云深处今日发布大型轮足机器人山猫 P50，号称“抗得重、跑得快、冲得远”。据介绍，山猫 P50 全地形负载可达 70kg，一次可搭载多件装备，减少分批往返、提高作业效率。续航方面，山猫 P50 空载续航可达 40km，时长 6h；70kg 有效负载续航可达 30km，时长 4h。山猫 P50 极限速度超 10m/s，可攀爬阶高 25cm、坡高 45° 的工业楼梯，可翻越 1m 高台，适应多种复杂环境。此外，山猫 P50 可在 -30°C 至 55°C 宽温域稳定运行，整机具备 IP67、轮关节达 IP68。IT之家附完整参数如下：",
+      "short_summary": "IT之家 12 月 16 日消息，云深处今日发布大型轮足机器人山猫 P50，号称“抗得重、跑得快、冲得远”。据介绍，山猫",
+      "detail": "IT之家 12 月 16 日消息，云深处今日发布大型轮足机器人山猫 P50，号称“抗得重、跑得快、冲得远”。据介绍，山猫 P50 全地形负载可达 70kg，一次可搭载多件装备，减少分批往返、提高作业效率。续航方面，山猫 P50 空载续航可达 40km，时长 6h；70kg 有效负载续航可达 30km，时长 4h。山猫 P50 极限速度超 10m/s，可攀爬阶高 25cm、坡高 45° 的工业楼梯，可翻越 1m 高台，适应多种复杂环境。此外，山猫 P50 可在 -30°C 至 55°C 宽温域稳定运行，整机具备 IP67、轮关节达 IP68。IT之家附完整参数如下：",
+      "source": "ITHome",
+      "source_authority": 0.75,
+      "date": "2026-12-16",
+      "score": 0.765
     },
     {
       "title": "Will a cuter robot get physical AI into homes faster?",
