@@ -1,0 +1,301 @@
+{
+  "date": "2026-12-19",
+  "category1": [
+    {
+      "title": "The shocking methane math of the data center boom",
+      "url": "https://www.technologyreview.com/2026/12/18/1154010/the-shocking-methane-math-of-the-data-center-development-boom/",
+      "summary": "In the race to secure AI computing power, some of the biggest tech companies are counting on a type of gas engine that could substantially boost emissions of methane, a powerful greenhouse gas. Developers of large data centers that are or were set to provide computing resources to Anthropic, Google, Meta, and OpenAI plan to…",
+      "detail": "In the race to secure AI computing power, some of the biggest tech companies are counting on a type of gas engine that could substantially boost emissions of methane, a powerful greenhouse gas. Developers of large data centers that are or were set to provide computing resources to Anthropic, Google, Meta, and OpenAI plan to…",
+      "source": "MIT Tech Review",
+      "source_authority": 0.9,
+      "date": "2026-12-18",
+      "score": 0.9175
+    },
+    {
+      "title": "谷歌 Gemini Helium 跑分出炉：AI 性能追平 Claude Opus 5.5、成本只要 1/3 左右",
+      "url": "https://www.ithome.com/1/044/395.htm",
+      "summary": "IT之家 12 月 19 日消息，评测机构 Artificial Analysis 今天（12 月 19 日）在 X 平台发布推文，称谷歌最新发布的 Gemini Helium 模型在综合智能指数上追平了 Claude Opus 5.5，而单项任务成本只有后者的三分之一左右。IT之家附上相关截图如下：作为 Gemini 4 Hydrogen 的继任者，Gemini Helium 模型性能更强、延迟更低、成本更优：在默认思考档位下，Helium 达到了 Hydrogen 的最高智能评分，同时输出 Tokens 消耗减少 40% 以上。在 Artificial Analysis 智能指数 v5.1 中，Helium 最高 xhigh 档位得 55 分，比 Hydrogen 高 5 分，比 GPT-6.2 Sol 高 1 分，与 Claude Opus 5.5 持平。单项任务成本为 3.80 美元（IT之家注：现汇率约合 25.5 元人民币），Opus 为 11.99 美元（现汇率约合 80.5 元人民币）。默认的高档位下，Helium 得 50 分，成本比 Hydrogen 最高档位低约",
+      "detail": "IT之家 12 月 19 日消息，评测机构 Artificial Analysis 今天（12 月 19 日）在 X 平台发布推文，称谷歌最新发布的 Gemini Helium 模型在综合智能指数上追平了 Claude Opus 5.5，而单项任务成本只有后者的三分之一左右。IT之家附上相关截图如下：作为 Gemini 4 Hydrogen 的继任者，Gemini Helium 模型性能更强、延迟更低、成本更优：在默认思考档位下，Helium 达到了 Hydrogen 的最高智能评分，同时输出 Tokens 消耗减少 40% 以上。在 Artificial Analysis 智能指数 v5.1 中，Helium 最高 xhigh 档位得 55 分，比 Hydrogen 高 5 分，比 GPT-6.2 Sol 高 1 分，与 Claude Opus 5.5 持平。单项任务成本为 3.80 美元（IT之家注：现汇率约合 25.5 元人民币），Opus 为 11.99 美元（现汇率约合 80.5 元人民币）。默认的高档位下，Helium 得 50 分，成本比 Hydrogen 最高档位低约",
+      "source": "ITHome",
+      "source_authority": 0.75,
+      "date": "2026-12-19",
+      "score": 0.9125
+    },
+    {
+      "title": "Anthropic wants to pace AI development. Wall Street is betting on acceleration.",
+      "url": "https://techcrunch.com/2026/12/18/anthropic-wants-to-pace-ai-development-wall-street-is-betting-on-acceleration/",
+      "summary": "Wall Street projects trillion-dollar revenues for Anthropic, even as the AI company, safety researchers, and lawmakers push for restrictions on the pace of development of increasingly powerful AI models.",
+      "detail": "Wall Street projects trillion-dollar revenues for Anthropic, even as the AI company, safety researchers, and lawmakers push for restrictions on the pace of development of increasingly powerful AI models.",
+      "source": "TechCrunch",
+      "source_authority": 0.95,
+      "date": "2026-12-19",
+      "score": 0.9075
+    },
+    {
+      "title": "GPT-6.3 Astra 救回全盘数据：从 497 个签名里匹配 10 个文件，成功解开电脑 BitLocker 死局",
+      "url": "https://www.ithome.com/1/044/382.htm",
+      "summary": "IT之家 12 月 19 日消息，开发者 Anjula Hettige 昨日（12 月 18 日）在 X 平台发布推文，称其调用 OpenAI 的 GPT-6.3 Astra 模型，帮朋友的华硕笔记本找回了系统访问权限。这台问题笔记本在重置 BIOS 之后触发了 BitLocker 锁定，但由于没有恢复密钥，导致该笔记本处于无法使用状态。BitLocker 会绑定解锁密钥与 TPM 安全芯片，开机时会校验系统安全设置的数字指纹。在 BIOS 恢复出厂设置后，微软安全更新记录被清除，指纹随之不再匹配。Hettige 在 Mac 设备上调用 GPT-6.3 Astra 模型分析，并向它提供了错误界面照片和导出的安全设置。AI 识别出 3 个缺失的微软安全证书，补上后设备仍被锁定，报错转为 DBX 禁止列表问题。AI 随后检索旧版 Windows 更新存档，编写代码测试不同的更新组合，并模拟 BIOS 对 497 个签名的分组方式。它最终找到一组 10 个文件的更新序列，与错误界面显示的部分哈希值吻合，还从安装介质和更新补丁中提取了 3 个缺失文件。Hettige 把文件存入 SD 卡，按",
+      "detail": "IT之家 12 月 19 日消息，开发者 Anjula Hettige 昨日（12 月 18 日）在 X 平台发布推文，称其调用 OpenAI 的 GPT-6.3 Astra 模型，帮朋友的华硕笔记本找回了系统访问权限。这台问题笔记本在重置 BIOS 之后触发了 BitLocker 锁定，但由于没有恢复密钥，导致该笔记本处于无法使用状态。BitLocker 会绑定解锁密钥与 TPM 安全芯片，开机时会校验系统安全设置的数字指纹。在 BIOS 恢复出厂设置后，微软安全更新记录被清除，指纹随之不再匹配。Hettige 在 Mac 设备上调用 GPT-6.3 Astra 模型分析，并向它提供了错误界面照片和导出的安全设置。AI 识别出 3 个缺失的微软安全证书，补上后设备仍被锁定，报错转为 DBX 禁止列表问题。AI 随后检索旧版 Windows 更新存档，编写代码测试不同的更新组合，并模拟 BIOS 对 497 个签名的分组方式。它最终找到一组 10 个文件的更新序列，与错误界面显示的部分哈希值吻合，还从安装介质和更新补丁中提取了 3 个缺失文件。Hettige 把文件存入 SD 卡，按",
+      "source": "ITHome",
+      "source_authority": 0.75,
+      "date": "2026-12-19",
+      "score": 0.8975
+    },
+    {
+      "title": "ChatGPT’s Skydive voice control is now on Windows",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1059712/openai-chatgpt-skydive-windows-voice-control",
+      "summary": "OpenAI just launched its Skydive voice control mode for computers on macOS earlier this week, but it's now available on the ChatGPT desktop app for Windows, OpenAI announced today. The company is also opening up Skydive access to more affordable ChatGPT plans, at least temporarily; the feature initially launched for Pro plans (which start at […]",
+      "detail": "OpenAI just launched its Skydive voice control mode for computers on macOS earlier this week, but it's now available on the ChatGPT desktop app for Windows, OpenAI announced today. The company is also opening up Skydive access to more affordable ChatGPT plans, at least temporarily; the feature initially launched for Pro plans (which start at […]",
+      "source": "The Verge",
+      "source_authority": 0.9,
+      "date": "2026-12-19",
+      "score": 0.875
+    },
+    {
+      "title": "Anthropic wants scientists to test Claude’s thousands of biology ‘discoveries’",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1059029/anthropic-claude-conjectures-biology-hypotheses",
+      "summary": "Anthropic says its Claude AI agents have generated \"tens of thousands\" of potential discoveries in biology. Now, the company needs human scientists to help test Claude's \"conjectures\" out in the real world, and is offering up to $100 million in grants to encourage them to do so. In a blog post published Thursday, the AI […]",
+      "detail": "Anthropic says its Claude AI agents have generated \"tens of thousands\" of potential discoveries in biology. Now, the company needs human scientists to help test Claude's \"conjectures\" out in the real world, and is offering up to $100 million in grants to encourage them to do so. In a blog post published Thursday, the AI […]",
+      "source": "The Verge",
+      "source_authority": 0.9,
+      "date": "2026-12-18",
+      "score": 0.8675
+    },
+    {
+      "title": "影响约 19 分钟：Claude Mythos 5.2 AI 模型昨日报告错误率上升问题",
+      "url": "https://www.ithome.com/1/044/394.htm",
+      "summary": "IT之家 12 月 19 日消息，根据 Anthropic 状态页面显示，Claude Mythos 5.2 和 Claude Fable 5.2 两款模型昨日出现错误率上升问题，持续约 51 分钟，目前已经修复。IT之家附上本次问题事件时间情况如下：事件协调世界时 (12 月 18 日)北京时间影响开始15:0812 月 18 日 23:08已确认（Identified）15:2712 月 18 日 23:27影响结束15:2712 月 18 日 23:27监控（Monitoring）15:3212 月 18 日 23:32已解决（Resolved）15:5912 月 18 日 23:59官方公布的影响时间是 15:08 到 15:27 UTC，也就是北京时间 23:08 到 23:27，共约 19 分钟。从 15:08 影响开始到 15:59 状态页标记已解决，状态页上的事件周期共 51 分钟，其中包括 15:27 之后部署修复和监控恢复的时间。对于依赖 Claude 模型开展开发、写作与自动化工作流的用户而言，故障期间可能遇到请求失败或响应异常等情况。",
+      "detail": "IT之家 12 月 19 日消息，根据 Anthropic 状态页面显示，Claude Mythos 5.2 和 Claude Fable 5.2 两款模型昨日出现错误率上升问题，持续约 51 分钟，目前已经修复。IT之家附上本次问题事件时间情况如下：事件协调世界时 (12 月 18 日)北京时间影响开始15:0812 月 18 日 23:08已确认（Identified）15:2712 月 18 日 23:27影响结束15:2712 月 18 日 23:27监控（Monitoring）15:3212 月 18 日 23:32已解决（Resolved）15:5912 月 18 日 23:59官方公布的影响时间是 15:08 到 15:27 UTC，也就是北京时间 23:08 到 23:27，共约 19 分钟。从 15:08 影响开始到 15:59 状态页标记已解决，状态页上的事件周期共 51 分钟，其中包括 15:27 之后部署修复和监控恢复的时间。对于依赖 Claude 模型开展开发、写作与自动化工作流的用户而言，故障期间可能遇到请求失败或响应异常等情况。",
+      "source": "ITHome",
+      "source_authority": 0.75,
+      "date": "2026-12-19",
+      "score": 0.86
+    },
+    {
+      "title": "Anthropic paid UK staff £1.2m on average last year",
+      "url": "https://www.theguardian.com/technology/2026/dec/18/anthropic-paid-uk-staff-12m-on-average-last-year",
+      "summary": "AI developer known for Claude assistant spent £120.8m on its 103 employees based in Britain in 2025Anthropic’s UK staff were paid £1.2m on average last year, as rapid growth in AI pushes salaries in the tech sector to new heights.It is almost double what the AI developer spent on staff pay in the UK the year before, when the average package was £560,000. Continue reading...",
+      "detail": "AI developer known for Claude assistant spent £120.8m on its 103 employees based in Britain in 2025Anthropic’s UK staff were paid £1.2m on average last year, as rapid growth in AI pushes salaries in the tech sector to new heights.It is almost double what the AI developer spent on staff pay in the UK the year before, when the average package was £560,000. Continue reading...",
+      "source": "The Guardian",
+      "source_authority": 0.85,
+      "date": "2026-12-18",
+      "score": 0.825
+    },
+    {
+      "title": "OpenAI adds live video chat to ChatGPT",
+      "url": "https://techcrunch.com/2026/12/18/openai-adds-live-video-chat-to-chatgpt/",
+      "summary": "This means users can show ChatGPT what's around them through their phone camera to get answers based on what they're seeing.",
+      "detail": "This means users can show ChatGPT what's around them through their phone camera to get answers based on what they're seeing.",
+      "source": "TechCrunch",
+      "source_authority": 0.95,
+      "date": "2026-12-19",
+      "score": 0.82
+    },
+    {
+      "title": "Claude conjectures have nothing to do with the big problems in biology",
+      "url": "https://www.newscientist.com/article/2605591-claude-conjectures-have-nothing-to-do-with-the-big-problems-in-biology/?utm_campaign=RSS|NSNS&utm_content=technology&utm_medium=RSS&utm_source=NSNS",
+      "summary": "Anthropic has released a list of potential biological discoveries made with the help of Claude AI agents, but they are trifling curiosities that don't address any big questions in biology",
+      "detail": "Anthropic has released a list of potential biological discoveries made with the help of Claude AI agents, but they are trifling curiosities that don't address any big questions in biology",
+      "source": "New Scientist",
+      "source_authority": 0.75,
+      "date": "2026-12-19",
+      "score": 0.82
+    }
+  ],
+  "category2": [
+    {
+      "title": "Plus 用户每周 1 小时体验：ChatGPT 语音控电脑功能 Skydive 登陆微软 Win10/Win11",
+      "url": "https://www.ithome.com/1/044/391.htm",
+      "summary": "IT之家 12 月 19 日消息，@ChatGPT 今天（12 月 19 日）在 X 平台发布推文，宣布扩展 Skydive 语音控制模式，在 macOS 系统之外，现已支持微软 Windows 10/Windows 11 系统。OpenAI 于 12 月 14 日推出 Skydive 电脑交互体验，上线初期仅限于苹果 macOS 系统，用户用语音或文字下指令后，它就能在桌面上点击、输入和浏览，速度比 ChatGPT 原有的电脑操作功能快 10 倍以上。在开放范围上，Skydive 最初仅面向 Pro 套餐（每月 100 美元（IT之家注：现汇率约合 671 元人民币）起）和 Business Premium 用户。OpenAI 此次临时放宽限制：截至 1 月 2 日前，ChatGPT Plus（每月 20 美元（现汇率约合 134.2 元人民币））和 Business Standard 套餐的订阅用户，每周可免费试用一小时。",
+      "detail": "IT之家 12 月 19 日消息，@ChatGPT 今天（12 月 19 日）在 X 平台发布推文，宣布扩展 Skydive 语音控制模式，在 macOS 系统之外，现已支持微软 Windows 10/Windows 11 系统。OpenAI 于 12 月 14 日推出 Skydive 电脑交互体验，上线初期仅限于苹果 macOS 系统，用户用语音或文字下指令后，它就能在桌面上点击、输入和浏览，速度比 ChatGPT 原有的电脑操作功能快 10 倍以上。在开放范围上，Skydive 最初仅面向 Pro 套餐（每月 100 美元（IT之家注：现汇率约合 671 元人民币）起）和 Business Premium 用户。OpenAI 此次临时放宽限制：截至 1 月 2 日前，ChatGPT Plus（每月 20 美元（现汇率约合 134.2 元人民币））和 Business Standard 套餐的订阅用户，每周可免费试用一小时。",
+      "source": "ITHome",
+      "source_authority": 0.75,
+      "date": "2026-12-19",
+      "score": 0.9325
+    },
+    {
+      "title": "Chip Industry Week In Review",
+      "url": "https://semiengineering.com/chip-industry-week-in-review-168/",
+      "summary": "IEDM pushes scaling limits; U.S. chip investments surge; fab AI agents; Micron’s earnings, partnerships; new export controls on BPD; optical interconnect deals; how AI agents stack up in chip design; H-1B wage hikes; RISC-V goes global.\nThe post Chip Industry Week In Review appeared first on Semiconductor Engineering.",
+      "detail": "IEDM pushes scaling limits; U.S. chip investments surge; fab AI agents; Micron’s earnings, partnerships; new export controls on BPD; optical interconnect deals; how AI agents stack up in chip design; H-1B wage hikes; RISC-V goes global.\nThe post Chip Industry Week In Review appeared first on Semiconductor Engineering.",
+      "source": "SemiEngineering",
+      "source_authority": 0.85,
+      "date": "2026-12-18",
+      "score": 0.85
+    },
+    {
+      "title": "Doctors fear AI could hurt patients, but they’re still training it",
+      "url": "https://www.theguardian.com/technology/2026/dec/18/doctors-training-ai",
+      "summary": "Through various new AI platforms, doctors are flocking to coach chatbots to give expert-approved responses, read scans and help diagnose diseaseFor roughly 20 hours a week, Jeffrey Huang steps away from caring for patients to train artificial intelligence models to interpret CT scans and MRIs like a radiologist.Shaping the technology from the inside has its draw. “I can at least try my best to ensure the safety of these models and ideally improve patient care,” he said. Continue reading...",
+      "detail": "Through various new AI platforms, doctors are flocking to coach chatbots to give expert-approved responses, read scans and help diagnose diseaseFor roughly 20 hours a week, Jeffrey Huang steps away from caring for patients to train artificial intelligence models to interpret CT scans and MRIs like a radiologist.Shaping the technology from the inside has its draw. “I can at least try my best to ensure the safety of these models and ideally improve patient care,” he said. Continue reading...",
+      "source": "The Guardian",
+      "source_authority": 0.85,
+      "date": "2026-12-18",
+      "score": 0.81
+    },
+    {
+      "title": "全美首个末端配送新规落地：纽约通过《配送保护法案》保障工人权益，亚马逊警告市民运费将涨最高 5 美元",
+      "url": "https://www.ithome.com/1/044/384.htm",
+      "summary": "IT之家 12 月 19 日消息，美国纽约市议会在当地时间周四以 41 票赞成、8 票反对的结果通过《配送保护法案（Delivery Protection Act）》，令纽约成为了美国首个针对末端配送（Last-mile Delivery）业务实施专项监管的城市。据报道，相应《法案》要求亚马逊等大型企业加强对末端配送业务的管理，包括为当地配送站点申请政府颁发的许可证，并为配送人员提供安全培训，同时直接承担配送过程中的道路安全责任。此外，新规还对亚马逊与第三方配送承包商之间的关系作出限制。在不直接雇佣配送司机的情况下，亚马逊不得继续干预第三方承包商的配送路线安排，也不能决定相关人员的招聘和解雇事宜。根据法案安排，相关规定将逐步实施，并在 2028 年前完成过渡。亚马逊仍有多种方式维持当地配送业务，包括将司机转为公司正式员工、允许独立配送企业自主运营、继续使用 UPS 和 FedEx 等第三方物流服务商，或者依靠 Amazon Flex 众包配送平台。无论采用哪种模式，新规都要求实际负责配送业务的企业承担相应安全责任，避免企业通过层层转包将责任推给下游承包商。对于普通消费者而言，最受关注的",
+      "detail": "IT之家 12 月 19 日消息，美国纽约市议会在当地时间周四以 41 票赞成、8 票反对的结果通过《配送保护法案（Delivery Protection Act）》，令纽约成为了美国首个针对末端配送（Last-mile Delivery）业务实施专项监管的城市。据报道，相应《法案》要求亚马逊等大型企业加强对末端配送业务的管理，包括为当地配送站点申请政府颁发的许可证，并为配送人员提供安全培训，同时直接承担配送过程中的道路安全责任。此外，新规还对亚马逊与第三方配送承包商之间的关系作出限制。在不直接雇佣配送司机的情况下，亚马逊不得继续干预第三方承包商的配送路线安排，也不能决定相关人员的招聘和解雇事宜。根据法案安排，相关规定将逐步实施，并在 2028 年前完成过渡。亚马逊仍有多种方式维持当地配送业务，包括将司机转为公司正式员工、允许独立配送企业自主运营、继续使用 UPS 和 FedEx 等第三方物流服务商，或者依靠 Amazon Flex 众包配送平台。无论采用哪种模式，新规都要求实际负责配送业务的企业承担相应安全责任，避免企业通过层层转包将责任推给下游承包商。对于普通消费者而言，最受关注的",
+      "source": "ITHome",
+      "source_authority": 0.75,
+      "date": "2026-12-19",
+      "score": 0.7575
+    },
+    {
+      "title": "Agentic AI For Root Cause Analysis In Semiconductor Manufacturing (Google, Micron)",
+      "url": "https://semiengineering.com/agentic-ai-for-root-cause-analysis-in-semiconductor-manufacturing-google-micron/",
+      "summary": "Researchers at Google and Micron Technology published a technical paper titled “A Multi-Agent Prover-Verifier Framework for Root Cause Analysis in Semiconductor Manufacturing.” Abstract excerpt “Root Cause Analysis (RCA) in semiconductor manufacturing is a time-critical process: engineers must trace a downstream yield or metrology excursion back to the upstream tool and sensor that caused it, across... » read more\nThe post Agentic AI For Root Cause Analysis In Semiconductor Manufacturing (Google",
+      "detail": "Researchers at Google and Micron Technology published a technical paper titled “A Multi-Agent Prover-Verifier Framework for Root Cause Analysis in Semiconductor Manufacturing.” Abstract excerpt “Root Cause Analysis (RCA) in semiconductor manufacturing is a time-critical process: engineers must trace a downstream yield or metrology excursion back to the upstream tool and sensor that caused it, across... » read more\nThe post Agentic AI For Root Cause Analysis In Semiconductor Manufacturing (Google",
+      "source": "SemiEngineering",
+      "source_authority": 0.85,
+      "date": "2026-12-19",
+      "score": 0.705
+    },
+    {
+      "title": "Britain hit by more than 100 cyber-attacks a week, watchdog says",
+      "url": "https://www.theguardian.com/technology/2026/dec/18/britain-100-cyber-attacks-a-week",
+      "summary": "Exclusive: Wave of hacks supercharged by AI almost certainly makes 2026 worst hacking year on record• Have you protected your passwords? What to do if you’re caught in a data hackBritain is being hit by more than 100 cyber-attacks a week that affect people’s personal information, the national data watchdog has revealed, with 2026 looking set to be the worst hacking year on record.After the supermarket Sainsbury’s, the fashion retailer New Look and the investment platform AJ Bell became the lates",
+      "detail": "Exclusive: Wave of hacks supercharged by AI almost certainly makes 2026 worst hacking year on record• Have you protected your passwords? What to do if you’re caught in a data hackBritain is being hit by more than 100 cyber-attacks a week that affect people’s personal information, the national data watchdog has revealed, with 2026 looking set to be the worst hacking year on record.After the supermarket Sainsbury’s, the fashion retailer New Look and the investment platform AJ Bell became the lates",
+      "source": "The Guardian",
+      "source_authority": 0.85,
+      "date": "2026-12-18",
+      "score": 0.6975
+    },
+    {
+      "title": "Grand Theft Auto for the girls: why women are flocking to GTA VI",
+      "url": "https://www.theguardian.com/games/2026/dec/18/grand-theft-auto-for-the-girls-why-women-are-flocking-to-gta-vi",
+      "summary": "Grand Theft Auto VI has brought new players to the series in droves – and thanks largely to Lucia, the series’ first female protagonist, a lot of them are womenJenny Stone’s home is a Grand Theft Auto VI household. Since the critically acclaimed game’s launch in November, Stone, her husband, son, and two daughters have spent hours playing as the title’s Bonnie and Clyde-esque duo, Jason and Lucia, across multiple consoles.“Our daughters have seen more of the game than we have because they watch",
+      "detail": "Grand Theft Auto VI has brought new players to the series in droves – and thanks largely to Lucia, the series’ first female protagonist, a lot of them are womenJenny Stone’s home is a Grand Theft Auto VI household. Since the critically acclaimed game’s launch in November, Stone, her husband, son, and two daughters have spent hours playing as the title’s Bonnie and Clyde-esque duo, Jason and Lucia, across multiple consoles.“Our daughters have seen more of the game than we have because they watch",
+      "source": "The Guardian",
+      "source_authority": 0.85,
+      "date": "2026-12-18",
+      "score": 0.6975
+    },
+    {
+      "title": "Powering Progress With Renewable Energy",
+      "url": "https://spectrum.ieee.org/wei-jen-lee-renewable-energy",
+      "summary": "We rely on electricity to power appliances, computers, heating and cooling systems, and just about everything else. Without electricity, people cannot live comfortably or work the way they do now.That’s why Wei Jen Lee says he became a power engineer.Wei Jen LeeEmployer University of Texas at ArlingtonTitle Electrical engineering professor and department chairMember grade Life FellowAlma maters National Taiwan University in Taipei; University of Texas, Arlington“You can have all the fancy stuff,",
+      "detail": "We rely on electricity to power appliances, computers, heating and cooling systems, and just about everything else. Without electricity, people cannot live comfortably or work the way they do now.That’s why Wei Jen Lee says he became a power engineer.Wei Jen LeeEmployer University of Texas at ArlingtonTitle Electrical engineering professor and department chairMember grade Life FellowAlma maters National Taiwan University in Taipei; University of Texas, Arlington“You can have all the fancy stuff,",
+      "source": "IEEE Spectrum",
+      "source_authority": 0.9,
+      "date": "2026-12-19",
+      "score": 0.635
+    },
+    {
+      "title": "Low-Crosstalk Wavelength Division Multiplexers Using Co-Optimized Inverse Design (Stanford)",
+      "url": "https://semiengineering.com/low-crosstalk-wavelength-division-multiplexers-using-co-optimized-inverse-design-stanford/",
+      "summary": "A new technical paper titled “High-performance wavelength division multiplexers enabled by co-optimized inverse design” was published by researchers at Stanford University. Abstract excerpt “Here, we develop a design approach that co-optimizes inverse-designed wavelength division multiplexers and distributed Bragg gratings to achieve ultra-low crosstalk without compromising insertion loss.” Find the technical paper here. Mason, S., Ahn,... » read more\nThe post Low-Crosstalk Wavelength Division M",
+      "detail": "A new technical paper titled “High-performance wavelength division multiplexers enabled by co-optimized inverse design” was published by researchers at Stanford University. Abstract excerpt “Here, we develop a design approach that co-optimizes inverse-designed wavelength division multiplexers and distributed Bragg gratings to achieve ultra-low crosstalk without compromising insertion loss.” Find the technical paper here. Mason, S., Ahn,... » read more\nThe post Low-Crosstalk Wavelength Division M",
+      "source": "SemiEngineering",
+      "source_authority": 0.85,
+      "date": "2026-12-19",
+      "score": 0.63
+    }
+  ],
+  "category3": [
+    {
+      "title": "Retroid 官宣 Pocket Flip 3 游戏掌机，转轴结构迎来重新设计",
+      "url": "https://www.ithome.com/1/044/389.htm",
+      "summary": "IT之家 12 月 19 日消息，掌机厂商 Retroid 现已官宣旗下 Pocket Flip 3 游戏掌机，新机主要在转轴结构等细节上进行了重新设计，目前官方尚未公布相应产品具体硬件配置、售价及上市时间。此次外观设计中比较明显的变化是转轴结构。Pocket Flip 3 采用了全新的小型化转轴组件。除此之外，新机的按键及摇杆布局整体上与上一代 Pocket Flip 2 比较接近。具体来看，该机采用白色机身，配备彩色 ABXY 按键、使用左右对称布局双摇杆，摇杆区同时带有 LED 氛围灯，USB-C 接口和 3.5mm 耳机接口均位于底部边缘。作为参考，Retroid Pocket Flip 2 搭载高通骁龙 865 处理器，集成 Adreno 650 GPU，配备一块 5.5 英寸 1920 × 1080 分辨率 60Hz AMOLED 屏幕，分辨率为，同时支持主动散热，内置 5000mAh 电池。",
+      "detail": "IT之家 12 月 19 日消息，掌机厂商 Retroid 现已官宣旗下 Pocket Flip 3 游戏掌机，新机主要在转轴结构等细节上进行了重新设计，目前官方尚未公布相应产品具体硬件配置、售价及上市时间。此次外观设计中比较明显的变化是转轴结构。Pocket Flip 3 采用了全新的小型化转轴组件。除此之外，新机的按键及摇杆布局整体上与上一代 Pocket Flip 2 比较接近。具体来看，该机采用白色机身，配备彩色 ABXY 按键、使用左右对称布局双摇杆，摇杆区同时带有 LED 氛围灯，USB-C 接口和 3.5mm 耳机接口均位于底部边缘。作为参考，Retroid Pocket Flip 2 搭载高通骁龙 865 处理器，集成 Adreno 650 GPU，配备一块 5.5 英寸 1920 × 1080 分辨率 60Hz AMOLED 屏幕，分辨率为，同时支持主动散热，内置 5000mAh 电池。",
+      "source": "ITHome",
+      "source_authority": 0.75,
+      "date": "2026-12-19",
+      "score": 0.86
+    },
+    {
+      "title": "A Kill Switch for AI Chips Is a Security Nightmare",
+      "url": "https://www.wired.com/story/a-kill-switch-for-ai-chips-is-a-security-nightmare/",
+      "summary": "The US government is considering a mandate that would brick AI chips if they cross into blacklisted territories. Security experts (and Nvidia) hate the idea.",
+      "detail": "The US government is considering a mandate that would brick AI chips if they cross into blacklisted territories. Security experts (and Nvidia) hate the idea.",
+      "source": "Wired",
+      "source_authority": 0.85,
+      "date": "2026-12-19",
+      "score": 0.815
+    },
+    {
+      "title": "加油站刷卡瘫痪、客户数据面临泄露：波兰两大能源巨头先后遭遇网络攻击，政府启动危机应对机制",
+      "url": "https://www.ithome.com/1/044/373.htm",
+      "summary": "IT之家 12 月 19 日消息，据外媒 BleepingComputer 报道，波兰两家大型能源企业 Orlen 和 Tauron 近日先后遭遇网络攻击，导致部分业务运营受到影响，客户数据也可能遭到泄露。公开信息显示，Orlen 是中东欧地区最大的综合能源集团，业务涵盖油气开采、炼油、石化、电力生产及燃油零售，在 7 个国家运营着 7 座炼油厂和约 3,500 座加油站，年营收约 712 亿美元（IT之家注：现汇率约合 4,777.73 亿元人民币）。Orlen 于当地时间昨日发布公告称，公司基础设施遭遇严重网络攻击。尽管旗下炼油厂和能源设施仍正常运行，但部分 Orlen 加油站的银行卡支付业务受到影响。约 8 小时后，公司表示已恢复燃油从油库向外配送，但所有电子系统预计仍需逐步恢复。另一家能源企业 Tauron 也披露了类似安全事件。攻击者未经授权访问了其销售子公司 TAURON Sprzedaż 和 TAURON Sprzedaż GZE 使用的 IT 系统。为控制威胁并保护客户数据，Tauron 已暂时关闭相关客户服务业务。公开信息显示，Tauron Polska Energi",
+      "detail": "IT之家 12 月 19 日消息，据外媒 BleepingComputer 报道，波兰两家大型能源企业 Orlen 和 Tauron 近日先后遭遇网络攻击，导致部分业务运营受到影响，客户数据也可能遭到泄露。公开信息显示，Orlen 是中东欧地区最大的综合能源集团，业务涵盖油气开采、炼油、石化、电力生产及燃油零售，在 7 个国家运营着 7 座炼油厂和约 3,500 座加油站，年营收约 712 亿美元（IT之家注：现汇率约合 4,777.73 亿元人民币）。Orlen 于当地时间昨日发布公告称，公司基础设施遭遇严重网络攻击。尽管旗下炼油厂和能源设施仍正常运行，但部分 Orlen 加油站的银行卡支付业务受到影响。约 8 小时后，公司表示已恢复燃油从油库向外配送，但所有电子系统预计仍需逐步恢复。另一家能源企业 Tauron 也披露了类似安全事件。攻击者未经授权访问了其销售子公司 TAURON Sprzedaż 和 TAURON Sprzedaż GZE 使用的 IT 系统。为控制威胁并保护客户数据，Tauron 已暂时关闭相关客户服务业务。公开信息显示，Tauron Polska Energi",
+      "source": "ITHome",
+      "source_authority": 0.75,
+      "date": "2026-12-19",
+      "score": 0.7575
+    },
+    {
+      "title": "父女联手打响声誉保卫战：黄仁勋女儿现身英伟达 GTC 大会，宣告“黄氏家族回来了”",
+      "url": "https://www.ithome.com/1/044/388.htm",
+      "summary": "IT之家 12 月 19 日消息，彭博社今天（12 月 19 日）发布博文，报道称在 12 月初在美国华盛顿召开的 GTC 大会上，除了英伟达首席执行官黄仁勋“突袭”外，其女儿黄敏珊（Madison Huang）逊同样成为现场焦点。IT之家附上相关截图如下：报道称黄仁勋在一场座谈会上临时露面后，黄敏珊带队走进展厅。她身边有安保人员、市场团队和多位公司高管，其中包括她的弟弟黄胜斌（Spencer Huang）。巡场期间，她公开与合作伙伴合影，并与参会者交流。彭博社认为，这一系列举动意在向外界传递“黄氏家族回归”的信号。彭博社将这次亮相称为“魅力攻势”，认为这是黄氏家族在风波中重塑黄仁勋声望与地位的一次尝试。",
+      "detail": "IT之家 12 月 19 日消息，彭博社今天（12 月 19 日）发布博文，报道称在 12 月初在美国华盛顿召开的 GTC 大会上，除了英伟达首席执行官黄仁勋“突袭”外，其女儿黄敏珊（Madison Huang）逊同样成为现场焦点。IT之家附上相关截图如下：报道称黄仁勋在一场座谈会上临时露面后，黄敏珊带队走进展厅。她身边有安保人员、市场团队和多位公司高管，其中包括她的弟弟黄胜斌（Spencer Huang）。巡场期间，她公开与合作伙伴合影，并与参会者交流。彭博社认为，这一系列举动意在向外界传递“黄氏家族回归”的信号。彭博社将这次亮相称为“魅力攻势”，认为这是黄氏家族在风波中重塑黄仁勋声望与地位的一次尝试。",
+      "source": "ITHome",
+      "source_authority": 0.75,
+      "date": "2026-12-19",
+      "score": 0.7325
+    },
+    {
+      "title": "BEOL-Compatible 3D Integration Of Perovskite Optoelectronics (ETH Zurich, Empa, Emory)",
+      "url": "https://semiengineering.com/beol-compatible-3d-integration-of-perovskite-optoelectronics-eth-zurich-empa-emory/",
+      "summary": "Researchers at ETH Zurich, Empa, and Emory University published a technical paper titled “Three-dimensional perovskite integration for monolithic vertically stacked optoelectronic devices.” Abstract Excerpt: “Three-dimensional integration of thin-film semiconductors enables compact, multifunctional optoelectronic architectures for photodetectors, light-emitting diodes and memory devices. Yet, such integration has remained limited by the lack of fabrication approaches that support... » read more",
+      "detail": "Researchers at ETH Zurich, Empa, and Emory University published a technical paper titled “Three-dimensional perovskite integration for monolithic vertically stacked optoelectronic devices.” Abstract Excerpt: “Three-dimensional integration of thin-film semiconductors enables compact, multifunctional optoelectronic architectures for photodetectors, light-emitting diodes and memory devices. Yet, such integration has remained limited by the lack of fabrication approaches that support... » read more",
+      "source": "SemiEngineering",
+      "source_authority": 0.85,
+      "date": "2026-12-19",
+      "score": 0.675
+    },
+    {
+      "title": "Yield-Aware I/O Placement Optimization For Hybrid-Bonded Chiplets (UCLA, imec)",
+      "url": "https://semiengineering.com/yield-aware-i-o-placement-optimization-for-hybrid-bonded-chiplets-ucla-imec/",
+      "summary": "Researchers at UCLA and imec published “Yield-Aware I/O Planning for Hybrid-Bonded Chiplets.” Abstract excerpt “As semiconductor integration evolves toward 3D-stacked chiplet architectures with increasing numbers of individual dies, bonding yield has become a critical issue. This paper augments a bonding yield model with electrostatic discharge (ESD) risk, die edge defect, and mechanical stress models, and... » read more\nThe post Yield-Aware I/O Placement Optimization For Hybrid-Bonded Chiplets",
+      "detail": "Researchers at UCLA and imec published “Yield-Aware I/O Planning for Hybrid-Bonded Chiplets.” Abstract excerpt “As semiconductor integration evolves toward 3D-stacked chiplet architectures with increasing numbers of individual dies, bonding yield has become a critical issue. This paper augments a bonding yield model with electrostatic discharge (ESD) risk, die edge defect, and mechanical stress models, and... » read more\nThe post Yield-Aware I/O Placement Optimization For Hybrid-Bonded Chiplets",
+      "source": "SemiEngineering",
+      "source_authority": 0.85,
+      "date": "2026-12-19",
+      "score": 0.675
+    },
+    {
+      "title": "Nvidia’s Board Tells Congress It Had to Bring Jensen Huang Back",
+      "url": "https://www.nytimes.com/2026/12/18/technology/nvidia-board-congress-letter-jensen-huang.html",
+      "summary": "In a letter to Senator Cory Booker, the company explained why the embattled executive quickly returned, while detailing some interactions with Trump administration officials.",
+      "detail": "In a letter to Senator Cory Booker, the company explained why the embattled executive quickly returned, while detailing some interactions with Trump administration officials.",
+      "source": "NYT",
+      "source_authority": 0.9,
+      "date": "2026-12-19",
+      "score": 0.67
+    }
+  ],
+  "category4": [
+    {
+      "title": "文远知行启动右舵版 Robotaxi 自动驾驶出租车量产，首批车辆将面向新加坡及中国香港市场",
+      "url": "https://www.ithome.com/1/044/397.htm",
+      "summary": "IT之家 12 月 19 日消息，文远知行（WeRide）宣布，已启动右舵版 Robotaxi 自动驾驶出租车的量产工作。该车型基于与吉利远程合作打造的 GXR 车型开发，首批车辆将面向新加坡和中国香港市场。据介绍，右舵版 GXR 针对靠左行驶地区的交通环境进行了专门调整，将驾驶座移至车辆右侧，同时把侧滑门调整至左侧，方便乘客从靠近路边的一侧上下车。新车还保留了无 B 柱设计，能够提供更宽敞的上下车开口，方便乘客进出。尽管左右舵版本在车辆布局上有所区别，但两者共用硬件、软件以及文远知行端到端 AI 自动驾驶模型。这种设计有助于减少针对不同市场重新开发车型所需的工程投入，加快产品在海外市场的部署速度。生产方面，GXR 目前与普通乘用车在同一生产线上组装，生产线满负荷运行时，每隔 5 分钟即可下线一辆新车。文远知行表示，相比此前的生产方式，采用工厂预装模式能够将生产效率提升至原来的近 20 倍。文远知行预计，到 2027 年，右舵版 Robotaxi 上路规模将达到 200 至 300 辆，并计划在 2032 年前将相关车型的潜在部署规模扩大至数万辆。除新加坡和中国香港外，文远知行还将英国",
+      "detail": "IT之家 12 月 19 日消息，文远知行（WeRide）宣布，已启动右舵版 Robotaxi 自动驾驶出租车的量产工作。该车型基于与吉利远程合作打造的 GXR 车型开发，首批车辆将面向新加坡和中国香港市场。据介绍，右舵版 GXR 针对靠左行驶地区的交通环境进行了专门调整，将驾驶座移至车辆右侧，同时把侧滑门调整至左侧，方便乘客从靠近路边的一侧上下车。新车还保留了无 B 柱设计，能够提供更宽敞的上下车开口，方便乘客进出。尽管左右舵版本在车辆布局上有所区别，但两者共用硬件、软件以及文远知行端到端 AI 自动驾驶模型。这种设计有助于减少针对不同市场重新开发车型所需的工程投入，加快产品在海外市场的部署速度。生产方面，GXR 目前与普通乘用车在同一生产线上组装，生产线满负荷运行时，每隔 5 分钟即可下线一辆新车。文远知行表示，相比此前的生产方式，采用工厂预装模式能够将生产效率提升至原来的近 20 倍。文远知行预计，到 2027 年，右舵版 Robotaxi 上路规模将达到 200 至 300 辆，并计划在 2032 年前将相关车型的潜在部署规模扩大至数万辆。除新加坡和中国香港外，文远知行还将英国",
+      "source": "ITHome",
+      "source_authority": 0.75,
+      "date": "2026-12-19",
+      "score": 0.86
+    },
+    {
+      "title": "Boston Dynamics targets 2x speed improvement after Atlas pilot",
+      "url": "https://www.therobotreport.com/boston-dynamics-targets-2x-speed-improvement-after-atlas-pilot/",
+      "summary": "Boston Dynamics’ Atlas reached 98% parts-sequencing completion at Hyundai’s Georgia plant, though it ran twice too slowly and needed human help.\nThe post Boston Dynamics targets 2x speed improvement after Atlas pilot appeared first on The Robot Report.",
+      "detail": "Boston Dynamics’ Atlas reached 98% parts-sequencing completion at Hyundai’s Georgia plant, though it ran twice too slowly and needed human help.\nThe post Boston Dynamics targets 2x speed improvement after Atlas pilot appeared first on The Robot Report.",
+      "source": "The Robot Report",
+      "source_authority": 0.85,
+      "date": "2026-12-19",
+      "score": 0.85
+    },
+    {
+      "title": "两个Meta华人大牛仿真RSI创业，一手机器人《献给爱丽丝》上万点赞",
+      "url": "https://www.qbitai.com/2026/12/517873.html",
+      "summary": "",
+      "detail": "",
+      "source": "量子位",
+      "source_authority": 0.85,
+      "date": "2026-12-18",
+      "score": 0.61
+    }
+  ]
+}
