@@ -2,6 +2,17 @@
   "date": "2026-12-19",
   "category1": [
     {
+      "title": "拒绝让 AI 造出“脱缰野马”：Claude 下一代 Opus 不再帮你研究大模型预训练",
+      "url": "https://www.ithome.com/1/044/408.htm",
+      "summary": "IT之家 12 月 19 日消息，Anthropic 昨日（12 月 18 日）发布博文，宣布在 AI 研究领域扩大对 Claude 的安全限制：从下一代 Opus 模型起，将屏蔽大语言模型预训练相关研究。Anthropic 联合创始人萨姆 · 麦坎德利什（Sam McCandlish）宣布从下一代 Opus 模型起，Claude 将屏蔽 LLM 预训练数据、分词器、模型架构、优化器及扩展规律等方向的工作，覆盖所有模型规模。同时，自 Claude Fable 5.2 发布以来，Anthropic 已对公开发布的模型做了针对性训练调整，以放缓新模型在 LLM 研发能力上的提升速度。两项措施的目标，是让公开模型在该领域的能力不明显超出 Claude Opus 5.5。Anthropic 强调，并非封锁所有 AI 研究。金融模型、推荐系统、反欺诈等非 LLM 的编程和机器学习工作不受影响。屏蔽会对用户可见，被拦截的任务将自动回退到较早的 Claude 模型，API 开发者可自行选择启用。麦坎德利什在文中解释了限制的原因。他说，“算力倍增器”是算法层面的改进，能让模型用更少的芯片训练出同等水平",
+      "short_summary": "IT之家 12 月 19 日消息，Anthropic 昨日（12 月 18 日）发布博文，宣布在 AI 研究领域扩大对 ",
+      "detail": "IT之家 12 月 19 日消息，Anthropic 昨日（12 月 18 日）发布博文，宣布在 AI 研究领域扩大对 Claude 的安全限制：从下一代 Opus 模型起，将屏蔽大语言模型预训练相关研究。Anthropic 联合创始人萨姆 · 麦坎德利什（Sam McCandlish）宣布从下一代 Opus 模型起，Claude 将屏蔽 LLM 预训练数据、分词器、模型架构、优化器及扩展规律等方向的工作，覆盖所有模型规模。同时，自 Claude Fable 5.2 发布以来，Anthropic 已对公开发布的模型做了针对性训练调整，以放缓新模型在 LLM 研发能力上的提升速度。两项措施的目标，是让公开模型在该领域的能力不明显超出 Claude Opus 5.5。Anthropic 强调，并非封锁所有 AI 研究。金融模型、推荐系统、反欺诈等非 LLM 的编程和机器学习工作不受影响。屏蔽会对用户可见，被拦截的任务将自动回退到较早的 Claude 模型，API 开发者可自行选择启用。麦坎德利什在文中解释了限制的原因。他说，“算力倍增器”是算法层面的改进，能让模型用更少的芯片训练出同等水平",
+      "source": "ITHome",
+      "source_authority": 0.75,
+      "date": "2026-12-19",
+      "score": 0.9375
+    },
+    {
       "title": "The shocking methane math of the data center boom",
       "url": "https://www.technologyreview.com/2026/12/18/1154010/the-shocking-methane-math-of-the-data-center-development-boom/",
       "summary": "In the race to secure AI computing power, some of the biggest tech companies are counting on a type of gas engine that could substantially boost emissions of methane, a powerful greenhouse gas. Developers of large data centers that are or were set to provide computing resources to Anthropic, Google, Meta, and OpenAI plan to…",
@@ -11,6 +22,17 @@
       "source_authority": 0.9,
       "date": "2026-12-18",
       "score": 0.9175
+    },
+    {
+      "title": "OpenAI 携手 Etched 芯片，让 DeepSeek-V3.1 AI 解码速度最高提升 116%",
+      "url": "https://www.ithome.com/1/044/481.htm",
+      "summary": "IT之家 12 月 19 日消息，OpenAI 昨日（12 月 18 日）发布博文，宣布联合芯片公司 Etched，优化 Kimi-K3 2.8T、DeepSeek-V3.1 671B 等模型的推理表现，解码性能最高提升 116%。Etched 是一家美国 AI 推理芯片初创公司，2022 年成立，总部在加州圣何塞。它的路线是放弃 GPU 的通用性，专门为大模型推理做硬件。IT之家援引博文介绍，开发者过去为一款新芯片开发和优化内核，必须先吃透目标硬件，再在内核工程上反复打磨细节。这类工作历来依赖专家经验，团队往往要花上数周甚至数月。而在最新联合研究成果中，研究人员只需要向模型提供 Etched 编程模型与架构的文档，且不需要没有额外的专门训练。模型据此自动写出数值精确的 Kimi-K3 门控 MLA 内核，这个内核与参考结果的余弦相似度超过 0.999。门控 MLA 是 Kimi-K3 模型里的一种注意力计算方式，“门控”指它带有门控机制。注意力计算是大模型推理里最耗时的部分之一，所以这个内核很关键。原文用“余弦相似度”来衡量 AI 编写的内核数值是否精准，是比较两组数字方向有多接近的",
+      "short_summary": "IT之家 12 月 19 日消息，OpenAI 昨日（12 月 18 日）发布博文，宣布联合芯片公司 Etched，优化",
+      "detail": "IT之家 12 月 19 日消息，OpenAI 昨日（12 月 18 日）发布博文，宣布联合芯片公司 Etched，优化 Kimi-K3 2.8T、DeepSeek-V3.1 671B 等模型的推理表现，解码性能最高提升 116%。Etched 是一家美国 AI 推理芯片初创公司，2022 年成立，总部在加州圣何塞。它的路线是放弃 GPU 的通用性，专门为大模型推理做硬件。IT之家援引博文介绍，开发者过去为一款新芯片开发和优化内核，必须先吃透目标硬件，再在内核工程上反复打磨细节。这类工作历来依赖专家经验，团队往往要花上数周甚至数月。而在最新联合研究成果中，研究人员只需要向模型提供 Etched 编程模型与架构的文档，且不需要没有额外的专门训练。模型据此自动写出数值精确的 Kimi-K3 门控 MLA 内核，这个内核与参考结果的余弦相似度超过 0.999。门控 MLA 是 Kimi-K3 模型里的一种注意力计算方式，“门控”指它带有门控机制。注意力计算是大模型推理里最耗时的部分之一，所以这个内核很关键。原文用“余弦相似度”来衡量 AI 编写的内核数值是否精准，是比较两组数字方向有多接近的",
+      "source": "ITHome",
+      "source_authority": 0.75,
+      "date": "2026-12-19",
+      "score": 0.9125
     },
     {
       "title": "谷歌 Gemini Helium 跑分出炉：AI 性能追平 Claude Opus 5.5、成本只要 1/3 左右",
@@ -35,17 +57,6 @@
       "score": 0.9075
     },
     {
-      "title": "GPT-6.3 Astra 救回全盘数据：从 497 个签名里匹配 10 个文件，成功解开电脑 BitLocker 死局",
-      "url": "https://www.ithome.com/1/044/382.htm",
-      "summary": "IT之家 12 月 19 日消息，开发者 Anjula Hettige 昨日（12 月 18 日）在 X 平台发布推文，称其调用 OpenAI 的 GPT-6.3 Astra 模型，帮朋友的华硕笔记本找回了系统访问权限。这台问题笔记本在重置 BIOS 之后触发了 BitLocker 锁定，但由于没有恢复密钥，导致该笔记本处于无法使用状态。BitLocker 会绑定解锁密钥与 TPM 安全芯片，开机时会校验系统安全设置的数字指纹。在 BIOS 恢复出厂设置后，微软安全更新记录被清除，指纹随之不再匹配。Hettige 在 Mac 设备上调用 GPT-6.3 Astra 模型分析，并向它提供了错误界面照片和导出的安全设置。AI 识别出 3 个缺失的微软安全证书，补上后设备仍被锁定，报错转为 DBX 禁止列表问题。AI 随后检索旧版 Windows 更新存档，编写代码测试不同的更新组合，并模拟 BIOS 对 497 个签名的分组方式。它最终找到一组 10 个文件的更新序列，与错误界面显示的部分哈希值吻合，还从安装介质和更新补丁中提取了 3 个缺失文件。Hettige 把文件存入 SD 卡，按",
-      "short_summary": "IT之家 12 月 19 日消息，开发者 Anjula Hettige 昨日（12 月 18 日）在 X 平台发布推文，",
-      "detail": "IT之家 12 月 19 日消息，开发者 Anjula Hettige 昨日（12 月 18 日）在 X 平台发布推文，称其调用 OpenAI 的 GPT-6.3 Astra 模型，帮朋友的华硕笔记本找回了系统访问权限。这台问题笔记本在重置 BIOS 之后触发了 BitLocker 锁定，但由于没有恢复密钥，导致该笔记本处于无法使用状态。BitLocker 会绑定解锁密钥与 TPM 安全芯片，开机时会校验系统安全设置的数字指纹。在 BIOS 恢复出厂设置后，微软安全更新记录被清除，指纹随之不再匹配。Hettige 在 Mac 设备上调用 GPT-6.3 Astra 模型分析，并向它提供了错误界面照片和导出的安全设置。AI 识别出 3 个缺失的微软安全证书，补上后设备仍被锁定，报错转为 DBX 禁止列表问题。AI 随后检索旧版 Windows 更新存档，编写代码测试不同的更新组合，并模拟 BIOS 对 497 个签名的分组方式。它最终找到一组 10 个文件的更新序列，与错误界面显示的部分哈希值吻合，还从安装介质和更新补丁中提取了 3 个缺失文件。Hettige 把文件存入 SD 卡，按",
-      "source": "ITHome",
-      "source_authority": 0.75,
-      "date": "2026-12-19",
-      "score": 0.8975
-    },
-    {
       "title": "ChatGPT’s Skydive voice control is now on Windows",
       "url": "https://www.theverge.com/ai-artificial-intelligence/1059712/openai-chatgpt-skydive-windows-voice-control",
       "summary": "OpenAI just launched its Skydive voice control mode for computers on macOS earlier this week, but it's now available on the ChatGPT desktop app for Windows, OpenAI announced today. The company is also opening up Skydive access to more affordable ChatGPT plans, at least temporarily; the feature initially launched for Pro plans (which start at […]",
@@ -66,17 +77,6 @@
       "source_authority": 0.9,
       "date": "2026-12-18",
       "score": 0.8675
-    },
-    {
-      "title": "影响约 19 分钟：Claude Mythos 5.2 AI 模型昨日报告错误率上升问题",
-      "url": "https://www.ithome.com/1/044/394.htm",
-      "summary": "IT之家 12 月 19 日消息，根据 Anthropic 状态页面显示，Claude Mythos 5.2 和 Claude Fable 5.2 两款模型昨日出现错误率上升问题，持续约 51 分钟，目前已经修复。IT之家附上本次问题事件时间情况如下：事件协调世界时 (12 月 18 日)北京时间影响开始15:0812 月 18 日 23:08已确认（Identified）15:2712 月 18 日 23:27影响结束15:2712 月 18 日 23:27监控（Monitoring）15:3212 月 18 日 23:32已解决（Resolved）15:5912 月 18 日 23:59官方公布的影响时间是 15:08 到 15:27 UTC，也就是北京时间 23:08 到 23:27，共约 19 分钟。从 15:08 影响开始到 15:59 状态页标记已解决，状态页上的事件周期共 51 分钟，其中包括 15:27 之后部署修复和监控恢复的时间。对于依赖 Claude 模型开展开发、写作与自动化工作流的用户而言，故障期间可能遇到请求失败或响应异常等情况。",
-      "short_summary": "IT之家 12 月 19 日消息，根据 Anthropic 状态页面显示，Claude Mythos 5.2 和 Cla",
-      "detail": "IT之家 12 月 19 日消息，根据 Anthropic 状态页面显示，Claude Mythos 5.2 和 Claude Fable 5.2 两款模型昨日出现错误率上升问题，持续约 51 分钟，目前已经修复。IT之家附上本次问题事件时间情况如下：事件协调世界时 (12 月 18 日)北京时间影响开始15:0812 月 18 日 23:08已确认（Identified）15:2712 月 18 日 23:27影响结束15:2712 月 18 日 23:27监控（Monitoring）15:3212 月 18 日 23:32已解决（Resolved）15:5912 月 18 日 23:59官方公布的影响时间是 15:08 到 15:27 UTC，也就是北京时间 23:08 到 23:27，共约 19 分钟。从 15:08 影响开始到 15:59 状态页标记已解决，状态页上的事件周期共 51 分钟，其中包括 15:27 之后部署修复和监控恢复的时间。对于依赖 Claude 模型开展开发、写作与自动化工作流的用户而言，故障期间可能遇到请求失败或响应异常等情况。",
-      "source": "ITHome",
-      "source_authority": 0.75,
-      "date": "2026-12-19",
-      "score": 0.86
     },
     {
       "title": "Anthropic paid UK staff £1.2m on average last year",
@@ -114,17 +114,6 @@
   ],
   "category2": [
     {
-      "title": "Plus 用户每周 1 小时体验：ChatGPT 语音控电脑功能 Skydive 登陆微软 Win10/Win11",
-      "url": "https://www.ithome.com/1/044/391.htm",
-      "summary": "IT之家 12 月 19 日消息，@ChatGPT 今天（12 月 19 日）在 X 平台发布推文，宣布扩展 Skydive 语音控制模式，在 macOS 系统之外，现已支持微软 Windows 10/Windows 11 系统。OpenAI 于 12 月 14 日推出 Skydive 电脑交互体验，上线初期仅限于苹果 macOS 系统，用户用语音或文字下指令后，它就能在桌面上点击、输入和浏览，速度比 ChatGPT 原有的电脑操作功能快 10 倍以上。在开放范围上，Skydive 最初仅面向 Pro 套餐（每月 100 美元（IT之家注：现汇率约合 671 元人民币）起）和 Business Premium 用户。OpenAI 此次临时放宽限制：截至 1 月 2 日前，ChatGPT Plus（每月 20 美元（现汇率约合 134.2 元人民币））和 Business Standard 套餐的订阅用户，每周可免费试用一小时。",
-      "short_summary": "IT之家 12 月 19 日消息，@ChatGPT 今天（12 月 19 日）在 X 平台发布推文，宣布扩展 Skydi",
-      "detail": "IT之家 12 月 19 日消息，@ChatGPT 今天（12 月 19 日）在 X 平台发布推文，宣布扩展 Skydive 语音控制模式，在 macOS 系统之外，现已支持微软 Windows 10/Windows 11 系统。OpenAI 于 12 月 14 日推出 Skydive 电脑交互体验，上线初期仅限于苹果 macOS 系统，用户用语音或文字下指令后，它就能在桌面上点击、输入和浏览，速度比 ChatGPT 原有的电脑操作功能快 10 倍以上。在开放范围上，Skydive 最初仅面向 Pro 套餐（每月 100 美元（IT之家注：现汇率约合 671 元人民币）起）和 Business Premium 用户。OpenAI 此次临时放宽限制：截至 1 月 2 日前，ChatGPT Plus（每月 20 美元（现汇率约合 134.2 元人民币））和 Business Standard 套餐的订阅用户，每周可免费试用一小时。",
-      "source": "ITHome",
-      "source_authority": 0.75,
-      "date": "2026-12-19",
-      "score": 0.9325
-    },
-    {
       "title": "Chip Industry Week In Review",
       "url": "https://semiengineering.com/chip-industry-week-in-review-168/",
       "summary": "IEDM pushes scaling limits; U.S. chip investments surge; fab AI agents; Micron’s earnings, partnerships; new export controls on BPD; optical interconnect deals; how AI agents stack up in chip design; H-1B wage hikes; RISC-V goes global.\nThe post Chip Industry Week In Review appeared first on Semiconductor Engineering.",
@@ -147,15 +136,15 @@
       "score": 0.81
     },
     {
-      "title": "全美首个末端配送新规落地：纽约通过《配送保护法案》保障工人权益，亚马逊警告市民运费将涨最高 5 美元",
-      "url": "https://www.ithome.com/1/044/384.htm",
-      "summary": "IT之家 12 月 19 日消息，美国纽约市议会在当地时间周四以 41 票赞成、8 票反对的结果通过《配送保护法案（Delivery Protection Act）》，令纽约成为了美国首个针对末端配送（Last-mile Delivery）业务实施专项监管的城市。据报道，相应《法案》要求亚马逊等大型企业加强对末端配送业务的管理，包括为当地配送站点申请政府颁发的许可证，并为配送人员提供安全培训，同时直接承担配送过程中的道路安全责任。此外，新规还对亚马逊与第三方配送承包商之间的关系作出限制。在不直接雇佣配送司机的情况下，亚马逊不得继续干预第三方承包商的配送路线安排，也不能决定相关人员的招聘和解雇事宜。根据法案安排，相关规定将逐步实施，并在 2028 年前完成过渡。亚马逊仍有多种方式维持当地配送业务，包括将司机转为公司正式员工、允许独立配送企业自主运营、继续使用 UPS 和 FedEx 等第三方物流服务商，或者依靠 Amazon Flex 众包配送平台。无论采用哪种模式，新规都要求实际负责配送业务的企业承担相应安全责任，避免企业通过层层转包将责任推给下游承包商。对于普通消费者而言，最受关注的",
-      "short_summary": "IT之家 12 月 19 日消息，美国纽约市议会在当地时间周四以 41 票赞成、8 票反对的结果通过《配送保护法案（De",
-      "detail": "IT之家 12 月 19 日消息，美国纽约市议会在当地时间周四以 41 票赞成、8 票反对的结果通过《配送保护法案（Delivery Protection Act）》，令纽约成为了美国首个针对末端配送（Last-mile Delivery）业务实施专项监管的城市。据报道，相应《法案》要求亚马逊等大型企业加强对末端配送业务的管理，包括为当地配送站点申请政府颁发的许可证，并为配送人员提供安全培训，同时直接承担配送过程中的道路安全责任。此外，新规还对亚马逊与第三方配送承包商之间的关系作出限制。在不直接雇佣配送司机的情况下，亚马逊不得继续干预第三方承包商的配送路线安排，也不能决定相关人员的招聘和解雇事宜。根据法案安排，相关规定将逐步实施，并在 2028 年前完成过渡。亚马逊仍有多种方式维持当地配送业务，包括将司机转为公司正式员工、允许独立配送企业自主运营、继续使用 UPS 和 FedEx 等第三方物流服务商，或者依靠 Amazon Flex 众包配送平台。无论采用哪种模式，新规都要求实际负责配送业务的企业承担相应安全责任，避免企业通过层层转包将责任推给下游承包商。对于普通消费者而言，最受关注的",
+      "title": "支持 AI Agent 管理网盘：夸克 SVIP 年末 8.5 元 / 月低过 11.11",
+      "url": "https://www.ithome.com/1/044/467.htm",
+      "summary": "夸克 SVIP 年卡官方定价 300 元，日常大促价 158 元 / 年、25 元 / 月。今日双年卡 + 15 天卡仅需 208 元，折合 8.5 元 / 月，每年仅需 101.9 元：天猫夸克网盘 SVIP 超级会员 2 年卡 赠 15 天卡折后 208 元直达链接夸克目前已经支持 AI Agent 管理网盘，接入后，直接在你的 AI 助手（比如千问、Codex 等）对话框里下指令就行。例如有些资源，很多网盘链接都是失效的，自己一个一个翻太麻烦，用 AI 则没有这些烦恼。一句指令就能一次性查验几百个链接，直到找到有效的网盘资源，直接转存网盘。整个过程仅需一句话，非常方便，有兴趣的小伙伴们可以试试看。会员权益天猫夸克网盘 SVIP 超级会员 2 年卡 赠 15 天卡折后 208 元直达链接",
+      "short_summary": "夸克 SVIP 年卡官方定价 300 元，日常大促价 158 元 / 年、25 元 / 月。今日双年卡 + 15 天卡仅",
+      "detail": "夸克 SVIP 年卡官方定价 300 元，日常大促价 158 元 / 年、25 元 / 月。今日双年卡 + 15 天卡仅需 208 元，折合 8.5 元 / 月，每年仅需 101.9 元：天猫夸克网盘 SVIP 超级会员 2 年卡 赠 15 天卡折后 208 元直达链接夸克目前已经支持 AI Agent 管理网盘，接入后，直接在你的 AI 助手（比如千问、Codex 等）对话框里下指令就行。例如有些资源，很多网盘链接都是失效的，自己一个一个翻太麻烦，用 AI 则没有这些烦恼。一句指令就能一次性查验几百个链接，直到找到有效的网盘资源，直接转存网盘。整个过程仅需一句话，非常方便，有兴趣的小伙伴们可以试试看。会员权益天猫夸克网盘 SVIP 超级会员 2 年卡 赠 15 天卡折后 208 元直达链接",
       "source": "ITHome",
       "source_authority": 0.75,
       "date": "2026-12-19",
-      "score": 0.7575
+      "score": 0.71
     },
     {
       "title": "Agentic AI For Root Cause Analysis In Semiconductor Manufacturing (Google, Micron)",
@@ -215,17 +204,6 @@
   ],
   "category3": [
     {
-      "title": "Retroid 官宣 Pocket Flip 3 游戏掌机，转轴结构迎来重新设计",
-      "url": "https://www.ithome.com/1/044/389.htm",
-      "summary": "IT之家 12 月 19 日消息，掌机厂商 Retroid 现已官宣旗下 Pocket Flip 3 游戏掌机，新机主要在转轴结构等细节上进行了重新设计，目前官方尚未公布相应产品具体硬件配置、售价及上市时间。此次外观设计中比较明显的变化是转轴结构。Pocket Flip 3 采用了全新的小型化转轴组件。除此之外，新机的按键及摇杆布局整体上与上一代 Pocket Flip 2 比较接近。具体来看，该机采用白色机身，配备彩色 ABXY 按键、使用左右对称布局双摇杆，摇杆区同时带有 LED 氛围灯，USB-C 接口和 3.5mm 耳机接口均位于底部边缘。作为参考，Retroid Pocket Flip 2 搭载高通骁龙 865 处理器，集成 Adreno 650 GPU，配备一块 5.5 英寸 1920 × 1080 分辨率 60Hz AMOLED 屏幕，分辨率为，同时支持主动散热，内置 5000mAh 电池。",
-      "short_summary": "IT之家 12 月 19 日消息，掌机厂商 Retroid 现已官宣旗下 Pocket Flip 3 游戏掌机，新机主要",
-      "detail": "IT之家 12 月 19 日消息，掌机厂商 Retroid 现已官宣旗下 Pocket Flip 3 游戏掌机，新机主要在转轴结构等细节上进行了重新设计，目前官方尚未公布相应产品具体硬件配置、售价及上市时间。此次外观设计中比较明显的变化是转轴结构。Pocket Flip 3 采用了全新的小型化转轴组件。除此之外，新机的按键及摇杆布局整体上与上一代 Pocket Flip 2 比较接近。具体来看，该机采用白色机身，配备彩色 ABXY 按键、使用左右对称布局双摇杆，摇杆区同时带有 LED 氛围灯，USB-C 接口和 3.5mm 耳机接口均位于底部边缘。作为参考，Retroid Pocket Flip 2 搭载高通骁龙 865 处理器，集成 Adreno 650 GPU，配备一块 5.5 英寸 1920 × 1080 分辨率 60Hz AMOLED 屏幕，分辨率为，同时支持主动散热，内置 5000mAh 电池。",
-      "source": "ITHome",
-      "source_authority": 0.75,
-      "date": "2026-12-19",
-      "score": 0.86
-    },
-    {
       "title": "A Kill Switch for AI Chips Is a Security Nightmare",
       "url": "https://www.wired.com/story/a-kill-switch-for-ai-chips-is-a-security-nightmare/",
       "summary": "The US government is considering a mandate that would brick AI chips if they cross into blacklisted territories. Security experts (and Nvidia) hate the idea.",
@@ -235,28 +213,6 @@
       "source_authority": 0.85,
       "date": "2026-12-19",
       "score": 0.815
-    },
-    {
-      "title": "加油站刷卡瘫痪、客户数据面临泄露：波兰两大能源巨头先后遭遇网络攻击，政府启动危机应对机制",
-      "url": "https://www.ithome.com/1/044/373.htm",
-      "summary": "IT之家 12 月 19 日消息，据外媒 BleepingComputer 报道，波兰两家大型能源企业 Orlen 和 Tauron 近日先后遭遇网络攻击，导致部分业务运营受到影响，客户数据也可能遭到泄露。公开信息显示，Orlen 是中东欧地区最大的综合能源集团，业务涵盖油气开采、炼油、石化、电力生产及燃油零售，在 7 个国家运营着 7 座炼油厂和约 3,500 座加油站，年营收约 712 亿美元（IT之家注：现汇率约合 4,777.73 亿元人民币）。Orlen 于当地时间昨日发布公告称，公司基础设施遭遇严重网络攻击。尽管旗下炼油厂和能源设施仍正常运行，但部分 Orlen 加油站的银行卡支付业务受到影响。约 8 小时后，公司表示已恢复燃油从油库向外配送，但所有电子系统预计仍需逐步恢复。另一家能源企业 Tauron 也披露了类似安全事件。攻击者未经授权访问了其销售子公司 TAURON Sprzedaż 和 TAURON Sprzedaż GZE 使用的 IT 系统。为控制威胁并保护客户数据，Tauron 已暂时关闭相关客户服务业务。公开信息显示，Tauron Polska Energi",
-      "short_summary": "IT之家 12 月 19 日消息，据外媒 BleepingComputer 报道，波兰两家大型能源企业 Orlen 和 ",
-      "detail": "IT之家 12 月 19 日消息，据外媒 BleepingComputer 报道，波兰两家大型能源企业 Orlen 和 Tauron 近日先后遭遇网络攻击，导致部分业务运营受到影响，客户数据也可能遭到泄露。公开信息显示，Orlen 是中东欧地区最大的综合能源集团，业务涵盖油气开采、炼油、石化、电力生产及燃油零售，在 7 个国家运营着 7 座炼油厂和约 3,500 座加油站，年营收约 712 亿美元（IT之家注：现汇率约合 4,777.73 亿元人民币）。Orlen 于当地时间昨日发布公告称，公司基础设施遭遇严重网络攻击。尽管旗下炼油厂和能源设施仍正常运行，但部分 Orlen 加油站的银行卡支付业务受到影响。约 8 小时后，公司表示已恢复燃油从油库向外配送，但所有电子系统预计仍需逐步恢复。另一家能源企业 Tauron 也披露了类似安全事件。攻击者未经授权访问了其销售子公司 TAURON Sprzedaż 和 TAURON Sprzedaż GZE 使用的 IT 系统。为控制威胁并保护客户数据，Tauron 已暂时关闭相关客户服务业务。公开信息显示，Tauron Polska Energi",
-      "source": "ITHome",
-      "source_authority": 0.75,
-      "date": "2026-12-19",
-      "score": 0.7575
-    },
-    {
-      "title": "父女联手打响声誉保卫战：黄仁勋女儿现身英伟达 GTC 大会，宣告“黄氏家族回来了”",
-      "url": "https://www.ithome.com/1/044/388.htm",
-      "summary": "IT之家 12 月 19 日消息，彭博社今天（12 月 19 日）发布博文，报道称在 12 月初在美国华盛顿召开的 GTC 大会上，除了英伟达首席执行官黄仁勋“突袭”外，其女儿黄敏珊（Madison Huang）逊同样成为现场焦点。IT之家附上相关截图如下：报道称黄仁勋在一场座谈会上临时露面后，黄敏珊带队走进展厅。她身边有安保人员、市场团队和多位公司高管，其中包括她的弟弟黄胜斌（Spencer Huang）。巡场期间，她公开与合作伙伴合影，并与参会者交流。彭博社认为，这一系列举动意在向外界传递“黄氏家族回归”的信号。彭博社将这次亮相称为“魅力攻势”，认为这是黄氏家族在风波中重塑黄仁勋声望与地位的一次尝试。",
-      "short_summary": "IT之家 12 月 19 日消息，彭博社今天（12 月 19 日）发布博文，报道称在 12 月初在美国华盛顿召开的 GT",
-      "detail": "IT之家 12 月 19 日消息，彭博社今天（12 月 19 日）发布博文，报道称在 12 月初在美国华盛顿召开的 GTC 大会上，除了英伟达首席执行官黄仁勋“突袭”外，其女儿黄敏珊（Madison Huang）逊同样成为现场焦点。IT之家附上相关截图如下：报道称黄仁勋在一场座谈会上临时露面后，黄敏珊带队走进展厅。她身边有安保人员、市场团队和多位公司高管，其中包括她的弟弟黄胜斌（Spencer Huang）。巡场期间，她公开与合作伙伴合影，并与参会者交流。彭博社认为，这一系列举动意在向外界传递“黄氏家族回归”的信号。彭博社将这次亮相称为“魅力攻势”，认为这是黄氏家族在风波中重塑黄仁勋声望与地位的一次尝试。",
-      "source": "ITHome",
-      "source_authority": 0.75,
-      "date": "2026-12-19",
-      "score": 0.7325
     },
     {
       "title": "BEOL-Compatible 3D Integration Of Perovskite Optoelectronics (ETH Zurich, Empa, Emory)",
@@ -294,6 +250,17 @@
   ],
   "category4": [
     {
+      "title": "特斯拉在瑞士申请“TESLA ROBOT TAXI”商标，为进一步拓展自动驾驶网约车市场做准备",
+      "url": "https://www.ithome.com/1/044/407.htm",
+      "summary": "IT之家 12 月 19 日消息，特斯拉于 12 月 14 日向瑞士相关部门提交了“TESLA ROBOT TAXI”商标申请，显示该公司正考虑将 Robotaxi 自动驾驶网约车服务拓展至瑞士市场做准备。目前，相应商标仍在等待审核。申请涵盖自动驾驶电动汽车、网约车预订软件、车队管理及路线规划工具、乘客和货物运输服务、车辆租赁，以及个人车主之间的车辆共享服务等业务。瑞士市场的布局也是特斯拉全球扩张 Robotaxi 网络计划的一部分。该公司计划结合现有 Model Y 车型和专为自动驾驶出行设计的 Cybercab，逐步扩大服务规模。此前特斯拉已将 Cybercab 带到苏黎世参与欧洲巡回展示活动，同时向瑞士联邦道路管理部门申请 FSD 辅助驾驶系统的监管许可，预计相关部门将在今年年底前作出决定。特斯拉此前表示，Cybercab 将成为未来 Robotaxi 网络的核心车型。目前该车的生产速度已经超过现阶段车队部署速度。随着服务网络不断扩大，特斯拉预计 Cybercab 未来将承担车队中绝大部分载客里程。在美国，特斯拉 Robotaxi 已在奥斯汀、达拉斯、沃思堡、休斯敦、圣安东尼奥、",
+      "short_summary": "IT之家 12 月 19 日消息，特斯拉于 12 月 14 日向瑞士相关部门提交了“TESLA ROBOT TAXI”商",
+      "detail": "IT之家 12 月 19 日消息，特斯拉于 12 月 14 日向瑞士相关部门提交了“TESLA ROBOT TAXI”商标申请，显示该公司正考虑将 Robotaxi 自动驾驶网约车服务拓展至瑞士市场做准备。目前，相应商标仍在等待审核。申请涵盖自动驾驶电动汽车、网约车预订软件、车队管理及路线规划工具、乘客和货物运输服务、车辆租赁，以及个人车主之间的车辆共享服务等业务。瑞士市场的布局也是特斯拉全球扩张 Robotaxi 网络计划的一部分。该公司计划结合现有 Model Y 车型和专为自动驾驶出行设计的 Cybercab，逐步扩大服务规模。此前特斯拉已将 Cybercab 带到苏黎世参与欧洲巡回展示活动，同时向瑞士联邦道路管理部门申请 FSD 辅助驾驶系统的监管许可，预计相关部门将在今年年底前作出决定。特斯拉此前表示，Cybercab 将成为未来 Robotaxi 网络的核心车型。目前该车的生产速度已经超过现阶段车队部署速度。随着服务网络不断扩大，特斯拉预计 Cybercab 未来将承担车队中绝大部分载客里程。在美国，特斯拉 Robotaxi 已在奥斯汀、达拉斯、沃思堡、休斯敦、圣安东尼奥、",
+      "source": "ITHome",
+      "source_authority": 0.75,
+      "date": "2026-12-19",
+      "score": 0.86
+    },
+    {
       "title": "文远知行启动右舵版 Robotaxi 自动驾驶出租车量产，首批车辆将面向新加坡及中国香港市场",
       "url": "https://www.ithome.com/1/044/397.htm",
       "summary": "IT之家 12 月 19 日消息，文远知行（WeRide）宣布，已启动右舵版 Robotaxi 自动驾驶出租车的量产工作。该车型基于与吉利远程合作打造的 GXR 车型开发，首批车辆将面向新加坡和中国香港市场。据介绍，右舵版 GXR 针对靠左行驶地区的交通环境进行了专门调整，将驾驶座移至车辆右侧，同时把侧滑门调整至左侧，方便乘客从靠近路边的一侧上下车。新车还保留了无 B 柱设计，能够提供更宽敞的上下车开口，方便乘客进出。尽管左右舵版本在车辆布局上有所区别，但两者共用硬件、软件以及文远知行端到端 AI 自动驾驶模型。这种设计有助于减少针对不同市场重新开发车型所需的工程投入，加快产品在海外市场的部署速度。生产方面，GXR 目前与普通乘用车在同一生产线上组装，生产线满负荷运行时，每隔 5 分钟即可下线一辆新车。文远知行表示，相比此前的生产方式，采用工厂预装模式能够将生产效率提升至原来的近 20 倍。文远知行预计，到 2027 年，右舵版 Robotaxi 上路规模将达到 200 至 300 辆，并计划在 2032 年前将相关车型的潜在部署规模扩大至数万辆。除新加坡和中国香港外，文远知行还将英国",
@@ -314,6 +281,17 @@
       "source_authority": 0.85,
       "date": "2026-12-19",
       "score": 0.85
+    },
+    {
+      "title": "启境汽车第 10000 台新车交付，短道速滑世界冠军韩天宇成为 GX7 车主",
+      "url": "https://www.ithome.com/1/044/409.htm",
+      "summary": "IT之家 12 月 19 日消息，启境汽车今天（19 日）上午宣布，短道速滑世界冠军韩天宇正式成为启境第 10000 位车主，喜提一辆启境 GX7。据IT之家了解，启境汽车首款车型 —— 猎装轿跑 GT7 于今年 7 月 9 日开启全国交付，该车于 6 月 26 日正式上市，共推出 5 款车型，售价区间 20.99-32.99 万元。此次交付的 GX7，则是在 11 月 8 日开启集中交付。该车于 9 月 23 日上市，共 3 款车型，官方指导价 23.99 万至 30.19 万元，限时权益价 22.99 万至 29.19 万元。作为启境品牌第二款量产车，该车定位“阔五座智能百变 SUV”，车身尺寸 5099/2006/1750 毫米，轴距 3070 毫米。新车全系标配华为乾崑智驾 ADS 5，感知方案由 4 颗激光雷达构成，包括 1 颗 896 线双光路图像级激光雷达和 3 颗高精度固态激光雷达，全车传感器数量为 38 。座舱方面，GX7 首批搭载鸿蒙座舱 6，配备双 15.6 英寸智慧屏，支持主动式儿童关怀与智能萌宠交互等功能。GX7 全系采用 1.5T 增程系统，提供三种电机布局",
+      "short_summary": "IT之家 12 月 19 日消息，启境汽车今天（19 日）上午宣布，短道速滑世界冠军韩天宇正式成为启境第 10000 位",
+      "detail": "IT之家 12 月 19 日消息，启境汽车今天（19 日）上午宣布，短道速滑世界冠军韩天宇正式成为启境第 10000 位车主，喜提一辆启境 GX7。据IT之家了解，启境汽车首款车型 —— 猎装轿跑 GT7 于今年 7 月 9 日开启全国交付，该车于 6 月 26 日正式上市，共推出 5 款车型，售价区间 20.99-32.99 万元。此次交付的 GX7，则是在 11 月 8 日开启集中交付。该车于 9 月 23 日上市，共 3 款车型，官方指导价 23.99 万至 30.19 万元，限时权益价 22.99 万至 29.19 万元。作为启境品牌第二款量产车，该车定位“阔五座智能百变 SUV”，车身尺寸 5099/2006/1750 毫米，轴距 3070 毫米。新车全系标配华为乾崑智驾 ADS 5，感知方案由 4 颗激光雷达构成，包括 1 颗 896 线双光路图像级激光雷达和 3 颗高精度固态激光雷达，全车传感器数量为 38 。座舱方面，GX7 首批搭载鸿蒙座舱 6，配备双 15.6 英寸智慧屏，支持主动式儿童关怀与智能萌宠交互等功能。GX7 全系采用 1.5T 增程系统，提供三种电机布局",
+      "source": "ITHome",
+      "source_authority": 0.75,
+      "date": "2026-12-19",
+      "score": 0.695
     },
     {
       "title": "两个Meta华人大牛仿真RSI创业，一手机器人《献给爱丽丝》上万点赞",
