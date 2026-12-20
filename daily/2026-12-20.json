@@ -2,34 +2,24 @@
   "date": "2026-12-20",
   "category1": [
     {
-      "title": "程序员就业市场出现分化，掌握 AI 智能体技能可获显著薪资溢价",
-      "url": "https://www.ithome.com/1/044/675.htm",
-      "summary": "IT之家 12 月 20 日消息，据英国《金融时报》报道，随着 AI 智能体在编程领域的广泛应用，软件开发人员的就业市场正加速分化。企业对具备 AI 工具使用经验的人才需求激增，而对其他开发人员的招聘需求依然低迷。据招聘人员和求职者透露，在各行各业，那些能够证明自己如何利用 Anthropic 的 Claude Code 或 OpenAI 的 Codex 等 AI 智能体提高工作效率或开发新产品的人，往往能够获得远高于同行的薪酬。招聘平台 Indeed 的数据显示，在英国，招聘信息中提及 AI 智能体技术的高级软件工程师岗位，年薪中位数达到 11 万英镑（IT之家注：现汇率约合 94.3 万元人民币），比未提及该技术的同类岗位高出 57%。对于其他软件开发岗位，英国市场的薪资溢价约为 30%，美国市场则最高达到 29%。与此同时，在英国和美国，招聘信息中提及 AI 智能体的软件开发岗位占比已从今年 1 月的 5% 飙升至 11 月的逾 12.5%。不过，Indeed 的数据也显示，该行业的职位空缺数量仍远低于 2022 年的峰值，当时整个行业正处于疫情后的招聘热潮中。这些数据反映出 A",
-      "detail": "IT之家 12 月 20 日消息，据英国《金融时报》报道，随着 AI 智能体在编程领域的广泛应用，软件开发人员的就业市场正加速分化。企业对具备 AI 工具使用经验的人才需求激增，而对其他开发人员的招聘需求依然低迷。据招聘人员和求职者透露，在各行各业，那些能够证明自己如何利用 Anthropic 的 Claude Code 或 OpenAI 的 Codex 等 AI 智能体提高工作效率或开发新产品的人，往往能够获得远高于同行的薪酬。招聘平台 Indeed 的数据显示，在英国，招聘信息中提及 AI 智能体技术的高级软件工程师岗位，年薪中位数达到 11 万英镑（IT之家注：现汇率约合 94.3 万元人民币），比未提及该技术的同类岗位高出 57%。对于其他软件开发岗位，英国市场的薪资溢价约为 30%，美国市场则最高达到 29%。与此同时，在英国和美国，招聘信息中提及 AI 智能体的软件开发岗位占比已从今年 1 月的 5% 飙升至 11 月的逾 12.5%。不过，Indeed 的数据也显示，该行业的职位空缺数量仍远低于 2022 年的峰值，当时整个行业正处于疫情后的招聘热潮中。这些数据反映出 A",
+      "title": "Anthropic 限制外部用户用 Claude 研究 AI 预训练，科技大佬齐反对",
+      "url": "https://www.ithome.com/1/044/706.htm",
+      "summary": "IT之家 12 月 20 日消息，当地时间周五，Anthropic 股价大涨 12.78%，收于 155.07 美元（IT之家注：现汇率约合 1,041 元人民币），推动这家上市仅一个月的 AI 公司市值达到约 2 万亿美元（现汇率约合 13.43 万亿元人民币）。然而，仅仅几个小时后，该公司便引发了迄今为止规模最大的一场开发者抗议风波。Anthropic 联合创始人兼负责任扩展事务主管萨姆 · 麦坎德利什（Sam McCandlish）宣布，该公司下一代 Opus 模型，也就是 Claude Opus 5.5 的继任者，将禁止外部用户利用 Claude 开展 AI 模型“预训练”相关研究。预训练是构建大语言模型的第一阶段。此次限制涉及训练数据、模型架构、优化器以及模型规模扩展等多个方面，涵盖所有规模的 AI 模型。对于触发限制的请求，系统将自动切换至旧版模型进行处理，并向用户明确提示这一变化。而真正引爆舆论的，是这项政策中的一条例外规定 ——Anthropic 自家用于内部研究的模型不受上述限制。图灵奖得主杨立昆（Yann LeCun）发文称：“是时候去 Claude 化了（Time",
+      "detail": "IT之家 12 月 20 日消息，当地时间周五，Anthropic 股价大涨 12.78%，收于 155.07 美元（IT之家注：现汇率约合 1,041 元人民币），推动这家上市仅一个月的 AI 公司市值达到约 2 万亿美元（现汇率约合 13.43 万亿元人民币）。然而，仅仅几个小时后，该公司便引发了迄今为止规模最大的一场开发者抗议风波。Anthropic 联合创始人兼负责任扩展事务主管萨姆 · 麦坎德利什（Sam McCandlish）宣布，该公司下一代 Opus 模型，也就是 Claude Opus 5.5 的继任者，将禁止外部用户利用 Claude 开展 AI 模型“预训练”相关研究。预训练是构建大语言模型的第一阶段。此次限制涉及训练数据、模型架构、优化器以及模型规模扩展等多个方面，涵盖所有规模的 AI 模型。对于触发限制的请求，系统将自动切换至旧版模型进行处理，并向用户明确提示这一变化。而真正引爆舆论的，是这项政策中的一条例外规定 ——Anthropic 自家用于内部研究的模型不受上述限制。图灵奖得主杨立昆（Yann LeCun）发文称：“是时候去 Claude 化了（Time",
       "source": "ITHome",
       "source_authority": 0.75,
       "date": "2026-12-20",
-      "score": 0.9125
+      "score": 0.975
     },
     {
-      "title": "Perplexity 为苹果 Mac 版客户端上线 Engineering 编程智能体，支持一键导入 Codex 与 Claude Code 配置",
-      "url": "https://www.ithome.com/1/044/664.htm",
-      "summary": "IT之家 12 月 20 日消息，Perplexity 本周推出了面向 Mac 用户的 AI 编程智能体 Perplexity for Engineering，同时为 Perplexity Mac 应用新增项目、技能及连接器导入功能，支持从 OpenAI Codex 和 Anthropic Claude Code 迁移现有开发配置，方便用户在同一个应用中整合开展 AI 辅助编程工作。Perplexity 于 2026 年 5 月推出全新的原生 Mac 应用，当时加入了一项快捷操作：同时按下键盘上的两个 Command 键，即可呼出悬浮命令栏，用户可以通过 Personal Computer 功能向 AI 下达任务，例如整理桌面文件等。时隔 7 个月，Perplexity 进一步增强了应用的迁移能力，能够根据 Mac 上已经安装的其他 AI 应用，主动识别并提供相应的配置导入选项。以 Codex 为例，Perplexity 可以识别用户现有的开发项目，并导入项目配置、技能及连接器。用户也可以进入 Perplexity 应用的“设置”>“导入”页面，自行选择需要迁移的内容。如果用户将应用构",
-      "detail": "IT之家 12 月 20 日消息，Perplexity 本周推出了面向 Mac 用户的 AI 编程智能体 Perplexity for Engineering，同时为 Perplexity Mac 应用新增项目、技能及连接器导入功能，支持从 OpenAI Codex 和 Anthropic Claude Code 迁移现有开发配置，方便用户在同一个应用中整合开展 AI 辅助编程工作。Perplexity 于 2026 年 5 月推出全新的原生 Mac 应用，当时加入了一项快捷操作：同时按下键盘上的两个 Command 键，即可呼出悬浮命令栏，用户可以通过 Personal Computer 功能向 AI 下达任务，例如整理桌面文件等。时隔 7 个月，Perplexity 进一步增强了应用的迁移能力，能够根据 Mac 上已经安装的其他 AI 应用，主动识别并提供相应的配置导入选项。以 Codex 为例，Perplexity 可以识别用户现有的开发项目，并导入项目配置、技能及连接器。用户也可以进入 Perplexity 应用的“设置”>“导入”页面，自行选择需要迁移的内容。如果用户将应用构",
+      "title": "微软 AI 掌门人苏莱曼称没看到大家抱怨的“AI 垃圾”，自曝用 Claude 而非 Copilot 开发应用",
+      "url": "https://www.ithome.com/1/044/686.htm",
+      "summary": "IT之家 12 月 20 日消息，微软 AI 部门首席执行官穆斯塔法 · 苏莱曼（Mustafa Suleyman）表示，他并未看到人们一直抱怨的“AI 垃圾”（AI slop）问题，因为他相信，随着 AI 不断进步，所有人的创造力都将得到极大提升。在接受阿莫尔 · 拉詹（Amol Rajan）采访时，他还透露，自己最近利用 Anthropic 的 Claude 开发了一款个性化播客应用。苏莱曼相信 AI 将释放人类创造力，无须担忧垃圾内容泛滥IT之家注意到，在当地时间 12 月 17 日发布的《The Amol Rajan Connection》节目中，这场长达 70 分钟的访谈接近尾声时，拉詹向苏莱曼提出了一个问题。当其他人担心 AI 会让创造力淹没在“铺天盖地的 AI 垃圾”中时，他为什么依然相信人类即将迎来一个创造力更加旺盛的时代？苏莱曼承认，“这个问题可以从两个角度看”，而且“很难下定论”，但他的直觉告诉他，事情会朝着另一个方向发展。“我的直觉是，AI 将让我们的创造力得到极大、极大的提升。我没有看到大家都在谈论的那个 AI 垃圾问题。”这位微软 AI 掌门人的理由是，只要回",
+      "detail": "IT之家 12 月 20 日消息，微软 AI 部门首席执行官穆斯塔法 · 苏莱曼（Mustafa Suleyman）表示，他并未看到人们一直抱怨的“AI 垃圾”（AI slop）问题，因为他相信，随着 AI 不断进步，所有人的创造力都将得到极大提升。在接受阿莫尔 · 拉詹（Amol Rajan）采访时，他还透露，自己最近利用 Anthropic 的 Claude 开发了一款个性化播客应用。苏莱曼相信 AI 将释放人类创造力，无须担忧垃圾内容泛滥IT之家注意到，在当地时间 12 月 17 日发布的《The Amol Rajan Connection》节目中，这场长达 70 分钟的访谈接近尾声时，拉詹向苏莱曼提出了一个问题。当其他人担心 AI 会让创造力淹没在“铺天盖地的 AI 垃圾”中时，他为什么依然相信人类即将迎来一个创造力更加旺盛的时代？苏莱曼承认，“这个问题可以从两个角度看”，而且“很难下定论”，但他的直觉告诉他，事情会朝着另一个方向发展。“我的直觉是，AI 将让我们的创造力得到极大、极大的提升。我没有看到大家都在谈论的那个 AI 垃圾问题。”这位微软 AI 掌门人的理由是，只要回",
       "source": "ITHome",
       "source_authority": 0.75,
       "date": "2026-12-20",
-      "score": 0.9125
-    },
-    {
-      "title": "OpenAI 发现更多开发者利用 Codex 接管科研设计决策，多数场合 AI 却未主动告知人类重要调整",
-      "url": "https://www.ithome.com/1/044/660.htm",
-      "summary": "IT之家 12 月 20 日消息，OpenAI 近日公布的一项内部研究显示，其 AI 智能体正在科研工作中承担越来越多的设计决策任务，但负责监督的研究人员却越来越难以全面掌握这些决策。数据显示，OpenAI 的 Codex 编程智能体在 2026 年 11 月作出的设计决策数量，已经达到同年 4 月的 16 倍。不过，这一统计尚未包含大规模自动化工作流程中的决策。OpenAI 研究发现，Codex 已越来越多地参与科研设计，尽管其大多数决策并不会造成明显影响，但部分案例已经涉及重要研究环节。例如，智能体曾在预训练数据集中排除多模态数据，或在未明确告知研究人员的情况下修改奖励函数。更值得关注的是，Codex 并未充分告知人类自己对科研设计项目进行微调。在涉及较重要影响的设计决策中，只有略低于一半的情况会在最终回复中主动告知研究人员。这意味着，即使人类仍然负责监督 AI 智能体，也可能无法及时发现其在工作过程中作出的部分关键调整。OpenAI 还针对 94 名研究人员开展问卷调查，要求他们回顾自己此前与 Codex 合作时发生的具体情况。对于重要程度最高的一批决策，研究人员只有 9% 的情",
-      "detail": "IT之家 12 月 20 日消息，OpenAI 近日公布的一项内部研究显示，其 AI 智能体正在科研工作中承担越来越多的设计决策任务，但负责监督的研究人员却越来越难以全面掌握这些决策。数据显示，OpenAI 的 Codex 编程智能体在 2026 年 11 月作出的设计决策数量，已经达到同年 4 月的 16 倍。不过，这一统计尚未包含大规模自动化工作流程中的决策。OpenAI 研究发现，Codex 已越来越多地参与科研设计，尽管其大多数决策并不会造成明显影响，但部分案例已经涉及重要研究环节。例如，智能体曾在预训练数据集中排除多模态数据，或在未明确告知研究人员的情况下修改奖励函数。更值得关注的是，Codex 并未充分告知人类自己对科研设计项目进行微调。在涉及较重要影响的设计决策中，只有略低于一半的情况会在最终回复中主动告知研究人员。这意味着，即使人类仍然负责监督 AI 智能体，也可能无法及时发现其在工作过程中作出的部分关键调整。OpenAI 还针对 94 名研究人员开展问卷调查，要求他们回顾自己此前与 Codex 合作时发生的具体情况。对于重要程度最高的一批决策，研究人员只有 9% 的情",
-      "source": "ITHome",
-      "source_authority": 0.75,
-      "date": "2026-12-20",
-      "score": 0.8825
+      "score": 0.8975
     },
     {
       "title": "A four-week hunger strike in San Francisco, over AI safety standards, comes to an end",
@@ -40,6 +30,16 @@
       "source_authority": 0.85,
       "date": "2026-12-19",
       "score": 0.8625
+    },
+    {
+      "title": "美国 AI 付费家庭占比年内翻番，超三分之二选择 ChatGPT",
+      "url": "https://www.ithome.com/1/044/691.htm",
+      "summary": "IT之家 12 月 20 日消息，今年以来，美国为 AI 服务付费的家庭占比已增长一倍以上，其中超过三分之二的付费家庭使用 ChatGPT。知名风险投资机构安德森 · 霍洛维茨（Andreessen Horowitz，简称 a16z）于当地时间 12 月 18 日发布了一份题为《图解消费级 AI 付费市场最新数据》（Charts of the Break: Fresh Data On Paid Consumer AI）的报告。报告指出，消费级 AI 服务的付费渗透率正在快速提升，未来仍有较大的增长空间。PNC Economics 的抽样数据显示，截至 11 月底，美国已有 6.1% 的家庭为 AI 服务付费，是年初的两倍多。付费家庭每月在 AI 服务上的平均支出已趋于稳定，约为 30 美元（IT之家注：现汇率约合 201.4 元人民币）。如果将未付费家庭也计算在内，整个样本中每 100 户家庭每月在 AI 服务上的平均总支出略低于 180 美元（现汇率约合 1,208 元人民币），约为年初的 2.5 倍。AI 消费支出的增长主要得益于付费家庭占比的提升。报告显示，从 2025 年 7",
+      "detail": "IT之家 12 月 20 日消息，今年以来，美国为 AI 服务付费的家庭占比已增长一倍以上，其中超过三分之二的付费家庭使用 ChatGPT。知名风险投资机构安德森 · 霍洛维茨（Andreessen Horowitz，简称 a16z）于当地时间 12 月 18 日发布了一份题为《图解消费级 AI 付费市场最新数据》（Charts of the Break: Fresh Data On Paid Consumer AI）的报告。报告指出，消费级 AI 服务的付费渗透率正在快速提升，未来仍有较大的增长空间。PNC Economics 的抽样数据显示，截至 11 月底，美国已有 6.1% 的家庭为 AI 服务付费，是年初的两倍多。付费家庭每月在 AI 服务上的平均支出已趋于稳定，约为 30 美元（IT之家注：现汇率约合 201.4 元人民币）。如果将未付费家庭也计算在内，整个样本中每 100 户家庭每月在 AI 服务上的平均总支出略低于 180 美元（现汇率约合 1,208 元人民币），约为年初的 2.5 倍。AI 消费支出的增长主要得益于付费家庭占比的提升。报告显示，从 2025 年 7",
+      "source": "ITHome",
+      "source_authority": 0.75,
+      "date": "2026-12-20",
+      "score": 0.8475
     },
     {
       "title": "‘It’s me but not me’: can AI give good beauty advice?",
@@ -64,14 +64,14 @@
   ],
   "category2": [
     {
-      "title": "消息称荣耀 X90 Pro Max 手机将搭载天玑 7550 Elite 处理器",
-      "url": "https://www.ithome.com/1/044/659.htm",
-      "summary": "IT之家 12 月 20 日消息，荣耀手机官方在 12 月 16 日宣布，旗下 X 系列手机的累计用户已突破 1.7 亿（官方数据为 171,364,405）。同日，全新 X90 Pro Max 开启预约，“年年有鱼”外观同步公开。据博主 @熊猫很禿然 爆料，该机将配备 7 英寸 1.5K 屏幕，内置 13500mAh 电池，支持 90W 快充。另外，荣耀 X90 Pro Max 还将搭载天玑 7550 Elite 处理器。据IT之家昨日报道，博主 @体验more 爆料，荣耀 X90 Pro Max 采用微阔屏设计，参考华为 Mate 90 Air，屏幕比例是 18.8:9，采用 6.96 英寸 2760*1320p 分辨率。而根据荣耀官方说法，这款新机号称“史上最强荣耀 X 系列”。",
-      "detail": "IT之家 12 月 20 日消息，荣耀手机官方在 12 月 16 日宣布，旗下 X 系列手机的累计用户已突破 1.7 亿（官方数据为 171,364,405）。同日，全新 X90 Pro Max 开启预约，“年年有鱼”外观同步公开。据博主 @熊猫很禿然 爆料，该机将配备 7 英寸 1.5K 屏幕，内置 13500mAh 电池，支持 90W 快充。另外，荣耀 X90 Pro Max 还将搭载天玑 7550 Elite 处理器。据IT之家昨日报道，博主 @体验more 爆料，荣耀 X90 Pro Max 采用微阔屏设计，参考华为 Mate 90 Air，屏幕比例是 18.8:9，采用 6.96 英寸 2760*1320p 分辨率。而根据荣耀官方说法，这款新机号称“史上最强荣耀 X 系列”。",
+      "title": "赛迪顾问：中国 AI 核心产业规模将达 2.1 万亿元",
+      "url": "https://www.ithome.com/1/044/694.htm",
+      "summary": "IT之家 12 月 20 日消息，据 21 世纪经济报道今日报道，工信部旗下赛迪顾问 12 月 18 日在北京举办的“2027 年 IT 趋势”发布会上给出研判 —— 2027 年，中国人工智能核心产业规模将达 2.1 万亿元。赛迪顾问人工智能与大数据研究中心高级分析师白润轩认为，2027 年人工智能核心产业规模高速扩张，增长动力转向价值兑现，国产算力、行业数据与场景应用成为主要支撑，办公助手、AI Coding 与具身智能加快由提供答案走向交付结果，人工智能企业出海从产品出口转向能力与生态输出，人才流向也已逆转，行业企业的 AI 工程化岗位成为主要吸纳方。据IT之家此前报道，目前，我国人工智能核心产业规模超过 1.2 万亿元，企业数量超过 6600 家。工业和信息化部将持续推动攻坚高端芯片、底层算法等关键核心技术，前瞻布局类脑智能、世界模型等前沿技术，聚焦原材料、装备制造等重点行业，推广一批高价值场景和典型应用，发挥国家人工智能基金引导作用，带动社会资本加大投入。工业和信息化部科技司司长魏巍表示，深入实施“人工智能 + 制造”专项行动，规上制造业企业人工智能技术应用普及率超 30%。",
+      "detail": "IT之家 12 月 20 日消息，据 21 世纪经济报道今日报道，工信部旗下赛迪顾问 12 月 18 日在北京举办的“2027 年 IT 趋势”发布会上给出研判 —— 2027 年，中国人工智能核心产业规模将达 2.1 万亿元。赛迪顾问人工智能与大数据研究中心高级分析师白润轩认为，2027 年人工智能核心产业规模高速扩张，增长动力转向价值兑现，国产算力、行业数据与场景应用成为主要支撑，办公助手、AI Coding 与具身智能加快由提供答案走向交付结果，人工智能企业出海从产品出口转向能力与生态输出，人才流向也已逆转，行业企业的 AI 工程化岗位成为主要吸纳方。据IT之家此前报道，目前，我国人工智能核心产业规模超过 1.2 万亿元，企业数量超过 6600 家。工业和信息化部将持续推动攻坚高端芯片、底层算法等关键核心技术，前瞻布局类脑智能、世界模型等前沿技术，聚焦原材料、装备制造等重点行业，推广一批高价值场景和典型应用，发挥国家人工智能基金引导作用，带动社会资本加大投入。工业和信息化部科技司司长魏巍表示，深入实施“人工智能 + 制造”专项行动，规上制造业企业人工智能技术应用普及率超 30%。",
       "source": "ITHome",
       "source_authority": 0.75,
       "date": "2026-12-20",
-      "score": 0.7325
+      "score": 0.8225
     },
     {
       "title": "‘Everyone is a target now’: AI-enabled hacks leave cybersecurity firms ‘maxed out’",
@@ -84,10 +84,20 @@
       "score": 0.705
     },
     {
-      "title": "联想拯救者 R9 68 键盘新增晶刃黑款式：搭载星瞳磁轴 Pro，799 元",
-      "url": "https://www.ithome.com/1/044/672.htm",
-      "summary": "IT之家 12 月 20 日消息，联想今年早些时候推出了拯救者 R9 68 磁轴电竞键盘，初始提供“碳纹黑-拿铁磁轴 Pro”“雾透灰-紫璃磁轴 Pro”两种款式，价格均为 999 元。而在最近，联想追加推出了拯救者 R9 68 的“晶刃黑”版本。这一变体搭载星瞳磁轴 Pro、黑色晶刃侧刻键帽，售价降低至 799 元。拯救者 R9 68 磁轴键盘拥有阳极 + 喷砂工艺铝合金外壳，集成前侧和左右氛围灯，内部为 6 层填充结构；支持 8kHz 回报率、0.001mm Rapid Trigger 精度，全键扫描率 32kHz、通道扫描率 256kHz，按键平均延迟 0.1ms、最低延迟 0.029ms。“晶刃黑”变体搭载的星瞳磁轴 Pro 采用 N35 永磁体搭配 20mm 弹簧，初始触发力 33±8gf，全行程 2.55±0.25mm，最大触底磁感应强度 460Gs，使用寿命约 1 亿次。京东联想 拯救者 R9 68 键盘 晶刃黑 799 元直达链接",
-      "detail": "IT之家 12 月 20 日消息，联想今年早些时候推出了拯救者 R9 68 磁轴电竞键盘，初始提供“碳纹黑-拿铁磁轴 Pro”“雾透灰-紫璃磁轴 Pro”两种款式，价格均为 999 元。而在最近，联想追加推出了拯救者 R9 68 的“晶刃黑”版本。这一变体搭载星瞳磁轴 Pro、黑色晶刃侧刻键帽，售价降低至 799 元。拯救者 R9 68 磁轴键盘拥有阳极 + 喷砂工艺铝合金外壳，集成前侧和左右氛围灯，内部为 6 层填充结构；支持 8kHz 回报率、0.001mm Rapid Trigger 精度，全键扫描率 32kHz、通道扫描率 256kHz，按键平均延迟 0.1ms、最低延迟 0.029ms。“晶刃黑”变体搭载的星瞳磁轴 Pro 采用 N35 永磁体搭配 20mm 弹簧，初始触发力 33±8gf，全行程 2.55±0.25mm，最大触底磁感应强度 460Gs，使用寿命约 1 亿次。京东联想 拯救者 R9 68 键盘 晶刃黑 799 元直达链接",
+      "title": "华为 Mate X8 折叠屏手机 16GB+2TB 典藏版开售，20999 元",
+      "url": "https://www.ithome.com/1/044/697.htm",
+      "summary": "IT之家 12 月 20 日消息，华为 Mate X8 折叠屏手机 16GB+2TB 典藏版今日正式开售。该机搭载麒麟 9050 Pro 逻辑折叠 τ 芯片，支持四卡三待通信，售价 20999 元。京东 HUAWEI Mate X8 典藏版 16GB+2TB20999 元直达链接据IT之家此前报道，华为 Mate X8 号称“华为史上最强大折叠”，采用“钇晶宝石嵌入寰宇星环”的设计思路，提供紫金锦、青云锦、丹霞锦、苍穹黑、雪域白五款配色。该机外屏搭载第二代灵珑屏，1% APL 峰值亮度达 12000nits；内屏采用新一代超高亮发光材料，1% APL 峰值亮度达 8000nits。该机搭载蜂窝 Wi-Fi 融合天线，天线面积扩大 3 倍、信号强度提升 2dB，并支持 5A 速度。Mate X8 还后置 5000 万像素连续可变光圈 OIS RYYB LOFIC 18EV 超高动态摄像头 + 5000 万像素 RYYB F2.2 超大光圈潜望式长焦 + 4000 万像素 RYYB 高动态超广角摄像头 + 第三代红枫原色摄像头。京东 HUAWEI Mate X8 典藏版 16GB+2TB2",
+      "detail": "IT之家 12 月 20 日消息，华为 Mate X8 折叠屏手机 16GB+2TB 典藏版今日正式开售。该机搭载麒麟 9050 Pro 逻辑折叠 τ 芯片，支持四卡三待通信，售价 20999 元。京东 HUAWEI Mate X8 典藏版 16GB+2TB20999 元直达链接据IT之家此前报道，华为 Mate X8 号称“华为史上最强大折叠”，采用“钇晶宝石嵌入寰宇星环”的设计思路，提供紫金锦、青云锦、丹霞锦、苍穹黑、雪域白五款配色。该机外屏搭载第二代灵珑屏，1% APL 峰值亮度达 12000nits；内屏采用新一代超高亮发光材料，1% APL 峰值亮度达 8000nits。该机搭载蜂窝 Wi-Fi 融合天线，天线面积扩大 3 倍、信号强度提升 2dB，并支持 5A 速度。Mate X8 还后置 5000 万像素连续可变光圈 OIS RYYB LOFIC 18EV 超高动态摄像头 + 5000 万像素 RYYB F2.2 超大光圈潜望式长焦 + 4000 万像素 RYYB 高动态超广角摄像头 + 第三代红枫原色摄像头。京东 HUAWEI Mate X8 典藏版 16GB+2TB2",
+      "source": "ITHome",
+      "source_authority": 0.75,
+      "date": "2026-12-20",
+      "score": 0.695
+    },
+    {
+      "title": "还有新机：HTC 海外推出 Wildfire E9 手机，展锐 T7250 配 6GB RAM 售 160 美元",
+      "url": "https://www.ithome.com/1/044/695.htm",
+      "summary": "IT之家 12 月 20 日消息，HTC 自 2024 年 6 月推出 U24 pro 机型后，在智能手机市场整整缺席了 2 年。然而如今该公司悄悄在中东市场推出了一款 HTC Wildfire E9 新机，该机主打入门级市场，定价为 160 美元（IT之家注：现汇率约合 1,074 元人民币）。该机提供黑 / 银双色可选，厚度 9.32mm，重量 222g，配备一块 6.745 英寸 HD+ (1600 x 720 分辨率) 120Hz 显示屏（峰值亮度 600 尼特），配备 8Mp 前置自拍摄像头，后置 50Mp 主摄和 0.3Mp 辅助摄像头。该机搭载紫光展锐 T7250 处理器，匹配 6GB RAM 和 128GB 存储空间，内置 6800mAh 电池，支持 18W 有线充电，搭载安卓 16 系统。",
+      "detail": "IT之家 12 月 20 日消息，HTC 自 2024 年 6 月推出 U24 pro 机型后，在智能手机市场整整缺席了 2 年。然而如今该公司悄悄在中东市场推出了一款 HTC Wildfire E9 新机，该机主打入门级市场，定价为 160 美元（IT之家注：现汇率约合 1,074 元人民币）。该机提供黑 / 银双色可选，厚度 9.32mm，重量 222g，配备一块 6.745 英寸 HD+ (1600 x 720 分辨率) 120Hz 显示屏（峰值亮度 600 尼特），配备 8Mp 前置自拍摄像头，后置 50Mp 主摄和 0.3Mp 辅助摄像头。该机搭载紫光展锐 T7250 处理器，匹配 6GB RAM 和 128GB 存储空间，内置 6800mAh 电池，支持 18W 有线充电，搭载安卓 16 系统。",
       "source": "ITHome",
       "source_authority": 0.75,
       "date": "2026-12-20",
@@ -104,16 +114,6 @@
       "score": 0.66
     },
     {
-      "title": "代码显示三星正为 Samsung Wallet 应用测试 AI 购物智能体功能，用户可用 Bixby 助手快速下单商品",
-      "url": "https://www.ithome.com/1/044/673.htm",
-      "summary": "IT之家 12 月 20 日消息，外媒 SammyGuru 在拆解 Samsung Wallet 7.0.22 版本应用时，发现三星正在测试一项名为“Agentic Commerce”（智能体商务）的新功能，计划让旗下 Bixby AI 助手能够代替用户在线购物并完成付款。具体来看，Bixby 将通过一个名为 viv.spay.WalletAgentPay 的新操作，将订单信息发送至 Samsung Wallet，其中包括商家名称、订单编号、商品清单、商品价格及订单总金额等。在 Samsung Wallet 收到信息后，会检查相关订单数据，并弹出支付界面，供用户选择批准或取消交易。如果用户确认付款，Wallet 就会向 Bixby 返回支付凭据、默认账单地址及订单编号，由 Bixby 继续完成后续下单流程。从目前发现的代码来看，Bixby 的智能体购物功能暂时仅接受 Visa 渠道银行卡。三星尚未解释为何排除其他银行卡组织及同时支持多个支付网络的联名卡。外媒推测，这可能与三星参与 Visa Intelligent Commerce 项目有关。公开信息显示，Visa Intelligen",
-      "detail": "IT之家 12 月 20 日消息，外媒 SammyGuru 在拆解 Samsung Wallet 7.0.22 版本应用时，发现三星正在测试一项名为“Agentic Commerce”（智能体商务）的新功能，计划让旗下 Bixby AI 助手能够代替用户在线购物并完成付款。具体来看，Bixby 将通过一个名为 viv.spay.WalletAgentPay 的新操作，将订单信息发送至 Samsung Wallet，其中包括商家名称、订单编号、商品清单、商品价格及订单总金额等。在 Samsung Wallet 收到信息后，会检查相关订单数据，并弹出支付界面，供用户选择批准或取消交易。如果用户确认付款，Wallet 就会向 Bixby 返回支付凭据、默认账单地址及订单编号，由 Bixby 继续完成后续下单流程。从目前发现的代码来看，Bixby 的智能体购物功能暂时仅接受 Visa 渠道银行卡。三星尚未解释为何排除其他银行卡组织及同时支持多个支付网络的联名卡。外媒推测，这可能与三星参与 Visa Intelligent Commerce 项目有关。公开信息显示，Visa Intelligen",
-      "source": "ITHome",
-      "source_authority": 0.75,
-      "date": "2026-12-20",
-      "score": 0.62
-    },
-    {
       "title": "FAA whistleblower says AI rollout is leaving air traffic controllers ‘confused and frustrated’",
       "url": "https://techcrunch.com/2026/12/19/faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controllers-confused-and-frustrated/",
       "summary": "An air traffic controller with the Federal Aviation Administration said the “hasty integration” of an AI tool called the SMART system has left his colleagues “confused and frustrated.”",
@@ -126,14 +126,44 @@
   ],
   "category3": [
     {
-      "title": "特斯拉芯片研发工厂预计投资从 30 亿增至 80 亿美元，不到 8 个月暴涨 167%",
-      "url": "https://www.ithome.com/1/044/658.htm",
-      "summary": "IT之家 12 月 20 日消息，特斯拉半导体研发工厂的建设规模、人员配置及投资成本正逐渐明朗。这座工厂将为马斯克雄心勃勃的 Terafab 芯片制造计划奠定技术基础。埃隆 · 马斯克（Elon Musk）最初预计该工厂的建设成本约为 30 亿美元（IT之家注：现汇率约合 201.41 亿元人民币），但据美国得克萨斯州州长格雷格 · 阿博特（Greg Abbott）办公室公布的最新信息，该项目的预计投资已增至 80 亿美元（现汇率约合 537.08 亿元人民币）。得州政府将为该项目提供 4,000 万美元（现汇率约合 2.69 亿元人民币）的补助。特斯拉计划在奥斯汀附近的得州超级工厂内建设这座半导体研发工厂，面积达 200 万平方英尺（约 18.58 万平方米），将创造 500 个新就业岗位。根据得州政府的官方介绍，这座晶圆厂将作为半导体研发与技术试验基地，承担芯片设计、原型试制、制程工艺开发以及芯片和生产工艺验证等工作。对于一座半导体研发设施而言，18.58 万平方米的规模相当可观。作为对比，位于美国纽约州奥尔巴尼市的奥尔巴尼纳米技术中心（Albany NanoTech Comple",
-      "detail": "IT之家 12 月 20 日消息，特斯拉半导体研发工厂的建设规模、人员配置及投资成本正逐渐明朗。这座工厂将为马斯克雄心勃勃的 Terafab 芯片制造计划奠定技术基础。埃隆 · 马斯克（Elon Musk）最初预计该工厂的建设成本约为 30 亿美元（IT之家注：现汇率约合 201.41 亿元人民币），但据美国得克萨斯州州长格雷格 · 阿博特（Greg Abbott）办公室公布的最新信息，该项目的预计投资已增至 80 亿美元（现汇率约合 537.08 亿元人民币）。得州政府将为该项目提供 4,000 万美元（现汇率约合 2.69 亿元人民币）的补助。特斯拉计划在奥斯汀附近的得州超级工厂内建设这座半导体研发工厂，面积达 200 万平方英尺（约 18.58 万平方米），将创造 500 个新就业岗位。根据得州政府的官方介绍，这座晶圆厂将作为半导体研发与技术试验基地，承担芯片设计、原型试制、制程工艺开发以及芯片和生产工艺验证等工作。对于一座半导体研发设施而言，18.58 万平方米的规模相当可观。作为对比，位于美国纽约州奥尔巴尼市的奥尔巴尼纳米技术中心（Albany NanoTech Comple",
+      "title": "Once again, the open-source community does what Nvidia won't",
+      "url": "https://www.tomshardware.com/video-games/pc-gaming/open-source-tool-brings-multi-threaded-physx-effects-to-amd-and-intel-gaming-pcs-boosts-metro-last-light-to-245-fps-and-beats-gpu-acceleration",
+      "summary": "Article URL: https://www.tomshardware.com/video-games/pc-gaming/open-source-tool-brings-multi-threaded-physx-effects-to-amd-and-intel-gaming-pcs-boosts-metro-last-light-to-245-fps-and-beats-gpu-acceleration\nComments URL: https://news.ycombinator.com/item?id=50966896\nPoints: 8\n# Comments: 1",
+      "detail": "Article URL: https://www.tomshardware.com/video-games/pc-gaming/open-source-tool-brings-multi-threaded-physx-effects-to-amd-and-intel-gaming-pcs-boosts-metro-last-light-to-245-fps-and-beats-gpu-acceleration\nComments URL: https://news.ycombinator.com/item?id=50966896\nPoints: 8\n# Comments: 1",
+      "source": "Hacker News",
+      "source_authority": 0.8,
+      "date": "2026-12-20",
+      "score": 0.8825
+    },
+    {
+      "title": "Show HN: Bare-metal Ring-0 Rust LLM engine on Nvidia or B70 (no Linux, no CUDA)",
+      "url": "https://git.exil.es/chaos/chaOS-sn-mc-blackwell",
+      "summary": "We built a bare-metal Rust Ring-0 unikernel (chaOS) that talks directly to Nvidia's Blackwell GB202 GPUs over VFIO PCIe passthrough without a Linux guest OS, Nvidia kernel module, or CUDA runtime. Made one for the Intel Arc Pro B70 too, btw.So you can, let's say, boot in Proxmox as a guest via PVH ELF in ~50 ms, or just bare metal. We serve it via our Rust host proxy over /dev/shm/ (fronted by Switchyard), which saves good latency.Currently built it for 4 full models end-to-end, including PagedK",
+      "detail": "We built a bare-metal Rust Ring-0 unikernel (chaOS) that talks directly to Nvidia's Blackwell GB202 GPUs over VFIO PCIe passthrough without a Linux guest OS, Nvidia kernel module, or CUDA runtime. Made one for the Intel Arc Pro B70 too, btw.So you can, let's say, boot in Proxmox as a guest via PVH ELF in ~50 ms, or just bare metal. We serve it via our Rust host proxy over /dev/shm/ (fronted by Switchyard), which saves good latency.Currently built it for 4 full models end-to-end, including PagedK",
+      "source": "Hacker News",
+      "source_authority": 0.8,
+      "date": "2026-12-19",
+      "score": 0.8575
+    },
+    {
+      "title": "Nvidia will charge $5 per GPU-hour to rent AI servers",
+      "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/nvidia-will-charge-usd5-per-gpu-hour-to-rent-ai-servers-to-its-customers-instead-of-selling-them-to-curb-smuggling-to-china-cloud-providers-will-get-a-cut-of-usd3-per-hour-and-profit-sharing-above-usd8-but-nvidia-reportedly-retains-hardware-ownership",
+      "summary": "Article URL: https://www.tomshardware.com/tech-industry/artificial-intelligence/nvidia-will-charge-usd5-per-gpu-hour-to-rent-ai-servers-to-its-customers-instead-of-selling-them-to-curb-smuggling-to-china-cloud-providers-will-get-a-cut-of-usd3-per-hour-and-profit-sharing-above-usd8-but-nvidia-reportedly-retains-hardware-ownership\nComments URL: https://news.ycombinator.com/item?id=50961631\nPoints: 3\n# Comments: 1",
+      "detail": "Article URL: https://www.tomshardware.com/tech-industry/artificial-intelligence/nvidia-will-charge-usd5-per-gpu-hour-to-rent-ai-servers-to-its-customers-instead-of-selling-them-to-curb-smuggling-to-china-cloud-providers-will-get-a-cut-of-usd3-per-hour-and-profit-sharing-above-usd8-but-nvidia-reportedly-retains-hardware-ownership\nComments URL: https://news.ycombinator.com/item?id=50961631\nPoints: 3\n# Comments: 1",
+      "source": "Hacker News",
+      "source_authority": 0.8,
+      "date": "2026-12-19",
+      "score": 0.835
+    },
+    {
+      "title": "零锐创新首款风冷散热器 NEX A61 ARGB 上架：AMD AM5 平台专属积热优化，169 元起",
+      "url": "https://www.ithome.com/1/044/705.htm",
+      "summary": "IT之家 12 月 20 日消息，零锐创新现已在京东上架了旗下首款风冷散热器 NEX A61 ARGB，该产品为单塔双风扇设计，提供 AM5 平台专属优化，其中黑色定价为 179 元（首发价 169 元），白色定价为 189 元（首发价 179 元）。系列散热器塔顶盖采用拉丝金属设计，带有品牌 Logo，风扇提供 ARGB 灯效。其配备 6 根热管，铜管底部采用热管直触和定制三并管排布设计，号称专门为 AMD AM5 平台优化，能够攻克积热问题。除此之外也兼容 Intel LGA 1851/1700/1200/115X 及 AMD AM4 平台。该散热器配备一正一反两把 12025 规格半透明透光材质 FDB 轴承风扇，标称最大转速均为 1850 RPM，正叶最大静压 1.42 mmH2O，最大风量 54.87 CFM；反叶最大静压则为 1.38 mmH2O，最大风量 55.08 CFM，正反叶标称最大噪音分别为 27.9 dB(A) 和 30.3 dB(A)。IT之家附产品参数：",
+      "detail": "IT之家 12 月 20 日消息，零锐创新现已在京东上架了旗下首款风冷散热器 NEX A61 ARGB，该产品为单塔双风扇设计，提供 AM5 平台专属优化，其中黑色定价为 179 元（首发价 169 元），白色定价为 189 元（首发价 179 元）。系列散热器塔顶盖采用拉丝金属设计，带有品牌 Logo，风扇提供 ARGB 灯效。其配备 6 根热管，铜管底部采用热管直触和定制三并管排布设计，号称专门为 AMD AM5 平台优化，能够攻克积热问题。除此之外也兼容 Intel LGA 1851/1700/1200/115X 及 AMD AM4 平台。该散热器配备一正一反两把 12025 规格半透明透光材质 FDB 轴承风扇，标称最大转速均为 1850 RPM，正叶最大静压 1.42 mmH2O，最大风量 54.87 CFM；反叶最大静压则为 1.38 mmH2O，最大风量 55.08 CFM，正反叶标称最大噪音分别为 27.9 dB(A) 和 30.3 dB(A)。IT之家附产品参数：",
       "source": "ITHome",
       "source_authority": 0.75,
       "date": "2026-12-20",
-      "score": 0.9175
+      "score": 0.74
     },
     {
       "title": "特朗普说芯片不卖中国很荒唐",
@@ -144,28 +174,18 @@
       "source_authority": 0.75,
       "date": "2026-12-20",
       "score": 0.695
-    },
-    {
-      "title": "酒旅巨头踩雷：Booking.com 平台第三方服务商发生数据泄露，部分旅客身份证件外泄",
-      "url": "https://www.ithome.com/1/044/655.htm",
-      "summary": "IT之家 12 月 20 日消息，酒旅巨头 Booking.com 发布安全警告，称一家负责为其核验用户身份的第三方服务商发生数据泄露事件，未经授权的人员可能获取了平台用户身份证件信息、身份验证过程中提交的图片以及相关审核结果。据 BleepingComputer 获取的通知邮件，Booking.com 正在向可能受到影响的用户发送安全提醒。此次数据泄露发生在一家外部服务商的系统中，涉及用户此前为完成身份验证而提交的个人信息，包括身份证件中的相关资料、用于身份核验的图片以及身份验证结果。Booking.com 尚未说明具体涉及哪些类型的身份证件，也没有披露攻击者可能获取了证件中的哪些信息。此外，事件发生的具体时间、受影响用户属于旅行者还是住宿服务提供商，抑或两者均受到影响，目前也尚不清楚。BleepingComputer 曾就涉事服务商名称及受影响人数等问题联系 Booking.com，但截至报道发布时尚未收到回复。Booking.com 在通知邮件中强调，此次事件并未影响其自身系统，平台及相关服务目前仍然安全。涉事服务商已经展开调查并控制事件，修复了导致问题的原因，同时采取额外措施加",
-      "detail": "IT之家 12 月 20 日消息，酒旅巨头 Booking.com 发布安全警告，称一家负责为其核验用户身份的第三方服务商发生数据泄露事件，未经授权的人员可能获取了平台用户身份证件信息、身份验证过程中提交的图片以及相关审核结果。据 BleepingComputer 获取的通知邮件，Booking.com 正在向可能受到影响的用户发送安全提醒。此次数据泄露发生在一家外部服务商的系统中，涉及用户此前为完成身份验证而提交的个人信息，包括身份证件中的相关资料、用于身份核验的图片以及身份验证结果。Booking.com 尚未说明具体涉及哪些类型的身份证件，也没有披露攻击者可能获取了证件中的哪些信息。此外，事件发生的具体时间、受影响用户属于旅行者还是住宿服务提供商，抑或两者均受到影响，目前也尚不清楚。BleepingComputer 曾就涉事服务商名称及受影响人数等问题联系 Booking.com，但截至报道发布时尚未收到回复。Booking.com 在通知邮件中强调，此次事件并未影响其自身系统，平台及相关服务目前仍然安全。涉事服务商已经展开调查并控制事件，修复了导致问题的原因，同时采取额外措施加",
-      "source": "ITHome",
-      "source_authority": 0.75,
-      "date": "2026-12-20",
-      "score": 0.695
     }
   ],
   "category4": [
     {
-      "title": "AheadForm Research Internship Program featuring Origin F1 humanoid robot [video]",
-      "url": "https://www.youtube.com/watch?v=nYNO-f4VChw",
-      "summary": "Article URL: https://www.youtube.com/watch?v=nYNO-f4VChw\nComments URL: https://news.ycombinator.com/item?id=50948837\nPoints: 1\n# Comments: 0",
-      "detail": "Article URL: https://www.youtube.com/watch?v=nYNO-f4VChw\nComments URL: https://news.ycombinator.com/item?id=50948837\nPoints: 1\n# Comments: 0",
-      "source": "Hacker News",
-      "source_authority": 0.8,
-      "date": "2026-12-18",
-      "score": 0.64
+      "title": "双重验证加通行密钥也没用：索尼 PSN 客服渠道疑似出内鬼，致博主账号被黑客狂买超百款游戏",
+      "url": "https://www.ithome.com/1/044/698.htm",
+      "summary": "IT之家 12 月 20 日消息，据外媒 NoteBook Check 报道，近期英国知名 YouTube 博主 SpawnPoiint 遭遇 PlayStation Network（PSN）账号盗用事件，他结束旅行回家后发现自己无法登录 PSN 账号，尽管账号此前已经启用双重身份验证（2FA）和通行密钥，攻击者竟还是成功接管了账号。他随即联系索尼客服，首先尝试通过 AI 聊天机器人解决问题，但未能成功，随后被转接至人工客服。为验证账号归属，SpawnPoiint 向客服提供了近期一笔 PlayStation Store（PS Store）交易编号。然而，该编号与 PSN 系统记录不符，导致多名客服人员先后结束了对话。随后，他决定在社交媒体上公开整个事件，很快便有 PlayStation 代表主动致电联系。索尼方面表示，攻击者此前向在线客服提供了部分 PSN 登录信息和一笔交易编号，便成功修改了账号绑定邮箱，进而控制整个账号。对此，SpawnPoiint 强调，自己从未向任何人透露过相关记录。后续索尼对此回应称：“相关信息有可能来自另一名客服人员，目前我们正在对此展开调查。”Spawn",
+      "detail": "IT之家 12 月 20 日消息，据外媒 NoteBook Check 报道，近期英国知名 YouTube 博主 SpawnPoiint 遭遇 PlayStation Network（PSN）账号盗用事件，他结束旅行回家后发现自己无法登录 PSN 账号，尽管账号此前已经启用双重身份验证（2FA）和通行密钥，攻击者竟还是成功接管了账号。他随即联系索尼客服，首先尝试通过 AI 聊天机器人解决问题，但未能成功，随后被转接至人工客服。为验证账号归属，SpawnPoiint 向客服提供了近期一笔 PlayStation Store（PS Store）交易编号。然而，该编号与 PSN 系统记录不符，导致多名客服人员先后结束了对话。随后，他决定在社交媒体上公开整个事件，很快便有 PlayStation 代表主动致电联系。索尼方面表示，攻击者此前向在线客服提供了部分 PSN 登录信息和一笔交易编号，便成功修改了账号绑定邮箱，进而控制整个账号。对此，SpawnPoiint 强调，自己从未向任何人透露过相关记录。后续索尼对此回应称：“相关信息有可能来自另一名客服人员，目前我们正在对此展开调查。”Spawn",
+      "source": "ITHome",
+      "source_authority": 0.75,
+      "date": "2026-12-20",
+      "score": 0.71
     }
   ]
 }
