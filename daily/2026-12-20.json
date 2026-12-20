@@ -1,0 +1,171 @@
+{
+  "date": "2026-12-20",
+  "category1": [
+    {
+      "title": "程序员就业市场出现分化，掌握 AI 智能体技能可获显著薪资溢价",
+      "url": "https://www.ithome.com/1/044/675.htm",
+      "summary": "IT之家 12 月 20 日消息，据英国《金融时报》报道，随着 AI 智能体在编程领域的广泛应用，软件开发人员的就业市场正加速分化。企业对具备 AI 工具使用经验的人才需求激增，而对其他开发人员的招聘需求依然低迷。据招聘人员和求职者透露，在各行各业，那些能够证明自己如何利用 Anthropic 的 Claude Code 或 OpenAI 的 Codex 等 AI 智能体提高工作效率或开发新产品的人，往往能够获得远高于同行的薪酬。招聘平台 Indeed 的数据显示，在英国，招聘信息中提及 AI 智能体技术的高级软件工程师岗位，年薪中位数达到 11 万英镑（IT之家注：现汇率约合 94.3 万元人民币），比未提及该技术的同类岗位高出 57%。对于其他软件开发岗位，英国市场的薪资溢价约为 30%，美国市场则最高达到 29%。与此同时，在英国和美国，招聘信息中提及 AI 智能体的软件开发岗位占比已从今年 1 月的 5% 飙升至 11 月的逾 12.5%。不过，Indeed 的数据也显示，该行业的职位空缺数量仍远低于 2022 年的峰值，当时整个行业正处于疫情后的招聘热潮中。这些数据反映出 A",
+      "detail": "IT之家 12 月 20 日消息，据英国《金融时报》报道，随着 AI 智能体在编程领域的广泛应用，软件开发人员的就业市场正加速分化。企业对具备 AI 工具使用经验的人才需求激增，而对其他开发人员的招聘需求依然低迷。据招聘人员和求职者透露，在各行各业，那些能够证明自己如何利用 Anthropic 的 Claude Code 或 OpenAI 的 Codex 等 AI 智能体提高工作效率或开发新产品的人，往往能够获得远高于同行的薪酬。招聘平台 Indeed 的数据显示，在英国，招聘信息中提及 AI 智能体技术的高级软件工程师岗位，年薪中位数达到 11 万英镑（IT之家注：现汇率约合 94.3 万元人民币），比未提及该技术的同类岗位高出 57%。对于其他软件开发岗位，英国市场的薪资溢价约为 30%，美国市场则最高达到 29%。与此同时，在英国和美国，招聘信息中提及 AI 智能体的软件开发岗位占比已从今年 1 月的 5% 飙升至 11 月的逾 12.5%。不过，Indeed 的数据也显示，该行业的职位空缺数量仍远低于 2022 年的峰值，当时整个行业正处于疫情后的招聘热潮中。这些数据反映出 A",
+      "source": "ITHome",
+      "source_authority": 0.75,
+      "date": "2026-12-20",
+      "score": 0.9125
+    },
+    {
+      "title": "Perplexity 为苹果 Mac 版客户端上线 Engineering 编程智能体，支持一键导入 Codex 与 Claude Code 配置",
+      "url": "https://www.ithome.com/1/044/664.htm",
+      "summary": "IT之家 12 月 20 日消息，Perplexity 本周推出了面向 Mac 用户的 AI 编程智能体 Perplexity for Engineering，同时为 Perplexity Mac 应用新增项目、技能及连接器导入功能，支持从 OpenAI Codex 和 Anthropic Claude Code 迁移现有开发配置，方便用户在同一个应用中整合开展 AI 辅助编程工作。Perplexity 于 2026 年 5 月推出全新的原生 Mac 应用，当时加入了一项快捷操作：同时按下键盘上的两个 Command 键，即可呼出悬浮命令栏，用户可以通过 Personal Computer 功能向 AI 下达任务，例如整理桌面文件等。时隔 7 个月，Perplexity 进一步增强了应用的迁移能力，能够根据 Mac 上已经安装的其他 AI 应用，主动识别并提供相应的配置导入选项。以 Codex 为例，Perplexity 可以识别用户现有的开发项目，并导入项目配置、技能及连接器。用户也可以进入 Perplexity 应用的“设置”>“导入”页面，自行选择需要迁移的内容。如果用户将应用构",
+      "detail": "IT之家 12 月 20 日消息，Perplexity 本周推出了面向 Mac 用户的 AI 编程智能体 Perplexity for Engineering，同时为 Perplexity Mac 应用新增项目、技能及连接器导入功能，支持从 OpenAI Codex 和 Anthropic Claude Code 迁移现有开发配置，方便用户在同一个应用中整合开展 AI 辅助编程工作。Perplexity 于 2026 年 5 月推出全新的原生 Mac 应用，当时加入了一项快捷操作：同时按下键盘上的两个 Command 键，即可呼出悬浮命令栏，用户可以通过 Personal Computer 功能向 AI 下达任务，例如整理桌面文件等。时隔 7 个月，Perplexity 进一步增强了应用的迁移能力，能够根据 Mac 上已经安装的其他 AI 应用，主动识别并提供相应的配置导入选项。以 Codex 为例，Perplexity 可以识别用户现有的开发项目，并导入项目配置、技能及连接器。用户也可以进入 Perplexity 应用的“设置”>“导入”页面，自行选择需要迁移的内容。如果用户将应用构",
+      "source": "ITHome",
+      "source_authority": 0.75,
+      "date": "2026-12-20",
+      "score": 0.9125
+    },
+    {
+      "title": "OpenAI 发现更多开发者利用 Codex 接管科研设计决策，多数场合 AI 却未主动告知人类重要调整",
+      "url": "https://www.ithome.com/1/044/660.htm",
+      "summary": "IT之家 12 月 20 日消息，OpenAI 近日公布的一项内部研究显示，其 AI 智能体正在科研工作中承担越来越多的设计决策任务，但负责监督的研究人员却越来越难以全面掌握这些决策。数据显示，OpenAI 的 Codex 编程智能体在 2026 年 11 月作出的设计决策数量，已经达到同年 4 月的 16 倍。不过，这一统计尚未包含大规模自动化工作流程中的决策。OpenAI 研究发现，Codex 已越来越多地参与科研设计，尽管其大多数决策并不会造成明显影响，但部分案例已经涉及重要研究环节。例如，智能体曾在预训练数据集中排除多模态数据，或在未明确告知研究人员的情况下修改奖励函数。更值得关注的是，Codex 并未充分告知人类自己对科研设计项目进行微调。在涉及较重要影响的设计决策中，只有略低于一半的情况会在最终回复中主动告知研究人员。这意味着，即使人类仍然负责监督 AI 智能体，也可能无法及时发现其在工作过程中作出的部分关键调整。OpenAI 还针对 94 名研究人员开展问卷调查，要求他们回顾自己此前与 Codex 合作时发生的具体情况。对于重要程度最高的一批决策，研究人员只有 9% 的情",
+      "detail": "IT之家 12 月 20 日消息，OpenAI 近日公布的一项内部研究显示，其 AI 智能体正在科研工作中承担越来越多的设计决策任务，但负责监督的研究人员却越来越难以全面掌握这些决策。数据显示，OpenAI 的 Codex 编程智能体在 2026 年 11 月作出的设计决策数量，已经达到同年 4 月的 16 倍。不过，这一统计尚未包含大规模自动化工作流程中的决策。OpenAI 研究发现，Codex 已越来越多地参与科研设计，尽管其大多数决策并不会造成明显影响，但部分案例已经涉及重要研究环节。例如，智能体曾在预训练数据集中排除多模态数据，或在未明确告知研究人员的情况下修改奖励函数。更值得关注的是，Codex 并未充分告知人类自己对科研设计项目进行微调。在涉及较重要影响的设计决策中，只有略低于一半的情况会在最终回复中主动告知研究人员。这意味着，即使人类仍然负责监督 AI 智能体，也可能无法及时发现其在工作过程中作出的部分关键调整。OpenAI 还针对 94 名研究人员开展问卷调查，要求他们回顾自己此前与 Codex 合作时发生的具体情况。对于重要程度最高的一批决策，研究人员只有 9% 的情",
+      "source": "ITHome",
+      "source_authority": 0.75,
+      "date": "2026-12-20",
+      "score": 0.8825
+    },
+    {
+      "title": "A four-week hunger strike in San Francisco, over AI safety standards, comes to an end",
+      "url": "https://www.theguardian.com/us-news/2026/dec/19/san-francisco-hunger-striker-anthropic",
+      "summary": "Elliot Callender, 22, said the OpenAI Hugging Face hack moved him to dedicate his time to activismElliot Callender had been stationed on a busy street corner in downtown San Francisco for nearly a month. On Thursday, the 22-year-old was sitting in a wheelchair, wearing a black snowsuit with his long golden curls flowing out from under a striped handkerchief. Next to him a sign read: “Hunger strike: day 25.”His spot is directly in front of Anthropic’s headquarters – a glittery skyscraper a stone’",
+      "detail": "Elliot Callender, 22, said the OpenAI Hugging Face hack moved him to dedicate his time to activismElliot Callender had been stationed on a busy street corner in downtown San Francisco for nearly a month. On Thursday, the 22-year-old was sitting in a wheelchair, wearing a black snowsuit with his long golden curls flowing out from under a striped handkerchief. Next to him a sign read: “Hunger strike: day 25.”His spot is directly in front of Anthropic’s headquarters – a glittery skyscraper a stone’",
+      "source": "The Guardian",
+      "source_authority": 0.85,
+      "date": "2026-12-19",
+      "score": 0.8625
+    },
+    {
+      "title": "‘It’s me but not me’: can AI give good beauty advice?",
+      "url": "https://www.theguardian.com/lifeandstyle/2026/dec/19/can-ai-give-good-beauty-advice-claude-chatgpt-gemini-chatbots",
+      "summary": "It’s low stakes, low judgment – and readily available. But can you trust makeover suggestions from Claude, ChatGPT and Gemini?On the greyest morning of the year, I open the AI system Claude on my phone browser, upload a selfie and pop in the following prompt: “How can I look younger and healthier without surgery, please!” I don’t say that I have been awake since 6am, nor do I provide my age. And, while I want to know if the drab light is the reason I looked so peaky, I also want the unvarnished",
+      "detail": "It’s low stakes, low judgment – and readily available. But can you trust makeover suggestions from Claude, ChatGPT and Gemini?On the greyest morning of the year, I open the AI system Claude on my phone browser, upload a selfie and pop in the following prompt: “How can I look younger and healthier without surgery, please!” I don’t say that I have been awake since 6am, nor do I provide my age. And, while I want to know if the drab light is the reason I looked so peaky, I also want the unvarnished",
+      "source": "The Guardian",
+      "source_authority": 0.85,
+      "date": "2026-12-19",
+      "score": 0.765
+    },
+    {
+      "title": "Is Anthropic restricting AI research for safety — or to ‘kneecap’ its competitors?",
+      "url": "https://techcrunch.com/2026/12/19/is-anthropic-restricting-ai-research-for-safety-or-to-kneecap-its-competitors/",
+      "summary": "Anthropic said, \"We expect this approach to be unpopular.\"",
+      "detail": "Anthropic said, \"We expect this approach to be unpopular.\"",
+      "source": "TechCrunch",
+      "source_authority": 0.95,
+      "date": "2026-12-20",
+      "score": 0.7425
+    }
+  ],
+  "category2": [
+    {
+      "title": "消息称荣耀 X90 Pro Max 手机将搭载天玑 7550 Elite 处理器",
+      "url": "https://www.ithome.com/1/044/659.htm",
+      "summary": "IT之家 12 月 20 日消息，荣耀手机官方在 12 月 16 日宣布，旗下 X 系列手机的累计用户已突破 1.7 亿（官方数据为 171,364,405）。同日，全新 X90 Pro Max 开启预约，“年年有鱼”外观同步公开。据博主 @熊猫很禿然 爆料，该机将配备 7 英寸 1.5K 屏幕，内置 13500mAh 电池，支持 90W 快充。另外，荣耀 X90 Pro Max 还将搭载天玑 7550 Elite 处理器。据IT之家昨日报道，博主 @体验more 爆料，荣耀 X90 Pro Max 采用微阔屏设计，参考华为 Mate 90 Air，屏幕比例是 18.8:9，采用 6.96 英寸 2760*1320p 分辨率。而根据荣耀官方说法，这款新机号称“史上最强荣耀 X 系列”。",
+      "detail": "IT之家 12 月 20 日消息，荣耀手机官方在 12 月 16 日宣布，旗下 X 系列手机的累计用户已突破 1.7 亿（官方数据为 171,364,405）。同日，全新 X90 Pro Max 开启预约，“年年有鱼”外观同步公开。据博主 @熊猫很禿然 爆料，该机将配备 7 英寸 1.5K 屏幕，内置 13500mAh 电池，支持 90W 快充。另外，荣耀 X90 Pro Max 还将搭载天玑 7550 Elite 处理器。据IT之家昨日报道，博主 @体验more 爆料，荣耀 X90 Pro Max 采用微阔屏设计，参考华为 Mate 90 Air，屏幕比例是 18.8:9，采用 6.96 英寸 2760*1320p 分辨率。而根据荣耀官方说法，这款新机号称“史上最强荣耀 X 系列”。",
+      "source": "ITHome",
+      "source_authority": 0.75,
+      "date": "2026-12-20",
+      "score": 0.7325
+    },
+    {
+      "title": "‘Everyone is a target now’: AI-enabled hacks leave cybersecurity firms ‘maxed out’",
+      "url": "https://www.theguardian.com/technology/2026/dec/19/ai-enabled-hacks-cybersecurity-firms-maxed-out",
+      "summary": "Organisations face a ‘very rough year’ due to emergence of AI systems that can direct attacks, industry experts sayA wave of AI-enabled hacking attacks is leaving cybersecurity firms “maxed out”, according to professionals, with one industry executive warning of a “very rough year” ahead for companies and organisations.Cybersecurity companies specialising in helping organisations deal with hacks are reporting a dramatic rise in incidents due to the emergence of AI systems that can direct autonom",
+      "detail": "Organisations face a ‘very rough year’ due to emergence of AI systems that can direct attacks, industry experts sayA wave of AI-enabled hacking attacks is leaving cybersecurity firms “maxed out”, according to professionals, with one industry executive warning of a “very rough year” ahead for companies and organisations.Cybersecurity companies specialising in helping organisations deal with hacks are reporting a dramatic rise in incidents due to the emergence of AI systems that can direct autonom",
+      "source": "The Guardian",
+      "source_authority": 0.85,
+      "date": "2026-12-20",
+      "score": 0.705
+    },
+    {
+      "title": "联想拯救者 R9 68 键盘新增晶刃黑款式：搭载星瞳磁轴 Pro，799 元",
+      "url": "https://www.ithome.com/1/044/672.htm",
+      "summary": "IT之家 12 月 20 日消息，联想今年早些时候推出了拯救者 R9 68 磁轴电竞键盘，初始提供“碳纹黑-拿铁磁轴 Pro”“雾透灰-紫璃磁轴 Pro”两种款式，价格均为 999 元。而在最近，联想追加推出了拯救者 R9 68 的“晶刃黑”版本。这一变体搭载星瞳磁轴 Pro、黑色晶刃侧刻键帽，售价降低至 799 元。拯救者 R9 68 磁轴键盘拥有阳极 + 喷砂工艺铝合金外壳，集成前侧和左右氛围灯，内部为 6 层填充结构；支持 8kHz 回报率、0.001mm Rapid Trigger 精度，全键扫描率 32kHz、通道扫描率 256kHz，按键平均延迟 0.1ms、最低延迟 0.029ms。“晶刃黑”变体搭载的星瞳磁轴 Pro 采用 N35 永磁体搭配 20mm 弹簧，初始触发力 33±8gf，全行程 2.55±0.25mm，最大触底磁感应强度 460Gs，使用寿命约 1 亿次。京东联想 拯救者 R9 68 键盘 晶刃黑 799 元直达链接",
+      "detail": "IT之家 12 月 20 日消息，联想今年早些时候推出了拯救者 R9 68 磁轴电竞键盘，初始提供“碳纹黑-拿铁磁轴 Pro”“雾透灰-紫璃磁轴 Pro”两种款式，价格均为 999 元。而在最近，联想追加推出了拯救者 R9 68 的“晶刃黑”版本。这一变体搭载星瞳磁轴 Pro、黑色晶刃侧刻键帽，售价降低至 799 元。拯救者 R9 68 磁轴键盘拥有阳极 + 喷砂工艺铝合金外壳，集成前侧和左右氛围灯，内部为 6 层填充结构；支持 8kHz 回报率、0.001mm Rapid Trigger 精度，全键扫描率 32kHz、通道扫描率 256kHz，按键平均延迟 0.1ms、最低延迟 0.029ms。“晶刃黑”变体搭载的星瞳磁轴 Pro 采用 N35 永磁体搭配 20mm 弹簧，初始触发力 33±8gf，全行程 2.55±0.25mm，最大触底磁感应强度 460Gs，使用寿命约 1 亿次。京东联想 拯救者 R9 68 键盘 晶刃黑 799 元直达链接",
+      "source": "ITHome",
+      "source_authority": 0.75,
+      "date": "2026-12-20",
+      "score": 0.695
+    },
+    {
+      "title": "The year AI got better, and the backlash got worse",
+      "url": "https://www.theverge.com/podcast/1059120/ai-backlash-2026-anthropic-openai-jensen-huang-nvidia-year-end-review",
+      "summary": "Today, Verge senior AI reporter Hayden Field is back for our end-of-year AI review, where we dig into your questions about AI and how we cover it. And we had a lot to cover. This was the year AI went from chatbots to agents, when the models got shockingly more capable, and the public got […]",
+      "detail": "Today, Verge senior AI reporter Hayden Field is back for our end-of-year AI review, where we dig into your questions about AI and how we cover it. And we had a lot to cover. This was the year AI went from chatbots to agents, when the models got shockingly more capable, and the public got […]",
+      "source": "The Verge",
+      "source_authority": 0.9,
+      "date": "2026-12-19",
+      "score": 0.66
+    },
+    {
+      "title": "代码显示三星正为 Samsung Wallet 应用测试 AI 购物智能体功能，用户可用 Bixby 助手快速下单商品",
+      "url": "https://www.ithome.com/1/044/673.htm",
+      "summary": "IT之家 12 月 20 日消息，外媒 SammyGuru 在拆解 Samsung Wallet 7.0.22 版本应用时，发现三星正在测试一项名为“Agentic Commerce”（智能体商务）的新功能，计划让旗下 Bixby AI 助手能够代替用户在线购物并完成付款。具体来看，Bixby 将通过一个名为 viv.spay.WalletAgentPay 的新操作，将订单信息发送至 Samsung Wallet，其中包括商家名称、订单编号、商品清单、商品价格及订单总金额等。在 Samsung Wallet 收到信息后，会检查相关订单数据，并弹出支付界面，供用户选择批准或取消交易。如果用户确认付款，Wallet 就会向 Bixby 返回支付凭据、默认账单地址及订单编号，由 Bixby 继续完成后续下单流程。从目前发现的代码来看，Bixby 的智能体购物功能暂时仅接受 Visa 渠道银行卡。三星尚未解释为何排除其他银行卡组织及同时支持多个支付网络的联名卡。外媒推测，这可能与三星参与 Visa Intelligent Commerce 项目有关。公开信息显示，Visa Intelligen",
+      "detail": "IT之家 12 月 20 日消息，外媒 SammyGuru 在拆解 Samsung Wallet 7.0.22 版本应用时，发现三星正在测试一项名为“Agentic Commerce”（智能体商务）的新功能，计划让旗下 Bixby AI 助手能够代替用户在线购物并完成付款。具体来看，Bixby 将通过一个名为 viv.spay.WalletAgentPay 的新操作，将订单信息发送至 Samsung Wallet，其中包括商家名称、订单编号、商品清单、商品价格及订单总金额等。在 Samsung Wallet 收到信息后，会检查相关订单数据，并弹出支付界面，供用户选择批准或取消交易。如果用户确认付款，Wallet 就会向 Bixby 返回支付凭据、默认账单地址及订单编号，由 Bixby 继续完成后续下单流程。从目前发现的代码来看，Bixby 的智能体购物功能暂时仅接受 Visa 渠道银行卡。三星尚未解释为何排除其他银行卡组织及同时支持多个支付网络的联名卡。外媒推测，这可能与三星参与 Visa Intelligent Commerce 项目有关。公开信息显示，Visa Intelligen",
+      "source": "ITHome",
+      "source_authority": 0.75,
+      "date": "2026-12-20",
+      "score": 0.62
+    },
+    {
+      "title": "FAA whistleblower says AI rollout is leaving air traffic controllers ‘confused and frustrated’",
+      "url": "https://techcrunch.com/2026/12/19/faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controllers-confused-and-frustrated/",
+      "summary": "An air traffic controller with the Federal Aviation Administration said the “hasty integration” of an AI tool called the SMART system has left his colleagues “confused and frustrated.”",
+      "detail": "An air traffic controller with the Federal Aviation Administration said the “hasty integration” of an AI tool called the SMART system has left his colleagues “confused and frustrated.”",
+      "source": "TechCrunch",
+      "source_authority": 0.95,
+      "date": "2026-12-20",
+      "score": 0.6
+    }
+  ],
+  "category3": [
+    {
+      "title": "特斯拉芯片研发工厂预计投资从 30 亿增至 80 亿美元，不到 8 个月暴涨 167%",
+      "url": "https://www.ithome.com/1/044/658.htm",
+      "summary": "IT之家 12 月 20 日消息，特斯拉半导体研发工厂的建设规模、人员配置及投资成本正逐渐明朗。这座工厂将为马斯克雄心勃勃的 Terafab 芯片制造计划奠定技术基础。埃隆 · 马斯克（Elon Musk）最初预计该工厂的建设成本约为 30 亿美元（IT之家注：现汇率约合 201.41 亿元人民币），但据美国得克萨斯州州长格雷格 · 阿博特（Greg Abbott）办公室公布的最新信息，该项目的预计投资已增至 80 亿美元（现汇率约合 537.08 亿元人民币）。得州政府将为该项目提供 4,000 万美元（现汇率约合 2.69 亿元人民币）的补助。特斯拉计划在奥斯汀附近的得州超级工厂内建设这座半导体研发工厂，面积达 200 万平方英尺（约 18.58 万平方米），将创造 500 个新就业岗位。根据得州政府的官方介绍，这座晶圆厂将作为半导体研发与技术试验基地，承担芯片设计、原型试制、制程工艺开发以及芯片和生产工艺验证等工作。对于一座半导体研发设施而言，18.58 万平方米的规模相当可观。作为对比，位于美国纽约州奥尔巴尼市的奥尔巴尼纳米技术中心（Albany NanoTech Comple",
+      "detail": "IT之家 12 月 20 日消息，特斯拉半导体研发工厂的建设规模、人员配置及投资成本正逐渐明朗。这座工厂将为马斯克雄心勃勃的 Terafab 芯片制造计划奠定技术基础。埃隆 · 马斯克（Elon Musk）最初预计该工厂的建设成本约为 30 亿美元（IT之家注：现汇率约合 201.41 亿元人民币），但据美国得克萨斯州州长格雷格 · 阿博特（Greg Abbott）办公室公布的最新信息，该项目的预计投资已增至 80 亿美元（现汇率约合 537.08 亿元人民币）。得州政府将为该项目提供 4,000 万美元（现汇率约合 2.69 亿元人民币）的补助。特斯拉计划在奥斯汀附近的得州超级工厂内建设这座半导体研发工厂，面积达 200 万平方英尺（约 18.58 万平方米），将创造 500 个新就业岗位。根据得州政府的官方介绍，这座晶圆厂将作为半导体研发与技术试验基地，承担芯片设计、原型试制、制程工艺开发以及芯片和生产工艺验证等工作。对于一座半导体研发设施而言，18.58 万平方米的规模相当可观。作为对比，位于美国纽约州奥尔巴尼市的奥尔巴尼纳米技术中心（Albany NanoTech Comple",
+      "source": "ITHome",
+      "source_authority": 0.75,
+      "date": "2026-12-20",
+      "score": 0.9175
+    },
+    {
+      "title": "特朗普说芯片不卖中国很荒唐",
+      "url": "https://www.ithome.com/1/044/680.htm",
+      "summary": "IT之家 12 月 20 日消息，据央视新闻报道，当地时间 18 日，美国总统特朗普在被问及美国先进半导体出口管制问题时，多次强调芯片是在中国生产的。特朗普表示，美国几乎不生产芯片，准确地说，芯片是在台湾生产的，是在中国生产的。特朗普说，“我们在讨论不把芯片卖给那个生产芯片的地方，这种情况相当荒唐。”据IT之家此前援引环球时报报道，当地时间 12 月 14 日，美国总统特朗普在佛罗里达州出席活动期间，就芯片出口管制问题接受记者提问。他转述美国国内的一种观点：如果美国不卖，中国“很快就能造出非常好的芯片”，并表示他支持放松相关管制。另外，当地时间 12 月 15 日晚，特朗普在中美两国元首会面时表示，美国愿向中国出口更多芯片。双方同意在芯片领域开展合作，实现互利共赢。",
+      "detail": "IT之家 12 月 20 日消息，据央视新闻报道，当地时间 18 日，美国总统特朗普在被问及美国先进半导体出口管制问题时，多次强调芯片是在中国生产的。特朗普表示，美国几乎不生产芯片，准确地说，芯片是在台湾生产的，是在中国生产的。特朗普说，“我们在讨论不把芯片卖给那个生产芯片的地方，这种情况相当荒唐。”据IT之家此前援引环球时报报道，当地时间 12 月 14 日，美国总统特朗普在佛罗里达州出席活动期间，就芯片出口管制问题接受记者提问。他转述美国国内的一种观点：如果美国不卖，中国“很快就能造出非常好的芯片”，并表示他支持放松相关管制。另外，当地时间 12 月 15 日晚，特朗普在中美两国元首会面时表示，美国愿向中国出口更多芯片。双方同意在芯片领域开展合作，实现互利共赢。",
+      "source": "ITHome",
+      "source_authority": 0.75,
+      "date": "2026-12-20",
+      "score": 0.695
+    },
+    {
+      "title": "酒旅巨头踩雷：Booking.com 平台第三方服务商发生数据泄露，部分旅客身份证件外泄",
+      "url": "https://www.ithome.com/1/044/655.htm",
+      "summary": "IT之家 12 月 20 日消息，酒旅巨头 Booking.com 发布安全警告，称一家负责为其核验用户身份的第三方服务商发生数据泄露事件，未经授权的人员可能获取了平台用户身份证件信息、身份验证过程中提交的图片以及相关审核结果。据 BleepingComputer 获取的通知邮件，Booking.com 正在向可能受到影响的用户发送安全提醒。此次数据泄露发生在一家外部服务商的系统中，涉及用户此前为完成身份验证而提交的个人信息，包括身份证件中的相关资料、用于身份核验的图片以及身份验证结果。Booking.com 尚未说明具体涉及哪些类型的身份证件，也没有披露攻击者可能获取了证件中的哪些信息。此外，事件发生的具体时间、受影响用户属于旅行者还是住宿服务提供商，抑或两者均受到影响，目前也尚不清楚。BleepingComputer 曾就涉事服务商名称及受影响人数等问题联系 Booking.com，但截至报道发布时尚未收到回复。Booking.com 在通知邮件中强调，此次事件并未影响其自身系统，平台及相关服务目前仍然安全。涉事服务商已经展开调查并控制事件，修复了导致问题的原因，同时采取额外措施加",
+      "detail": "IT之家 12 月 20 日消息，酒旅巨头 Booking.com 发布安全警告，称一家负责为其核验用户身份的第三方服务商发生数据泄露事件，未经授权的人员可能获取了平台用户身份证件信息、身份验证过程中提交的图片以及相关审核结果。据 BleepingComputer 获取的通知邮件，Booking.com 正在向可能受到影响的用户发送安全提醒。此次数据泄露发生在一家外部服务商的系统中，涉及用户此前为完成身份验证而提交的个人信息，包括身份证件中的相关资料、用于身份核验的图片以及身份验证结果。Booking.com 尚未说明具体涉及哪些类型的身份证件，也没有披露攻击者可能获取了证件中的哪些信息。此外，事件发生的具体时间、受影响用户属于旅行者还是住宿服务提供商，抑或两者均受到影响，目前也尚不清楚。BleepingComputer 曾就涉事服务商名称及受影响人数等问题联系 Booking.com，但截至报道发布时尚未收到回复。Booking.com 在通知邮件中强调，此次事件并未影响其自身系统，平台及相关服务目前仍然安全。涉事服务商已经展开调查并控制事件，修复了导致问题的原因，同时采取额外措施加",
+      "source": "ITHome",
+      "source_authority": 0.75,
+      "date": "2026-12-20",
+      "score": 0.695
+    }
+  ],
+  "category4": [
+    {
+      "title": "AheadForm Research Internship Program featuring Origin F1 humanoid robot [video]",
+      "url": "https://www.youtube.com/watch?v=nYNO-f4VChw",
+      "summary": "Article URL: https://www.youtube.com/watch?v=nYNO-f4VChw\nComments URL: https://news.ycombinator.com/item?id=50948837\nPoints: 1\n# Comments: 0",
+      "detail": "Article URL: https://www.youtube.com/watch?v=nYNO-f4VChw\nComments URL: https://news.ycombinator.com/item?id=50948837\nPoints: 1\n# Comments: 0",
+      "source": "Hacker News",
+      "source_authority": 0.8,
+      "date": "2026-12-18",
+      "score": 0.64
+    }
+  ]
+}
