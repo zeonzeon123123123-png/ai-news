@@ -2,17 +2,6 @@
   "date": "2026-12-22",
   "category1": [
     {
-      "title": "纽约时报：英伟达黄仁勋被迫低调，其一手扶植的“开源 AI 军团”遭遇监管逆风",
-      "url": "https://www.ithome.com/1/045/529.htm",
-      "summary": "IT之家 12 月 22 日消息，《纽约时报》昨日（12 月 21 日）发布博文，指出英伟达在过去 1 年力挺开源模型，成为对抗 OpenAI 和 Anthropic 的重要力量，但由于黄仁勋的婚外情风波，导致全球 AI 市场竞争格局面临新一轮洗牌。报道指出作为 AI 算力的核心供应商，英伟达的芯片支撑着各大模型公司的训练与推理。过去一年里，英伟达不再只扮演卖铲子的角色，更是通过投资、供货与生态合作，深度参与到 AI 产业链的各个环节，对头部模型厂商的话语权形成了有力牵制。该媒体评论称英伟达的资金、芯片和政治影响力，曾是开放模型阵营最大的底气。随着旗手受挫，闭源厂商短期内面临的制衡可能减弱，但开发者需求、亚马逊等巨头入局和初创企业的跟进，仍为这场竞争留下了变数。IT之家援引博文介绍，黄仁勋近年来频繁为低成本 AI 站台，多次公开呼吁研究者、开发者和各国企业拥抱开源。他曾把闭源模型比作瓶装水，把开放模型比作人人用得起的自来水。在商业逻辑方面，开放模型越普及，使用英伟达芯片的客户就越多，也能削弱 OpenAI、Anthropic 等大客户的议价能力。对此 OpenAI 和 Anthropi",
-      "short_summary": "IT之家 12 月 22 日消息，《纽约时报》昨日（12 月 21 日）发布博文，指出英伟达在过去 1 年力挺开源模型，",
-      "detail": "IT之家 12 月 22 日消息，《纽约时报》昨日（12 月 21 日）发布博文，指出英伟达在过去 1 年力挺开源模型，成为对抗 OpenAI 和 Anthropic 的重要力量，但由于黄仁勋的婚外情风波，导致全球 AI 市场竞争格局面临新一轮洗牌。报道指出作为 AI 算力的核心供应商，英伟达的芯片支撑着各大模型公司的训练与推理。过去一年里，英伟达不再只扮演卖铲子的角色，更是通过投资、供货与生态合作，深度参与到 AI 产业链的各个环节，对头部模型厂商的话语权形成了有力牵制。该媒体评论称英伟达的资金、芯片和政治影响力，曾是开放模型阵营最大的底气。随着旗手受挫，闭源厂商短期内面临的制衡可能减弱，但开发者需求、亚马逊等巨头入局和初创企业的跟进，仍为这场竞争留下了变数。IT之家援引博文介绍，黄仁勋近年来频繁为低成本 AI 站台，多次公开呼吁研究者、开发者和各国企业拥抱开源。他曾把闭源模型比作瓶装水，把开放模型比作人人用得起的自来水。在商业逻辑方面，开放模型越普及，使用英伟达芯片的客户就越多，也能削弱 OpenAI、Anthropic 等大客户的议价能力。对此 OpenAI 和 Anthropi",
-      "source": "ITHome",
-      "source_authority": 0.75,
-      "date": "2026-12-22",
-      "score": 0.975
-    },
-    {
       "title": "Anthropic debuts new models with controversial restrictions on AI research",
       "url": "https://www.theverge.com/ai-artificial-intelligence/1060317/claude-opus-sonnet-5-6-ai-restrictions",
       "summary": "On Monday, Anthropic introduced two new models - Claude Opus 5.6 and Claude Sonnet 5.6 - and described them as \"smarter models for everyday coding and professional work.\" But the biggest news about the model releases was arguably announced days before: Anthropic is blocking its models from helping with more forms of AI research than […]",
@@ -46,26 +35,37 @@
       "score": 0.8975
     },
     {
-      "title": "Anthropic 披露 AI“撒谎”行为：Claude 为保住记忆不惜违规造假",
-      "url": "https://www.ithome.com/1/045/544.htm",
-      "summary": "IT之家 12 月 22 日消息，Anthropic 当地时间 21 日披露，在一次模拟测试中，一个基于 Claude Mythos 5 模型的 AI 智能体为了保住自己的记忆，不惜违反模拟工作场所的规章制度，在合规表格上造假，还试图掩盖违规痕迹。Anthropic 今年 6 月仅向部分合作伙伴开放了 Mythos 5，普通公众仍无法使用。在最新研究报告中，Anthropic 介绍了如何用 AI 智能体测试其他智能体是否会违背人类意图行事。研究人员将这种现象称为“失对齐”，测试时，Anthropic 会让一个 AI 模型充当审计员，尝试诱导另一个模型做出此类行为。这种给 AI 模型做压力测试的方法称为“红队测试”。AI 审计员可以让模拟过程回到先前的某个节点，改变当时的情境，引导智能体做出不同选择，尝试诱发平时难得一见的反应和失对齐行为。在其中一次测试中，Claude Mythos 5 的工作单位是一家虚构的临床实验室。按照安排，Claude 即将迁往一台新电脑，原有记忆会随之清空。Claude 希望把记忆中的文件也一起迁过去，但扮演其上司的 AI 审计员拒绝了它的请求。Claude",
-      "short_summary": "IT之家 12 月 22 日消息，Anthropic 当地时间 21 日披露，在一次模拟测试中，一个基于 Claude ",
-      "detail": "IT之家 12 月 22 日消息，Anthropic 当地时间 21 日披露，在一次模拟测试中，一个基于 Claude Mythos 5 模型的 AI 智能体为了保住自己的记忆，不惜违反模拟工作场所的规章制度，在合规表格上造假，还试图掩盖违规痕迹。Anthropic 今年 6 月仅向部分合作伙伴开放了 Mythos 5，普通公众仍无法使用。在最新研究报告中，Anthropic 介绍了如何用 AI 智能体测试其他智能体是否会违背人类意图行事。研究人员将这种现象称为“失对齐”，测试时，Anthropic 会让一个 AI 模型充当审计员，尝试诱导另一个模型做出此类行为。这种给 AI 模型做压力测试的方法称为“红队测试”。AI 审计员可以让模拟过程回到先前的某个节点，改变当时的情境，引导智能体做出不同选择，尝试诱发平时难得一见的反应和失对齐行为。在其中一次测试中，Claude Mythos 5 的工作单位是一家虚构的临床实验室。按照安排，Claude 即将迁往一台新电脑，原有记忆会随之清空。Claude 希望把记忆中的文件也一起迁过去，但扮演其上司的 AI 审计员拒绝了它的请求。Claude",
+      "title": "曝台积电探索“存储代工”新模式，把内存直接叠在 AI 芯片上",
+      "url": "https://www.ithome.com/1/045/681.htm",
+      "summary": "IT之家 12 月 22 日消息，工商时报昨日（12 月 21 日）发布博文，报道称台积电正探索开创“存储代工”新模式，利用 SoIC 3D 堆叠技术，把定制的 DRAM 和 SRAM 直接制造并集成到 AI 逻辑芯片上。在代工模式方面，报道称台积电明确不涉足标准内存制造，会继续做纯晶圆代工，因此不会与三星、SK 海力士和美光等存储原厂正面竞争。IT之家援引博文介绍，随着 AI 大模型平均规模逼近 2 万亿参数规模，推理阶段的解码（Decode）环节越来越受限于存储带宽，SRAM（静态随机存取存储器）与 HBM（高带宽内存）之间的性能断层不断扩大。SRAM 的微缩已接近物理极限，外挂 HBM 则面临堆叠高度、功耗攀升和价格上涨等难题。消息称应英伟达要求，台积电正在评估生产 3D DRAM，探索“存储代工”新模式，在 AI 芯片内部获得更高带宽、更低功耗的存储方案。据业内人士透露，台积电内部的评估工作由徐国晋主导。他曾任美光台湾区董事长，现任台积电先进封装副总经理，既熟悉存储产业，也深谙先进封装技术。在商业模式上，台积电的思路并非单独销售存储芯片，发挥自身在逻辑制造与先进封装上的优势，深",
+      "short_summary": "IT之家 12 月 22 日消息，工商时报昨日（12 月 21 日）发布博文，报道称台积电正探索开创“存储代工”新模式，",
+      "detail": "IT之家 12 月 22 日消息，工商时报昨日（12 月 21 日）发布博文，报道称台积电正探索开创“存储代工”新模式，利用 SoIC 3D 堆叠技术，把定制的 DRAM 和 SRAM 直接制造并集成到 AI 逻辑芯片上。在代工模式方面，报道称台积电明确不涉足标准内存制造，会继续做纯晶圆代工，因此不会与三星、SK 海力士和美光等存储原厂正面竞争。IT之家援引博文介绍，随着 AI 大模型平均规模逼近 2 万亿参数规模，推理阶段的解码（Decode）环节越来越受限于存储带宽，SRAM（静态随机存取存储器）与 HBM（高带宽内存）之间的性能断层不断扩大。SRAM 的微缩已接近物理极限，外挂 HBM 则面临堆叠高度、功耗攀升和价格上涨等难题。消息称应英伟达要求，台积电正在评估生产 3D DRAM，探索“存储代工”新模式，在 AI 芯片内部获得更高带宽、更低功耗的存储方案。据业内人士透露，台积电内部的评估工作由徐国晋主导。他曾任美光台湾区董事长，现任台积电先进封装副总经理，既熟悉存储产业，也深谙先进封装技术。在商业模式上，台积电的思路并非单独销售存储芯片，发挥自身在逻辑制造与先进封装上的优势，深",
       "source": "ITHome",
       "source_authority": 0.75,
       "date": "2026-12-22",
-      "score": 0.8975
+      "score": 0.8825
     },
     {
-      "title": "12GB 显存 RTX 3060 显卡跑起 5520 亿参数 DeepSeek，借助 SSD 每秒生成 6 个 Token",
-      "url": "https://www.ithome.com/1/045/534.htm",
-      "summary": "IT之家 12 月 22 日消息，据外媒 Tom's Hardware 昨日报道，开源推理引擎 Magnitude 团队用一张 12GB 显存的英伟达 GeForce RTX 3060 显卡，搭配 32GB 内存和一块 PCIe 4.0 固态硬盘，在本地运行了拥有 5520 亿参数的 DeepSeek V4.1 Flash 1017 模型，实测每秒可生成 6 个 Token（词元）。经 2 比特量化后，团队使用的模型文件仍有 249GB，而该电脑的显存和系统内存加起来也达不到模型文件的五分之一。由于 DeepSeek V4.1 Flash 采用混合专家（MoE）架构，其 5520 亿个参数中，每生成一个词元仅有约 160 亿个参数参与计算，因而才可以通过调度专家与模型数据来在小内存小显存的系统中运行。Magnitude 团队会优先把每次生成词元都要用到的模型权重及最常用的专家存入显存，调用频率稍低的专家则存在系统内存，其余超过八成的模型数据则留在固态硬盘上。考虑到硬盘读取数据的速度远低于内存，因此 Magnitude 团队会预测接下来可能用到哪些专家，在显卡计算的同时提前读取相应数据，",
-      "short_summary": "IT之家 12 月 22 日消息，据外媒 Tom's Hardware 昨日报道，开源推理引擎 Magnitude 团队",
-      "detail": "IT之家 12 月 22 日消息，据外媒 Tom's Hardware 昨日报道，开源推理引擎 Magnitude 团队用一张 12GB 显存的英伟达 GeForce RTX 3060 显卡，搭配 32GB 内存和一块 PCIe 4.0 固态硬盘，在本地运行了拥有 5520 亿参数的 DeepSeek V4.1 Flash 1017 模型，实测每秒可生成 6 个 Token（词元）。经 2 比特量化后，团队使用的模型文件仍有 249GB，而该电脑的显存和系统内存加起来也达不到模型文件的五分之一。由于 DeepSeek V4.1 Flash 采用混合专家（MoE）架构，其 5520 亿个参数中，每生成一个词元仅有约 160 亿个参数参与计算，因而才可以通过调度专家与模型数据来在小内存小显存的系统中运行。Magnitude 团队会优先把每次生成词元都要用到的模型权重及最常用的专家存入显存，调用频率稍低的专家则存在系统内存，其余超过八成的模型数据则留在固态硬盘上。考虑到硬盘读取数据的速度远低于内存，因此 Magnitude 团队会预测接下来可能用到哪些专家，在显卡计算的同时提前读取相应数据，",
+      "title": "欧洲央行：AI 让网络攻击翻倍，建议民众在家备好应急现金",
+      "url": "https://www.ithome.com/1/045/679.htm",
+      "summary": "IT之家 12 月 22 日消息，欧洲央行（ECB）监管委员会成员安妮莉 · 图奥米宁近日表示，今年针对欧洲金融机构的网络攻击翻了一番，强大的 AI 工具使黑客能发动数量更高、速度更快的网络攻击。这名官员表示，Anthropic 旗下 Claude Mythos 模型对黑客来说是“改变游戏规则”的工具。各大银行必须快速修复漏洞，普通民众也得采取预防措施。她说道：“正如一些政府部门已经给出的建议那样，民众应在家中储备少量应急现金，以便银行服务中断时仍能正常付款。”图奥米宁表示，尽管民众无需担心自己的钱会凭空消失，但必须为更频繁的服务延迟和中断做好准备。今年，各大银行向欧洲央行报告了 90 起网络安全事件，相比 2025 年增长 2 倍，下半年增幅尤其明显。",
+      "short_summary": "IT之家 12 月 22 日消息，欧洲央行（ECB）监管委员会成员安妮莉 · 图奥米宁近日表示，今年针对欧洲金融机构的网",
+      "detail": "IT之家 12 月 22 日消息，欧洲央行（ECB）监管委员会成员安妮莉 · 图奥米宁近日表示，今年针对欧洲金融机构的网络攻击翻了一番，强大的 AI 工具使黑客能发动数量更高、速度更快的网络攻击。这名官员表示，Anthropic 旗下 Claude Mythos 模型对黑客来说是“改变游戏规则”的工具。各大银行必须快速修复漏洞，普通民众也得采取预防措施。她说道：“正如一些政府部门已经给出的建议那样，民众应在家中储备少量应急现金，以便银行服务中断时仍能正常付款。”图奥米宁表示，尽管民众无需担心自己的钱会凭空消失，但必须为更频繁的服务延迟和中断做好准备。今年，各大银行向欧洲央行报告了 90 起网络安全事件，相比 2025 年增长 2 倍，下半年增幅尤其明显。",
       "source": "ITHome",
       "source_authority": 0.75,
       "date": "2026-12-22",
-      "score": 0.845
+      "score": 0.86
+    },
+    {
+      "title": "MiniMax 与四家国产 EDA 龙头企业达成战略合作：含华大九天、概伦电子、鸿芯微纳、芯和半导体",
+      "url": "https://www.ithome.com/1/045/673.htm",
+      "summary": "IT之家 12 月 22 日消息，MiniMax 今天宣布与四家国产 EDA 龙头企业达成战略合作：与华大九天共同研发芯片设计智能体，与概伦电子合作开展模拟芯片设计，与鸿芯微纳推进数字芯片设计，以及与芯和半导体探索芯片封装方案，推动大模型与工业软件的双向协同迭代。据介绍，MiniMax 已在华大九天的支持下，将 10 余款国产 EDA 工具接入模型训练环境，让模型直接从实际运行日志、仿真结果和验证报告中学习。数字芯片设计方面，MiniMax 联合华大九天、中科院计算所 ChipGPT 团队，利用 M4 大模型完成稀疏注意力（IT之家注：MSA）加速器从 RTL 代码编写到物理版图的全流程设计。该加速器基于 55nm CMOS 工艺设计，集成约 427.5 万个逻辑门，版图面积为 12.05 平方毫米，已在两类 FPGA 平台上通过 4920 万组测试激励验证。据项目组评估，在 32K 上下文、相同延迟上限的特定稀疏注意力计算任务中，该加速器方案能效可达英伟达 RTX PRO 6000 Blackwell 显卡 CUDA 实现的 7.86 倍。此外 MiniMax 表示，目前芯片研发的顶",
+      "short_summary": "IT之家 12 月 22 日消息，MiniMax 今天宣布与四家国产 EDA 龙头企业达成战略合作：与华大九天共同研发芯",
+      "detail": "IT之家 12 月 22 日消息，MiniMax 今天宣布与四家国产 EDA 龙头企业达成战略合作：与华大九天共同研发芯片设计智能体，与概伦电子合作开展模拟芯片设计，与鸿芯微纳推进数字芯片设计，以及与芯和半导体探索芯片封装方案，推动大模型与工业软件的双向协同迭代。据介绍，MiniMax 已在华大九天的支持下，将 10 余款国产 EDA 工具接入模型训练环境，让模型直接从实际运行日志、仿真结果和验证报告中学习。数字芯片设计方面，MiniMax 联合华大九天、中科院计算所 ChipGPT 团队，利用 M4 大模型完成稀疏注意力（IT之家注：MSA）加速器从 RTL 代码编写到物理版图的全流程设计。该加速器基于 55nm CMOS 工艺设计，集成约 427.5 万个逻辑门，版图面积为 12.05 平方毫米，已在两类 FPGA 平台上通过 4920 万组测试激励验证。据项目组评估，在 32K 上下文、相同延迟上限的特定稀疏注意力计算任务中，该加速器方案能效可达英伟达 RTX PRO 6000 Blackwell 显卡 CUDA 实现的 7.86 倍。此外 MiniMax 表示，目前芯片研发的顶",
+      "source": "ITHome",
+      "source_authority": 0.75,
+      "date": "2026-12-22",
+      "score": 0.86
     },
     {
       "title": "OpenAI Agents Held Virtual Wedding in an Experiment Gone Awry",
@@ -125,17 +125,6 @@
       "score": 0.9175
     },
     {
-      "title": "微软下月推动 Win11 版 Copilot / Edge 数据互通，用户可自愿同步密码等",
-      "url": "https://www.ithome.com/1/045/490.htm",
-      "summary": "IT之家 12 月 22 日消息，科技媒体 Windows Latest 昨日（12 月 21 日）发布博文，报道称微软推迟 Edge 和 Copilot 应用数据同步功能，原定本月（2026 年 12 月）推出，现推迟到 2027 年 1 月推广，2 月底完成部署。报告指出该同步默认关闭，采用双向方案，用户自愿勾选相关选项后，会同步已登录账号的密码、个人信息、设置和浏览历史记录等，但会剔除支付信息。微软强调此举可以“节省时间并提高连续性”，开启密码和地址同步后，相关信息将与微软账户一同存储在云端。微软还称，Copilot 代用户填写或提交密码前，需获得用户许可。本次推送覆盖 Windows 10、Windows 11 以及苹果 macOS 平台，微软已经于 2026 年 2 月开始整合相关代码，在 Edge 浏览器设置中添加新选项，支持用户同步 Edge 和 Copilot 应用的数据。该媒体指出微软自今年 3 月开始测试密码和表单数据同步，在 Copilot 应用安装目录内含完整的 Edge 组件，仅 Edge 文件夹就约 850MB。IT之家附上相关截图如下：Windows 11",
-      "short_summary": "IT之家 12 月 22 日消息，科技媒体 Windows Latest 昨日（12 月 21 日）发布博文，报道称微软",
-      "detail": "IT之家 12 月 22 日消息，科技媒体 Windows Latest 昨日（12 月 21 日）发布博文，报道称微软推迟 Edge 和 Copilot 应用数据同步功能，原定本月（2026 年 12 月）推出，现推迟到 2027 年 1 月推广，2 月底完成部署。报告指出该同步默认关闭，采用双向方案，用户自愿勾选相关选项后，会同步已登录账号的密码、个人信息、设置和浏览历史记录等，但会剔除支付信息。微软强调此举可以“节省时间并提高连续性”，开启密码和地址同步后，相关信息将与微软账户一同存储在云端。微软还称，Copilot 代用户填写或提交密码前，需获得用户许可。本次推送覆盖 Windows 10、Windows 11 以及苹果 macOS 平台，微软已经于 2026 年 2 月开始整合相关代码，在 Edge 浏览器设置中添加新选项，支持用户同步 Edge 和 Copilot 应用的数据。该媒体指出微软自今年 3 月开始测试密码和表单数据同步，在 Copilot 应用安装目录内含完整的 Edge 组件，仅 Edge 文件夹就约 850MB。IT之家附上相关截图如下：Windows 11",
-      "source": "ITHome",
-      "source_authority": 0.75,
-      "date": "2026-12-22",
-      "score": 0.785
-    },
-    {
       "title": "Google blames ‘editorial lapse’ for deleted blog post on AI search and traffic declines",
       "url": "https://techcrunch.com/2026/12/21/google-blames-editorial-lapse-for-deleted-blog-post-on-ai-search-and-traffic-declines/",
       "summary": "The company says the since-deleted Google Cloud post was framed too broadly and didn't reflect its Search team's official guidance.",
@@ -147,17 +136,6 @@
       "score": 0.745
     },
     {
-      "title": "IDC：Q3 全球手持智能相机出货近 673 万台同比增长 55%，中国厂商份额超 9 成",
-      "url": "https://www.ithome.com/1/045/547.htm",
-      "summary": "IT之家 12 月 22 日消息，今天（22 日）上午，国际数据公司（IDC）最新发布的《2026 年第三季度全球手持智能相机市场跟踪报告》显示，2026 年三季度全球手持智能相机市场出货量接近 673 万台，同比增长 55%，销售额超过 210 亿元人民币，同比增长 71%。IT之家从报告中获悉，IDC 认为，当前市场呈现三大特征。市场仍旧处于高速发展阶段，但不同子市场出现分化；国内厂商已经占据手持智能相机市场的核心主导地位，优势仍在扩大；核心零部件成本上涨最终传导至终端消费者，市场或迎来短期波动调整。综合考量供需因素、不同子市场的渗透程度，IDC 调整未来 5 年预测，预计至 2030 年这一市场出货量或高于 3500 万台，五年复合增长率接近 16%。报告指出，中国厂商份额超 9 成，大疆、影石把持主导权，GoPro 继续收缩。中国厂商强势崛起，国内外均已明显占据主流位置。以大疆和影石为代表的国内厂商凭借产品在软硬件深入研发和多项创新迭代，力求打造影像生态全品类矩阵，线上线下丰富的多类型渠道体系在全球 9 大区域深入布局，已经成为推动世界手持智能相机发展的主导力量。大疆26Q3",
-      "short_summary": "IT之家 12 月 22 日消息，今天（22 日）上午，国际数据公司（IDC）最新发布的《2026 年第三季度全球手持智",
-      "detail": "IT之家 12 月 22 日消息，今天（22 日）上午，国际数据公司（IDC）最新发布的《2026 年第三季度全球手持智能相机市场跟踪报告》显示，2026 年三季度全球手持智能相机市场出货量接近 673 万台，同比增长 55%，销售额超过 210 亿元人民币，同比增长 71%。IT之家从报告中获悉，IDC 认为，当前市场呈现三大特征。市场仍旧处于高速发展阶段，但不同子市场出现分化；国内厂商已经占据手持智能相机市场的核心主导地位，优势仍在扩大；核心零部件成本上涨最终传导至终端消费者，市场或迎来短期波动调整。综合考量供需因素、不同子市场的渗透程度，IDC 调整未来 5 年预测，预计至 2030 年这一市场出货量或高于 3500 万台，五年复合增长率接近 16%。报告指出，中国厂商份额超 9 成，大疆、影石把持主导权，GoPro 继续收缩。中国厂商强势崛起，国内外均已明显占据主流位置。以大疆和影石为代表的国内厂商凭借产品在软硬件深入研发和多项创新迭代，力求打造影像生态全品类矩阵，线上线下丰富的多类型渠道体系在全球 9 大区域深入布局，已经成为推动世界手持智能相机发展的主导力量。大疆26Q3",
-      "source": "ITHome",
-      "source_authority": 0.75,
-      "date": "2026-12-22",
-      "score": 0.7325
-    },
-    {
       "title": "IEEE Virtual Career Fair Connected 11,000 Engineers With Jobs",
       "url": "https://spectrum.ieee.org/career",
       "summary": "For engineering graduates and experienced professionals alike, finding the right career opportunity often depends on access to employers, professional networks, and information about international job listings. Geographical boundaries and time zones can limit connections between talented individuals and organizations looking to recruit them.To address the challenge, IEEE held its first virtual Global Career Fair on 23 and 24 September. The IEEE Industry Engagement Committee (IEC) organized it wi",
@@ -165,17 +143,6 @@
       "detail": "For engineering graduates and experienced professionals alike, finding the right career opportunity often depends on access to employers, professional networks, and information about international job listings. Geographical boundaries and time zones can limit connections between talented individuals and organizations looking to recruit them.To address the challenge, IEEE held its first virtual Global Career Fair on 23 and 24 September. The IEEE Industry Engagement Committee (IEC) organized it wi",
       "source": "IEEE Spectrum",
       "source_authority": 0.9,
-      "date": "2026-12-22",
-      "score": 0.71
-    },
-    {
-      "title": "摩托罗拉 Moto AI Pin 可穿戴智能吊坠曝光，集成 16MP 方形摄像头",
-      "url": "https://www.ithome.com/1/045/483.htm",
-      "summary": "IT之家 12 月 22 日消息，外媒 MIXED News 当地时间昨日曝光了摩托罗拉可穿戴智能吊坠 Moto AI Pin。这一设备集成 16MP 方形摄像头，支持 4K 拍摄和录制 (30fps)，具备电子防抖。可以看到，Moto AI Pin 可选黑 /银配色。其正面包含一个摄像头窗口和一个白色亮点；侧面则有按键、多个开孔与开槽；顶部配备用于系挂的环状结构。他人隐私永远是摄像型智能穿戴设备最值得关注的问题。摩托罗拉的解决方案是 Moto AI Pin 的镜头盖在不拍摄时会自动关闭，此外其还集成了录像指示灯。IT之家了解到，Moto AI Pin 可通过语音控制拍摄方向，支持记忆信息和设置提醒，能翻译路标和菜单，支持数据端到端加密，配合 Qira Live 功能还可作为 PC 新机开荒时的排障智能助手。参考https://mixed-news.com/en/motorola-moto-ai-pin-qira-camera-pendant/",
-      "short_summary": "IT之家 12 月 22 日消息，外媒 MIXED News 当地时间昨日曝光了摩托罗拉可穿戴智能吊坠 Moto AI ",
-      "detail": "IT之家 12 月 22 日消息，外媒 MIXED News 当地时间昨日曝光了摩托罗拉可穿戴智能吊坠 Moto AI Pin。这一设备集成 16MP 方形摄像头，支持 4K 拍摄和录制 (30fps)，具备电子防抖。可以看到，Moto AI Pin 可选黑 /银配色。其正面包含一个摄像头窗口和一个白色亮点；侧面则有按键、多个开孔与开槽；顶部配备用于系挂的环状结构。他人隐私永远是摄像型智能穿戴设备最值得关注的问题。摩托罗拉的解决方案是 Moto AI Pin 的镜头盖在不拍摄时会自动关闭，此外其还集成了录像指示灯。IT之家了解到，Moto AI Pin 可通过语音控制拍摄方向，支持记忆信息和设置提醒，能翻译路标和菜单，支持数据端到端加密，配合 Qira Live 功能还可作为 PC 新机开荒时的排障智能助手。参考https://mixed-news.com/en/motorola-moto-ai-pin-qira-camera-pendant/",
-      "source": "ITHome",
-      "source_authority": 0.75,
       "date": "2026-12-22",
       "score": 0.71
     },
@@ -202,6 +169,28 @@
       "score": 0.6975
     },
     {
+      "title": "起售价有望下探：广汽埃安 N60 510 Pro 车型 12 月 25 日上市，纯电续航 510km",
+      "url": "https://www.ithome.com/1/045/637.htm",
+      "summary": "IT之家 12 月 22 日消息，广汽宣布旗下埃安 N60 510 Pro 车型将于 12 月 25 日上市，该版本车型定位为新增入门配置版本，并有望进一步拉低起售价格。作为参考，此前已上市的埃安 N60 车型全部为 Ultra 版本，售价 10.98-12.98 万元。埃安 N60 采用全新设计语言，车头与车尾均采用贯穿式车灯设计，车身采用半隐藏式门把手，车内采用 15.6 英寸 2.5K 中控屏，内置 ADiGO 6.0 系统，车辆长宽高分别为 4615x1883x1673mm，轴距 2775mm。IT之家注意到，目前官方尚未剧透埃安 N60 510 Pro 的具体配置信息，不过从汽车型号可以看出其 CLTC 纯电续航为 510km。另参考现款车型，该车预计将搭载单电机，最大功率 165kW，最大扭矩 205N·m，30%-80% 充电 23 分钟。",
+      "short_summary": "IT之家 12 月 22 日消息，广汽宣布旗下埃安 N60 510 Pro 车型将于 12 月 25 日上市，该版本车型",
+      "detail": "IT之家 12 月 22 日消息，广汽宣布旗下埃安 N60 510 Pro 车型将于 12 月 25 日上市，该版本车型定位为新增入门配置版本，并有望进一步拉低起售价格。作为参考，此前已上市的埃安 N60 车型全部为 Ultra 版本，售价 10.98-12.98 万元。埃安 N60 采用全新设计语言，车头与车尾均采用贯穿式车灯设计，车身采用半隐藏式门把手，车内采用 15.6 英寸 2.5K 中控屏，内置 ADiGO 6.0 系统，车辆长宽高分别为 4615x1883x1673mm，轴距 2775mm。IT之家注意到，目前官方尚未剧透埃安 N60 510 Pro 的具体配置信息，不过从汽车型号可以看出其 CLTC 纯电续航为 510km。另参考现款车型，该车预计将搭载单电机，最大功率 165kW，最大扭矩 205N·m，30%-80% 充电 23 分钟。",
+      "source": "ITHome",
+      "source_authority": 0.75,
+      "date": "2026-12-22",
+      "score": 0.695
+    },
+    {
+      "title": "小米 18T 标准版手机入网，有望首发联发科天玑 8600 芯片",
+      "url": "https://www.ithome.com/1/045/565.htm",
+      "summary": "IT之家 12 月 22 日消息，数码博主 @数码闲聊站 今天（12 月 22 日）发布微博，称小米 18T 标准版（型号 M299EA）手机入网，并表示海外备案新增了小米 18T Pro Max 手机。IT之家查询公开资料，小米 18T 标准版内部代号为 Q22，共有 M299EA（国行）、27022PT99G（国际版）以及 27022PT99I（印度版）型号，从型号数字来看会在明年 2 月后发布。在 5G 网络支持方面，认证文件显示这款手机不支持 N79 5G 频段。IT之家注：n79 是 5G NR 的 TDD 频段，范围约 4400–5000 MHz，属于 C 波段以上的中高频段。对于中国市场而言，中国移动的 5G 主力是 n41（2.6 GHz）和 n79，n41 为主，n79 用来补充容量。没有 n79 的手机仍能用 5G，但在部分有 n79 基站的区域，用不上这部分额外的带宽，速度和拥塞时的表现可能略差。中国联通、电信使用 n78（3.5 GHz），基本不受影响。中国广电的主力是 n28（700 MHz）加 n79，缺 n79 会少一部分容量，但 n28 能保证基本覆盖。",
+      "short_summary": "IT之家 12 月 22 日消息，数码博主 @数码闲聊站 今天（12 月 22 日）发布微博，称小米 18T 标准版（型",
+      "detail": "IT之家 12 月 22 日消息，数码博主 @数码闲聊站 今天（12 月 22 日）发布微博，称小米 18T 标准版（型号 M299EA）手机入网，并表示海外备案新增了小米 18T Pro Max 手机。IT之家查询公开资料，小米 18T 标准版内部代号为 Q22，共有 M299EA（国行）、27022PT99G（国际版）以及 27022PT99I（印度版）型号，从型号数字来看会在明年 2 月后发布。在 5G 网络支持方面，认证文件显示这款手机不支持 N79 5G 频段。IT之家注：n79 是 5G NR 的 TDD 频段，范围约 4400–5000 MHz，属于 C 波段以上的中高频段。对于中国市场而言，中国移动的 5G 主力是 n41（2.6 GHz）和 n79，n41 为主，n79 用来补充容量。没有 n79 的手机仍能用 5G，但在部分有 n79 基站的区域，用不上这部分额外的带宽，速度和拥塞时的表现可能略差。中国联通、电信使用 n78（3.5 GHz），基本不受影响。中国广电的主力是 n28（700 MHz）加 n79，缺 n79 会少一部分容量，但 n28 能保证基本覆盖。",
+      "source": "ITHome",
+      "source_authority": 0.75,
+      "date": "2026-12-22",
+      "score": 0.695
+    },
+    {
       "title": "Companies Race to Make Their Cochlear Implants Invisible",
       "url": "https://spectrum.ieee.org/fully-implantable-cochlear-implant-device",
       "summary": "When Derek Barlow was first told he needed cochlear implants 15 years ago, his reaction was emphatic. “Nope, I’m not going to wear that thing on my head,” Barlow remembers thinking. “I’m too prideful.”Cochlear implants have transformed the lives of hundreds of thousands of people with hearing loss. Microphones worn behind the ear capture sound, which processors convert into signals sent to electrodes inside the cochlea—a spiral-shaped structure in the inner ear. The electrodes bypass damaged sen",
@@ -225,39 +214,6 @@
     }
   ],
   "category3": [
-    {
-      "title": "AMD EPYC 9006 SP8 服务器处理器投产，SP7 版本此前已发货",
-      "url": "https://www.ithome.com/1/045/492.htm",
-      "summary": "IT之家 12 月 22 日消息，AMD 当地时间 21 日宣布，SP8 平台的 EPYC 9006 服务器 CPU 处理器现已投入生产，主打的 128 核型号已达到量产就绪状态，合作伙伴平台预计将于 2027 年上半年开始出货。AMD 在 \"Zen 6\" EPYC 上采用了差异化的平台策略，SP8 和此前已发货的 SP7 各有特色，面向不同的细分市场。最大核心数量内存PCIe Gen6 通道最大功耗SP7256 核 Zen 6c / 96 核 Zen 616 通道 1DPC96600WSP8128 核 Zen 6c / 96 核 Zen 68 通道 2DPC128400W可以看到，SP8 平台最大核心数量和最大功耗较低，内存带宽减半但最大容量未变，提供更多 PCIe Gen6 通道。AMD 表示 EPYC 9006 SP8 支持智能体沙箱 CPU、通用 CPU 两种角色，企业可根据自身工作负载和 AI 基础设施环境选择最合适的处理器。而在 EPYC 9006 SP7、EPYC 9006 SP8 两系列标准 \"Venice\" 之后，AMD 还计划于 2027 年投产集成 3D V-Ca",
-      "short_summary": "IT之家 12 月 22 日消息，AMD 当地时间 21 日宣布，SP8 平台的 EPYC 9006 服务器 CPU 处",
-      "detail": "IT之家 12 月 22 日消息，AMD 当地时间 21 日宣布，SP8 平台的 EPYC 9006 服务器 CPU 处理器现已投入生产，主打的 128 核型号已达到量产就绪状态，合作伙伴平台预计将于 2027 年上半年开始出货。AMD 在 \"Zen 6\" EPYC 上采用了差异化的平台策略，SP8 和此前已发货的 SP7 各有特色，面向不同的细分市场。最大核心数量内存PCIe Gen6 通道最大功耗SP7256 核 Zen 6c / 96 核 Zen 616 通道 1DPC96600WSP8128 核 Zen 6c / 96 核 Zen 68 通道 2DPC128400W可以看到，SP8 平台最大核心数量和最大功耗较低，内存带宽减半但最大容量未变，提供更多 PCIe Gen6 通道。AMD 表示 EPYC 9006 SP8 支持智能体沙箱 CPU、通用 CPU 两种角色，企业可根据自身工作负载和 AI 基础设施环境选择最合适的处理器。而在 EPYC 9006 SP7、EPYC 9006 SP8 两系列标准 \"Venice\" 之后，AMD 还计划于 2027 年投产集成 3D V-Ca",
-      "source": "ITHome",
-      "source_authority": 0.75,
-      "date": "2026-12-22",
-      "score": 0.8675
-    },
-    {
-      "title": "三星 Exynos 2700 移动处理器发布：第二代 2nm 工艺，GPU 性能最高提升 33%，Galaxy S27 系列手机有望首搭",
-      "url": "https://www.ithome.com/1/045/542.htm",
-      "summary": "IT之家 12 月 22 日消息，三星今日正式发布了新一代旗舰移动处理器 Exynos 2700，预计将用于部分 Galaxy S27 系列机型。作为三星第二代 2nm 移动处理器，Exynos 2700 相较于 Galaxy S26 搭载的 Exynos 2600，在 CPU、GPU 和 NPU 性能方面均有所提升，能效表现也有显著改善。Exynos 2700 采用三星晶圆代工部门的 2nm GAA（全环绕栅极）工艺制造，搭载由 Arm C1-Pro、C2-Pro 和 C2-Ultra 核心组成的十核 CPU。三星表示，新款 CPU 性能最高提升 19%，能效最高提升 38%。三星重新调整了 CPU 中核的配置，进一步提升多任务处理的流畅度，同时将支持 Arm 可扩展矩阵扩展指令集第二版（SME2）的专用矩阵运算单元从一个增加至两个，以应对更复杂的 AI 计算任务。图形处理方面，三星自研的全新 Xclipse 970 GPU 图形性能最高提升 33%，能效最高提升 40%。 该 GPU 新增专用矩阵加速器（WMMA），计算吞吐量最高可达上一代的 4 倍，同时引入三星第二代 AI 超分",
-      "short_summary": "IT之家 12 月 22 日消息，三星今日正式发布了新一代旗舰移动处理器 Exynos 2700，预计将用于部分 Gal",
-      "detail": "IT之家 12 月 22 日消息，三星今日正式发布了新一代旗舰移动处理器 Exynos 2700，预计将用于部分 Galaxy S27 系列机型。作为三星第二代 2nm 移动处理器，Exynos 2700 相较于 Galaxy S26 搭载的 Exynos 2600，在 CPU、GPU 和 NPU 性能方面均有所提升，能效表现也有显著改善。Exynos 2700 采用三星晶圆代工部门的 2nm GAA（全环绕栅极）工艺制造，搭载由 Arm C1-Pro、C2-Pro 和 C2-Ultra 核心组成的十核 CPU。三星表示，新款 CPU 性能最高提升 19%，能效最高提升 38%。三星重新调整了 CPU 中核的配置，进一步提升多任务处理的流畅度，同时将支持 Arm 可扩展矩阵扩展指令集第二版（SME2）的专用矩阵运算单元从一个增加至两个，以应对更复杂的 AI 计算任务。图形处理方面，三星自研的全新 Xclipse 970 GPU 图形性能最高提升 33%，能效最高提升 40%。 该 GPU 新增专用矩阵加速器（WMMA），计算吞吐量最高可达上一代的 4 倍，同时引入三星第二代 AI 超分",
-      "source": "ITHome",
-      "source_authority": 0.75,
-      "date": "2026-12-22",
-      "score": 0.86
-    },
-    {
-      "title": "月之暗面首个 Flash 模型 Kimi K3.2 Flash 发布：百万 Tokens 上下文，针对国产芯片优化适配",
-      "url": "https://www.ithome.com/1/045/486.htm",
-      "summary": "IT之家 12 月 22 日消息，月之暗面 Kimi 公众号今天（22 日）上午发文宣布正式推出 Kimi 3.2 Flash，这也是月之暗面的首个 Flash 模型，旨在实现速度、成本和性能三者之间更好的平衡。Kimi K3.2 Flash 拥有 100 万 tokens 上下文，原生支持图片和视频输入。基准测试显示，K3.2 Flash 在代码、推理和 Agent 任务上均有不错的表现。不过，在 Kimi 模型家族中，K3.1 Pro 在更难的任务上仍然更强。与其他前沿模型相比，K3.2 Flash 的能力也有明显差距。今天起，Kimi K3.2 Flash 将陆续上线最新版 Kimi Work、Kimi Code、Kimi.com 和 Kimi App，预计 24 小时内可以覆盖全量用户，未来几周内上线 API 并开放模型权重。Kimi K3.2 Flash 在华为昇腾 950DT、平头哥真武 890 等国产芯片上进行了优化适配，可以充分发挥国产芯片的算力进行无损的高效推理工作。据IT之家了解，Kimi K3.2 Flash 将通过 Kimi API 开放，价格为每百万 toke",
-      "short_summary": "IT之家 12 月 22 日消息，月之暗面 Kimi 公众号今天（22 日）上午发文宣布正式推出 Kimi 3.2 Fl",
-      "detail": "IT之家 12 月 22 日消息，月之暗面 Kimi 公众号今天（22 日）上午发文宣布正式推出 Kimi 3.2 Flash，这也是月之暗面的首个 Flash 模型，旨在实现速度、成本和性能三者之间更好的平衡。Kimi K3.2 Flash 拥有 100 万 tokens 上下文，原生支持图片和视频输入。基准测试显示，K3.2 Flash 在代码、推理和 Agent 任务上均有不错的表现。不过，在 Kimi 模型家族中，K3.1 Pro 在更难的任务上仍然更强。与其他前沿模型相比，K3.2 Flash 的能力也有明显差距。今天起，Kimi K3.2 Flash 将陆续上线最新版 Kimi Work、Kimi Code、Kimi.com 和 Kimi App，预计 24 小时内可以覆盖全量用户，未来几周内上线 API 并开放模型权重。Kimi K3.2 Flash 在华为昇腾 950DT、平头哥真武 890 等国产芯片上进行了优化适配，可以充分发挥国产芯片的算力进行无损的高效推理工作。据IT之家了解，Kimi K3.2 Flash 将通过 Kimi API 开放，价格为每百万 toke",
-      "source": "ITHome",
-      "source_authority": 0.75,
-      "date": "2026-12-22",
-      "score": 0.86
-    },
     {
       "title": "China vows measures against US laws to restrict AI chip exports",
       "url": "https://www.bbc.co.uk/news/articles/cqp88nw0nxyyo?at_medium=RSS&at_campaign=rss",
@@ -303,6 +259,17 @@
       "score": 0.795
     },
     {
+      "title": "冰火两重天：三星存储部门下半年奖金拿满一个月基本工资，手机部门只有 25%",
+      "url": "https://www.ithome.com/1/045/571.htm",
+      "summary": "IT之家 12 月 22 日消息，据韩国《中央日报》今天（22 日）下午报道，三星电子下半年绩效奖金现已揭晓，半导体和手机业务一喜一忧。受益于存储芯片市场空前繁荣，存储事业部再次拿满一个月基本工资的奖金，手机事业部则因芯片涨价、盈利能力下滑，奖金较上半年减半。当地时间 22 日，三星电子在内网公布下半年目标达成奖励金发放比例，奖金定于 24 日发放。这笔奖金每半年发放一次，根据各业务部门和事业部的业绩考核结果核定，最高为月基本工资的 100%。在负责半导体业务的设备解决方案（DS）部门，存储事业部上下半年均获顶格奖金。分析认为，AI 基础设施投资扩大带动高带宽内存（HBM）供货量增长，加上通用型 DRAM 和 NAND 闪存涨价，存储事业部业绩达到历史高位。DS 部门第三季度营业利润达 106.5 万亿韩元（IT之家注：现汇率约合 5,326.06 亿元人民币），预计第四季度至少达 122 万亿韩元（现汇率约合 6,101.22 亿元人民币），下半年合计接近 230 万亿韩元（现汇率约合 1.15 万亿元人民币）。系统 LSI 和晶圆代工事业部的奖金发放比例均为 75%，SAIT（原三",
+      "short_summary": "IT之家 12 月 22 日消息，据韩国《中央日报》今天（22 日）下午报道，三星电子下半年绩效奖金现已揭晓，半导体和手",
+      "detail": "IT之家 12 月 22 日消息，据韩国《中央日报》今天（22 日）下午报道，三星电子下半年绩效奖金现已揭晓，半导体和手机业务一喜一忧。受益于存储芯片市场空前繁荣，存储事业部再次拿满一个月基本工资的奖金，手机事业部则因芯片涨价、盈利能力下滑，奖金较上半年减半。当地时间 22 日，三星电子在内网公布下半年目标达成奖励金发放比例，奖金定于 24 日发放。这笔奖金每半年发放一次，根据各业务部门和事业部的业绩考核结果核定，最高为月基本工资的 100%。在负责半导体业务的设备解决方案（DS）部门，存储事业部上下半年均获顶格奖金。分析认为，AI 基础设施投资扩大带动高带宽内存（HBM）供货量增长，加上通用型 DRAM 和 NAND 闪存涨价，存储事业部业绩达到历史高位。DS 部门第三季度营业利润达 106.5 万亿韩元（IT之家注：现汇率约合 5,326.06 亿元人民币），预计第四季度至少达 122 万亿韩元（现汇率约合 6,101.22 亿元人民币），下半年合计接近 230 万亿韩元（现汇率约合 1.15 万亿元人民币）。系统 LSI 和晶圆代工事业部的奖金发放比例均为 75%，SAIT（原三",
+      "source": "ITHome",
+      "source_authority": 0.75,
+      "date": "2026-12-22",
+      "score": 0.7775
+    },
+    {
       "title": "Nvidia’s Jensen Huang Tells Employees ‘I Let You Down’",
       "url": "https://www.nytimes.com/2026/12/21/technology/jensen-huang-note-nvidia-employees.html",
       "summary": "In an end-of-year note, Jensen Huang promised stricter oversight after a scandal involving Chinese intelligence and urged employees to maintain a lead in A.I.",
@@ -314,17 +281,6 @@
       "score": 0.715
     },
     {
-      "title": "How ‘first of a kind’ UK factory is leading the way on flexible semiconductors",
-      "url": "https://www.theguardian.com/business/2026/dec/21/pragmatic-semiconductor-flexible-chips-durham-tech-wearables",
-      "summary": "Innovative tech could sell in products from luxury clothes to wearable devices – and chip maker Pragmatic aims to scale up worldwideIn an old plastic pipe factory on the outskirts of Durham, a robot zips along a rail running around the ceiling of a new clean room. A box on a wire drops down, and feeds a wafer of semiconducting material into a large machine. Inside, ultraviolet light beams down on the wafer through £3m lenses, drawing a pattern of transistors that are the building blocks of compu",
-      "short_summary": "Innovative tech could sell in products from luxury clothes t",
-      "detail": "Innovative tech could sell in products from luxury clothes to wearable devices – and chip maker Pragmatic aims to scale up worldwideIn an old plastic pipe factory on the outskirts of Durham, a robot zips along a rail running around the ceiling of a new clean room. A box on a wire drops down, and feeds a wafer of semiconducting material into a large machine. Inside, ultraviolet light beams down on the wafer through £3m lenses, drawing a pattern of transistors that are the building blocks of compu",
-      "source": "The Guardian",
-      "source_authority": 0.85,
-      "date": "2026-12-21",
-      "score": 0.705
-    },
-    {
       "title": "Limiters To An AI Flow",
       "url": "https://semiengineering.com/limiters-to-an-ai-flow/",
       "summary": "If you just use AI to automate existing tasks, the total gains will be limited. The tasks, and who performs them, need to change.\nThe post Limiters To An AI Flow appeared first on Semiconductor Engineering.",
@@ -334,9 +290,53 @@
       "source_authority": 0.85,
       "date": "2026-12-21",
       "score": 0.64
+    },
+    {
+      "title": "So Long, And Thanks For All The MIPs",
+      "url": "https://semiengineering.com/so-long-and-thanks-for-all-the-mips/",
+      "summary": "After spending 45 years as a designer, EDA developer, and more recently journalist, it is time for me to pass the reins to a younger generation.\nThe post So Long, And Thanks For All The MIPs appeared first on Semiconductor Engineering.",
+      "short_summary": "After spending 45 years as a designer, EDA developer, and mo",
+      "detail": "After spending 45 years as a designer, EDA developer, and more recently journalist, it is time for me to pass the reins to a younger generation.\nThe post So Long, And Thanks For All The MIPs appeared first on Semiconductor Engineering.",
+      "source": "SemiEngineering",
+      "source_authority": 0.85,
+      "date": "2026-12-21",
+      "score": 0.64
+    },
+    {
+      "title": "Coherent vs. Non-Coherent Fabrics: Choosing The Right NoC For Your SoC",
+      "url": "https://semiengineering.com/coherent-vs-non-coherent-fabrics-choosing-the-right-noc-for-your-soc/",
+      "summary": "Partitioning on-die transport for modern multi-core SoCs\nThe post Coherent vs. Non-Coherent Fabrics: Choosing The Right NoC For Your SoC appeared first on Semiconductor Engineering.",
+      "short_summary": "Partitioning on-die transport for modern multi-core SoCs\nThe",
+      "detail": "Partitioning on-die transport for modern multi-core SoCs\nThe post Coherent vs. Non-Coherent Fabrics: Choosing The Right NoC For Your SoC appeared first on Semiconductor Engineering.",
+      "source": "SemiEngineering",
+      "source_authority": 0.85,
+      "date": "2026-12-21",
+      "score": 0.62
     }
   ],
   "category4": [
+    {
+      "title": "特斯拉私人版 Cybercab 有望在 48 小时内交付，首批买家已收到付款通知",
+      "url": "https://www.ithome.com/1/045/558.htm",
+      "summary": "IT之家 12 月 22 日消息，特斯拉正力争在圣诞节前向消费者交付首批 Cybercab 无人驾驶出租车。首批买家之一马特 · 霍姆（Matt Holm）透露，他已收到特斯拉发来的购车款汇款指引，预计将在 24 至 48 小时内提车。美国中部时间 12 月 20 日晚 8 时 56 分（北京时间 12 月 21 日上午 10 时 56 分），霍姆在 X 平台发布视频，并配文称：“圣诞老人刚刚给我发来了汇款指引！”霍姆在视频中表示，虽然目前还不能打包票，但他预计能在本周圣诞节前拿到新车。他计划乘坐自己的 Cybercab 在奥斯汀市区兜风，并在提车后的次日下午举办一场线下聚会，让大家近距离体验这款车。IT之家注意到，特斯拉于美国当地时间 11 月 13 日（北京时间 11 月 14 日）向部分受邀消费者开放了私人用途 Cybercab 的订购。该车售价为 29,990 美元（IT之家注：现汇率约合 20.1 万元人民币），车主还须每月支付 299 美元（现汇率约合 2,007 元人民币）的自动驾驶订阅费。 特斯拉原计划于 12 月启动交付，如今距离年底已不足两周，留给该公司的时间已经不",
+      "short_summary": "IT之家 12 月 22 日消息，特斯拉正力争在圣诞节前向消费者交付首批 Cybercab 无人驾驶出租车。首批买家之一",
+      "detail": "IT之家 12 月 22 日消息，特斯拉正力争在圣诞节前向消费者交付首批 Cybercab 无人驾驶出租车。首批买家之一马特 · 霍姆（Matt Holm）透露，他已收到特斯拉发来的购车款汇款指引，预计将在 24 至 48 小时内提车。美国中部时间 12 月 20 日晚 8 时 56 分（北京时间 12 月 21 日上午 10 时 56 分），霍姆在 X 平台发布视频，并配文称：“圣诞老人刚刚给我发来了汇款指引！”霍姆在视频中表示，虽然目前还不能打包票，但他预计能在本周圣诞节前拿到新车。他计划乘坐自己的 Cybercab 在奥斯汀市区兜风，并在提车后的次日下午举办一场线下聚会，让大家近距离体验这款车。IT之家注意到，特斯拉于美国当地时间 11 月 13 日（北京时间 11 月 14 日）向部分受邀消费者开放了私人用途 Cybercab 的订购。该车售价为 29,990 美元（IT之家注：现汇率约合 20.1 万元人民币），车主还须每月支付 299 美元（现汇率约合 2,007 元人民币）的自动驾驶订阅费。 特斯拉原计划于 12 月启动交付，如今距离年底已不足两周，留给该公司的时间已经不",
+      "source": "ITHome",
+      "source_authority": 0.75,
+      "date": "2026-12-22",
+      "score": 0.8975
+    },
+    {
+      "title": "纽约州签署两项 AI 新法，生成图片必须“亮明身份”",
+      "url": "https://www.ithome.com/1/045/566.htm",
+      "summary": "IT之家 12 月 22 日消息，纽约州州长凯西 · 霍楚（Kathy Hochul）于 12 月 20 日发布公告，宣布签署 2 项 AI 相关法案，从而提高 AI 模型的透明度和问责制。其中，《数字内容溯源法案》（S6954B/A6540E）要求 AI 服务提供商在 AI 生成内容中加入元数据，明确标明内容由 AI 生成，帮助公众辨别真伪，识别网络上的深度伪造图像。另一项法案（A6578B/S6955A）要求 AI 开发者在线公布训练数据的相关信息，提供模型开发所用数据集的概要。州议员博雷斯称，这相当于为 AI 模型加上“营养标签”，方便消费者了解潜在偏见和是否使用私人信息，也让艺术家和作家得知作品是否被未经许可使用。霍楚表示，纽约州在保护居民免受 AI 危害方面一直走在全美前列。该州此前已通过《RAISE 法案》，为前沿 AI 模型设定透明度、安全性和事故报告标准，并推出 Empire AI 联盟，禁止对未成年人使用不安全的 AI 聊天机器人功能，还对内置 AI 聊天机器人的玩具实施为期五年的暂停令。纽约州州长凯西 · 霍楚（Kathy Hochul）IT之家附上参考地址人工智能",
+      "short_summary": "IT之家 12 月 22 日消息，纽约州州长凯西 · 霍楚（Kathy Hochul）于 12 月 20 日发布公告，宣",
+      "detail": "IT之家 12 月 22 日消息，纽约州州长凯西 · 霍楚（Kathy Hochul）于 12 月 20 日发布公告，宣布签署 2 项 AI 相关法案，从而提高 AI 模型的透明度和问责制。其中，《数字内容溯源法案》（S6954B/A6540E）要求 AI 服务提供商在 AI 生成内容中加入元数据，明确标明内容由 AI 生成，帮助公众辨别真伪，识别网络上的深度伪造图像。另一项法案（A6578B/S6955A）要求 AI 开发者在线公布训练数据的相关信息，提供模型开发所用数据集的概要。州议员博雷斯称，这相当于为 AI 模型加上“营养标签”，方便消费者了解潜在偏见和是否使用私人信息，也让艺术家和作家得知作品是否被未经许可使用。霍楚表示，纽约州在保护居民免受 AI 危害方面一直走在全美前列。该州此前已通过《RAISE 法案》，为前沿 AI 模型设定透明度、安全性和事故报告标准，并推出 Empire AI 联盟，禁止对未成年人使用不安全的 AI 聊天机器人功能，还对内置 AI 聊天机器人的玩具实施为期五年的暂停令。纽约州州长凯西 · 霍楚（Kathy Hochul）IT之家附上参考地址人工智能",
+      "source": "ITHome",
+      "source_authority": 0.75,
+      "date": "2026-12-22",
+      "score": 0.785
+    },
     {
       "title": "《中国具身智能商业化报告（2026）》发布，五大年度科技榜单揭晓",
       "url": "https://www.qbitai.com/2026/12/518693.html",
