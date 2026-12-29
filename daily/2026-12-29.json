@@ -1,0 +1,251 @@
+{
+  "date": "2026-12-29",
+  "category1": [
+    {
+      "title": "曝马斯克的 Grok 4.8 智能指数将超越 Gemini 4 Neon，有望跻身全球第四 AI",
+      "url": "https://www.ithome.com/1/048/890.htm",
+      "summary": "IT之家 12 月 29 日消息，消息源 @icedritual 昨日（12 月 28 日）在 X 平台发布推文，爆料称 Grok 4.8 模型在 Artificial Analysis 智能指数上的得分约为 60 分。IT之家查询公开资料，@icedritual 在 AI 模型爆料圈内有较高可信度，以“发布日历”著称。消息源称 SpaceXSI（前身为 xAI）的新一代模型 Grok 4.8 将于本周二发布，在 Artificial Analysis 智能指数上的得分约为 60 分。SpaceX 原计划为 Grok 4.8 采用 1.7 万亿参数的非循环模型。马斯克在平安夜宣布放弃该方案，改用原定于下月发布的 Grok 4.9 的 1.8 万亿参数循环架构。循环架构让词元多次经过同一组网络层，并在每轮后优化输出。这样可以在不大幅增加参数量的情况下，获得接近更大模型的推理深度。马斯克还透露，动态循环正在开发中，它能让模型只在复杂推理时增加计算轮次。马斯克上周六晒出的内部图表显示，这款 1.8 万亿参数模型得分为 56.8 分，排名第六，比 Grok 4.7 的 34.4 分提高了 22",
+      "detail": "IT之家 12 月 29 日消息，消息源 @icedritual 昨日（12 月 28 日）在 X 平台发布推文，爆料称 Grok 4.8 模型在 Artificial Analysis 智能指数上的得分约为 60 分。IT之家查询公开资料，@icedritual 在 AI 模型爆料圈内有较高可信度，以“发布日历”著称。消息源称 SpaceXSI（前身为 xAI）的新一代模型 Grok 4.8 将于本周二发布，在 Artificial Analysis 智能指数上的得分约为 60 分。SpaceX 原计划为 Grok 4.8 采用 1.7 万亿参数的非循环模型。马斯克在平安夜宣布放弃该方案，改用原定于下月发布的 Grok 4.9 的 1.8 万亿参数循环架构。循环架构让词元多次经过同一组网络层，并在每轮后优化输出。这样可以在不大幅增加参数量的情况下，获得接近更大模型的推理深度。马斯克还透露，动态循环正在开发中，它能让模型只在复杂推理时增加计算轮次。马斯克上周六晒出的内部图表显示，这款 1.8 万亿参数模型得分为 56.8 分，排名第六，比 Grok 4.7 的 34.4 分提高了 22",
+      "source": "ITHome",
+      "source_authority": 0.75,
+      "date": "2026-12-29",
+      "score": 0.8975
+    },
+    {
+      "title": "When OpenAI ships your roadmap: 5 lessons for AI founders in 2027",
+      "url": "https://techcrunch.com/2026/12/28/when-openai-ships-your-roadmap-5-lessons-for-ai-founders-in-2027/",
+      "summary": "As OpenAI and Anthropic expand into new markets, a venture capitalist and two tech executives share five lessons for AI startup founders looking to stay competitive and succeed in 2027.",
+      "detail": "As OpenAI and Anthropic expand into new markets, a venture capitalist and two tech executives share five lessons for AI startup founders looking to stay competitive and succeed in 2027.",
+      "source": "TechCrunch",
+      "source_authority": 0.95,
+      "date": "2026-12-29",
+      "score": 0.8775
+    },
+    {
+      "title": "三呆科技（Sand.ai）开源 MAGI-2 视频生成模型，支持多场景生成与多硬件适配",
+      "url": "https://www.ithome.com/1/048/891.htm",
+      "summary": "IT之家 12 月 29 日消息，三呆科技（Sand.ai）今日宣布开源 MAGI-2 视频生成模型。本次开源的基础模型支持文生视频（T2V）、参考生成（R2V）及首帧图生视频（I2V）。据介绍，MAGI-2 开源版本采用全注意力机制（Full Attention），支持 16 步采样，可直接输出 540p 或 720p 的有声视频，两种分辨率均支持每秒 25 帧或 12.5 帧。此次开放的推理代码采用纯 PyTorch 和 FlashAttention 框架，方便开发者将模型移植到不同的硬件平台。IT之家注意到，MAGI-2 开源首日就获得了国内外多个开源社区和多家产业合作伙伴的适配支持。包含 vLLM、SGLang、LightX2V 等开源社区，以及网宿科技、华为昇腾、沐曦、摩尔线程、海光信息、智源人工智能研究院、演语科技（LibTV）、fal、Higgsfield、Updream、硅基流动、MachGen、TDTC、方寸无际、Magnific、威云创达、九章云极、云智慧、Nunchux 等诸多国内外厂商即将完成相关适配。参考：https://github.com/SandAI-o",
+      "detail": "IT之家 12 月 29 日消息，三呆科技（Sand.ai）今日宣布开源 MAGI-2 视频生成模型。本次开源的基础模型支持文生视频（T2V）、参考生成（R2V）及首帧图生视频（I2V）。据介绍，MAGI-2 开源版本采用全注意力机制（Full Attention），支持 16 步采样，可直接输出 540p 或 720p 的有声视频，两种分辨率均支持每秒 25 帧或 12.5 帧。此次开放的推理代码采用纯 PyTorch 和 FlashAttention 框架，方便开发者将模型移植到不同的硬件平台。IT之家注意到，MAGI-2 开源首日就获得了国内外多个开源社区和多家产业合作伙伴的适配支持。包含 vLLM、SGLang、LightX2V 等开源社区，以及网宿科技、华为昇腾、沐曦、摩尔线程、海光信息、智源人工智能研究院、演语科技（LibTV）、fal、Higgsfield、Updream、硅基流动、MachGen、TDTC、方寸无际、Magnific、威云创达、九章云极、云智慧、Nunchux 等诸多国内外厂商即将完成相关适配。参考：https://github.com/SandAI-o",
+      "source": "ITHome",
+      "source_authority": 0.75,
+      "date": "2026-12-29",
+      "score": 0.875
+    },
+    {
+      "title": "Balancing Compute And Memory Demands For Efficient LLM Decoding (Duke, Meta)",
+      "url": "https://semiengineering.com/balancing-compute-and-memory-demands-for-efficient-llm-decoding-duke-meta/",
+      "summary": "A new technical paper titled “Duet: Harmonizing Compute and Memory Demands for LLM Decoding” was published by researchers at Duke University and Meta. Abstract Excerpt: “The autoregressive decoding phase dominates the cost of serving large language models, and production systems execute it under continuous batching and prefill-decoding disaggregation. In this setting, the operators of a... » read more\nThe post Balancing Compute And Memory Demands For Efficient LLM Decoding (Duke, Meta) appeared",
+      "detail": "A new technical paper titled “Duet: Harmonizing Compute and Memory Demands for LLM Decoding” was published by researchers at Duke University and Meta. Abstract Excerpt: “The autoregressive decoding phase dominates the cost of serving large language models, and production systems execute it under continuous batching and prefill-decoding disaggregation. In this setting, the operators of a... » read more\nThe post Balancing Compute And Memory Demands For Efficient LLM Decoding (Duke, Meta) appeared",
+      "source": "SemiEngineering",
+      "source_authority": 0.85,
+      "date": "2026-12-29",
+      "score": 0.87
+    },
+    {
+      "title": "Variable-Granularity HBM For More Efficient LLM Decoding (SNU)",
+      "url": "https://semiengineering.com/variable-granularity-hbm-for-more-efficient-llm-decoding-snu/",
+      "summary": "A new technical paper titled “VG-HBM: A Variable-Granularity High Bandwidth Memory for Heterogeneous Spatial Locality” was published by researchers at Seoul National University. Abstract Excerpt: “Contemporary large language models (LLMs) exhibit heterogeneous memory access patterns: bulk sequential transfers for model weights and variable, sparse accesses for key-value cache under emerging sparse attention mechanisms. This hybrid... » read more\nThe post Variable-Granularity HBM For More Efficie",
+      "detail": "A new technical paper titled “VG-HBM: A Variable-Granularity High Bandwidth Memory for Heterogeneous Spatial Locality” was published by researchers at Seoul National University. Abstract Excerpt: “Contemporary large language models (LLMs) exhibit heterogeneous memory access patterns: bulk sequential transfers for model weights and variable, sparse accesses for key-value cache under emerging sparse attention mechanisms. This hybrid... » read more\nThe post Variable-Granularity HBM For More Efficie",
+      "source": "SemiEngineering",
+      "source_authority": 0.85,
+      "date": "2026-12-29",
+      "score": 0.87
+    },
+    {
+      "title": "不止 Claude Desktop：Anthropic 承认 Claude 移动版曾收集用户数据",
+      "url": "https://www.ithome.com/1/048/978.htm",
+      "summary": "IT之家 12 月 29 日消息，近日，多名用户发现 Anthropic 在 Claude Desktop 应用程序中收集大量个人数据，该公司后续回应称系列措施是针对部分账号进行的反滥用测试，目前已关闭。如今 Anthropic 在官网承认，iOS 版和 Android 版 Claude 应用程序也存在过类似测试代码，这些代码目前已关闭，不再收集数据，公司将删除收集到的相关数据。IT之家注意到，Anthropic 称这些数据无法让公司控制用户的计算机，测试过程并未读取用户文档、聊天内容。且此次测试从未在第三方 Claude 服务和 Claude for Government 上开展。相关阅读：《Anthropic 工程师回应 Claude Desktop 隐藏设备检测模块争议：系反滥用测试，现已关闭》",
+      "detail": "IT之家 12 月 29 日消息，近日，多名用户发现 Anthropic 在 Claude Desktop 应用程序中收集大量个人数据，该公司后续回应称系列措施是针对部分账号进行的反滥用测试，目前已关闭。如今 Anthropic 在官网承认，iOS 版和 Android 版 Claude 应用程序也存在过类似测试代码，这些代码目前已关闭，不再收集数据，公司将删除收集到的相关数据。IT之家注意到，Anthropic 称这些数据无法让公司控制用户的计算机，测试过程并未读取用户文档、聊天内容。且此次测试从未在第三方 Claude 服务和 Claude for Government 上开展。相关阅读：《Anthropic 工程师回应 Claude Desktop 隐藏设备检测模块争议：系反滥用测试，现已关闭》",
+      "source": "ITHome",
+      "source_authority": 0.75,
+      "date": "2026-12-29",
+      "score": 0.86
+    },
+    {
+      "title": "Improving Coverage Closure In Functional Verification Using Reinforcement Learning (USC)",
+      "url": "https://semiengineering.com/improving-coverage-closure-in-functional-verification-using-reinforcement-learning-usc/",
+      "summary": "A new technical paper titled “StimForge: Branched Simulator-in-the-Loop Reinforcement Learning for Coverage Closure” was published by researchers at University of Southern California (USC). Abstract Excerpt: “Coverage closure, i.e., writing and refining stimulus until the coverage of a design under test reaches its target, remains one of the most labor-intensive steps of hardware verification. Language models... » read more\nThe post Improving Coverage Closure In Functional Verification Using Rei",
+      "detail": "A new technical paper titled “StimForge: Branched Simulator-in-the-Loop Reinforcement Learning for Coverage Closure” was published by researchers at University of Southern California (USC). Abstract Excerpt: “Coverage closure, i.e., writing and refining stimulus until the coverage of a design under test reaches its target, remains one of the most labor-intensive steps of hardware verification. Language models... » read more\nThe post Improving Coverage Closure In Functional Verification Using Rei",
+      "source": "SemiEngineering",
+      "source_authority": 0.85,
+      "date": "2026-12-29",
+      "score": 0.765
+    },
+    {
+      "title": "The year AI broke our faith in the written world",
+      "url": "https://www.theverge.com/tech/1062023/pangram-ai-writing-2026",
+      "summary": "AI writing is everywhere: on fanfiction websites and the opinion pages of major newspapers, in small literary journals you've never heard of, and magazines you have. Publishers are pulling books whose authors have been credibly accused of using AI; literary prizes are being awarded to stories likely generated, or perhaps assisted, by large language models. […]",
+      "detail": "AI writing is everywhere: on fanfiction websites and the opinion pages of major newspapers, in small literary journals you've never heard of, and magazines you have. Publishers are pulling books whose authors have been credibly accused of using AI; literary prizes are being awarded to stories likely generated, or perhaps assisted, by large language models. […]",
+      "source": "The Verge",
+      "source_authority": 0.9,
+      "date": "2026-12-28",
+      "score": 0.74
+    }
+  ],
+  "category2": [
+    {
+      "title": "Galaxy S27 Ultra 和 iPhone 20 Pro Max 对比，博主喊话三星效仿苹果跟进四曲面设计",
+      "url": "https://www.ithome.com/1/048/953.htm",
+      "summary": "IT之家 12 月 29 日消息，数码博主 @i冰宇宙 今天（12 月 29 日）发布微博，分享了一张渲染图，展示了三星 Galaxy S27 Ultra 和苹果 iPhone 20 Pro Max 同框对比正面照片。三星 Galaxy S27 Ultra 旗舰手机依然保留较窄的屏幕边框，而苹果 iPhone 20 Pro 由于采用了四曲面玻璃设计，在感观上更接近于“无边框”体验。该博主今天还在 X 平台发布推文，认为三星应该借鉴苹果的做法，在 Galaxy S 系列旗舰手机中也跟进 iPhone 的四曲面玻璃设计。IT之家附上相关截图如下：",
+      "detail": "IT之家 12 月 29 日消息，数码博主 @i冰宇宙 今天（12 月 29 日）发布微博，分享了一张渲染图，展示了三星 Galaxy S27 Ultra 和苹果 iPhone 20 Pro Max 同框对比正面照片。三星 Galaxy S27 Ultra 旗舰手机依然保留较窄的屏幕边框，而苹果 iPhone 20 Pro 由于采用了四曲面玻璃设计，在感观上更接近于“无边框”体验。该博主今天还在 X 平台发布推文，认为三星应该借鉴苹果的做法，在 Galaxy S 系列旗舰手机中也跟进 iPhone 的四曲面玻璃设计。IT之家附上相关截图如下：",
+      "source": "ITHome",
+      "source_authority": 0.75,
+      "date": "2026-12-29",
+      "score": 0.675
+    },
+    {
+      "title": "The 10 most anticipated video games of 2027",
+      "url": "https://www.theguardian.com/games/2026/dec/28/the-10-most-anticipated-video-games-of-2027",
+      "summary": "This year, players will embark upon a decades-long life in crime, relive Lara Croft’s first adventure and play fantastic games with Richard Ayoade and Matt King before diving into new Pokémon• More from the 2027 culture previewFrom the makers of the Yakuza/Like a Dragon series of beautifully produced crime-drama games, Stranger Than Heaven follows a Japanese-American orphan across 50 years and five Japanese cities, beginning in 1915. A lavish depiction of a life of crime in a long-gone era – fea",
+      "detail": "This year, players will embark upon a decades-long life in crime, relive Lara Croft’s first adventure and play fantastic games with Richard Ayoade and Matt King before diving into new Pokémon• More from the 2027 culture previewFrom the makers of the Yakuza/Like a Dragon series of beautifully produced crime-drama games, Stranger Than Heaven follows a Japanese-American orphan across 50 years and five Japanese cities, beginning in 1915. A lavish depiction of a life of crime in a long-gone era – fea",
+      "source": "The Guardian",
+      "source_authority": 0.85,
+      "date": "2026-12-28",
+      "score": 0.66
+    },
+    {
+      "title": "Quantifying Copper Grain Intermixing For Hybrid Bonding Using Image-Based Metrology (Lam Research)",
+      "url": "https://semiengineering.com/quantifying-copper-grain-intermixing-for-hybrid-bonding-using-image-based-metrology-lam-research/",
+      "summary": "A new technical paper titled “Cu–Cu Grain Intermixing Quantification for Hybrid Bonding Applications” was published by researchers at Lam Research. Abstract: “Cu–Cu hybrid bonding at reduced thermal budgets depends critically on reliable grain intermixing across the bonding interface. Yet interfacial evolution is still predominantly assessed qualitatively, precluding objective comparison across copper microstructures and process conditions.... » read more\nThe post Quantifying Copper Grain Interm",
+      "detail": "A new technical paper titled “Cu–Cu Grain Intermixing Quantification for Hybrid Bonding Applications” was published by researchers at Lam Research. Abstract: “Cu–Cu hybrid bonding at reduced thermal budgets depends critically on reliable grain intermixing across the bonding interface. Yet interfacial evolution is still predominantly assessed qualitatively, precluding objective comparison across copper microstructures and process conditions.... » read more\nThe post Quantifying Copper Grain Interm",
+      "source": "SemiEngineering",
+      "source_authority": 0.85,
+      "date": "2026-12-29",
+      "score": 0.63
+    },
+    {
+      "title": "AI’s gift to workers in 2027 could be more security holes to patch",
+      "url": "https://techcrunch.com/2026/12/28/ais-gift-to-workers-in-2027-could-be-more-security-holes-to-patch/",
+      "summary": "AI hasn't brought a job apocalypse yet, but it's squeezing junior programmers while creating construction work and, potentially, more demand for people to defend against cyber threats.",
+      "detail": "AI hasn't brought a job apocalypse yet, but it's squeezing junior programmers while creating construction work and, potentially, more demand for people to defend against cyber threats.",
+      "source": "TechCrunch",
+      "source_authority": 0.95,
+      "date": "2026-12-29",
+      "score": 0.6
+    }
+  ],
+  "category3": [
+    {
+      "title": "摩尔线程新品两连发：“发烧级 PC”MTT Gaming Monster、超级智能工作站 MTT Token Studio",
+      "url": "https://www.ithome.com/1/048/941.htm",
+      "summary": "IT之家 12 月 29 日现场消息，在今天（29 日）上午的摩尔线程 MUSA 开发者大会 · 2026（MDC 2026）活动中，摩尔线程正式发布“为玩家而生的发烧级 PC”MTT Gaming Monster 和超级智能工作站 MTT Token Studio。根据介绍，MTT Gaming Monster 采用 3D 环绕高透 + 悬浮设计，采用全新散热架构，可兼顾游戏和 AI 计算的需求。官方更称，其拥有“顶级配置”。IT之家从现场获悉，超级智能工作站 MTT Token Studio 采用全栈一体水冷架构，拥有“桌面级”紧凑机身，支持本地部署千亿级模型，OS 广泛支持 AI 推理 + 专业渲染。在这次发布会上亮相的面向个人智算时代的显卡新品 —— MTT S180 定位第四代 GPU，宣称是智能时代首款全功能 GPU，拥有 96GB 超大显存。其支持前沿大模型本地 AI、专业设计与仿真、3A 游戏体验，渲染算力可达 57.6 TFLOPS，稠密 AI 算力可达 920 TFLOPS，显存带宽可达 920GB/s。IT之家为大家带来现场实拍如下：相关阅读：《96GB 超大显存",
+      "detail": "IT之家 12 月 29 日现场消息，在今天（29 日）上午的摩尔线程 MUSA 开发者大会 · 2026（MDC 2026）活动中，摩尔线程正式发布“为玩家而生的发烧级 PC”MTT Gaming Monster 和超级智能工作站 MTT Token Studio。根据介绍，MTT Gaming Monster 采用 3D 环绕高透 + 悬浮设计，采用全新散热架构，可兼顾游戏和 AI 计算的需求。官方更称，其拥有“顶级配置”。IT之家从现场获悉，超级智能工作站 MTT Token Studio 采用全栈一体水冷架构，拥有“桌面级”紧凑机身，支持本地部署千亿级模型，OS 广泛支持 AI 推理 + 专业渲染。在这次发布会上亮相的面向个人智算时代的显卡新品 —— MTT S180 定位第四代 GPU，宣称是智能时代首款全功能 GPU，拥有 96GB 超大显存。其支持前沿大模型本地 AI、专业设计与仿真、3A 游戏体验，渲染算力可达 57.6 TFLOPS，稠密 AI 算力可达 920 TFLOPS，显存带宽可达 920GB/s。IT之家为大家带来现场实拍如下：相关阅读：《96GB 超大显存",
+      "source": "ITHome",
+      "source_authority": 0.75,
+      "date": "2026-12-29",
+      "score": 0.9125
+    },
+    {
+      "title": "AI 工厂算力底座：摩尔线程发布 MTT C256 超节点，算力可达 610 PFLOPS",
+      "url": "https://www.ithome.com/1/048/933.htm",
+      "summary": "IT之家 12 月 29 日现场消息，摩尔线程今日召开 MUSA 开发者大会 · 2026（MDC 2026），现场发布 MTT C256 超节点，该产品主打 10 万亿参数模型训推，是 AI 工厂的算力底座。据介绍，MTT C256 超节点由 256 颗 MTT S6000 组成，面向 10 万亿级大模型训练与高并发云端推理。AI 算力可达 610 PFLOPS。IT之家从发布会现场了解到，MTT C256 超节点拥有 8192 根高速铜缆、112 Gbps 互联，支撑 256 芯高带宽低延迟协同通信。显存统一编址为 37TB，聚合显存带宽可达 1024 TB/s，GPU-to-GPU 通信总带宽为 315 TB/s。性能方面，该产品在 Kimi K3.1 Pro 模型的训练性能超越“国际旗舰”（GBXXX NXX72）6%。此外，该产品配备 90% 液冷散热 + 三总线盲插高精度对准，支持 L11 整机柜交付，支持多柜二层互联，扩展大规模集群建设。",
+      "detail": "IT之家 12 月 29 日现场消息，摩尔线程今日召开 MUSA 开发者大会 · 2026（MDC 2026），现场发布 MTT C256 超节点，该产品主打 10 万亿参数模型训推，是 AI 工厂的算力底座。据介绍，MTT C256 超节点由 256 颗 MTT S6000 组成，面向 10 万亿级大模型训练与高并发云端推理。AI 算力可达 610 PFLOPS。IT之家从发布会现场了解到，MTT C256 超节点拥有 8192 根高速铜缆、112 Gbps 互联，支撑 256 芯高带宽低延迟协同通信。显存统一编址为 37TB，聚合显存带宽可达 1024 TB/s，GPU-to-GPU 通信总带宽为 315 TB/s。性能方面，该产品在 Kimi K3.1 Pro 模型的训练性能超越“国际旗舰”（GBXXX NXX72）6%。此外，该产品配备 90% 液冷散热 + 三总线盲插高精度对准，支持 L11 整机柜交付，支持多柜二层互联，扩展大规模集群建设。",
+      "source": "ITHome",
+      "source_authority": 0.75,
+      "date": "2026-12-29",
+      "score": 0.9125
+    },
+    {
+      "title": "定位驱动 AI 基础设施核心算力的旗舰级 GPU，摩尔线程 MTT S6000 发布",
+      "url": "https://www.ithome.com/1/048/908.htm",
+      "summary": "IT之家 12 月 29 日现场消息，在今天上午的摩尔线程 MUSA 开发者大会 · 2026（MDC 2026）活动中，摩尔线程正式发布驱动 AI 基础设施核心算力的旗舰级 GPU——MTT S6000。IT之家从发布会现场获悉，MTT S6000 具备全精度、高算力、大带宽、超互联的特性。大显存高带宽，面向万亿级大模型训练与高并发推理负载，减少模型切分、跨卡通信和数据搬运开销支持 MXFP4 等低精度计算，提供高密度稠密算力，在保障模型效果的同时提升推理吞吐，让每个 Token 更快、更省长上下文、复杂推理和多步任务深度优化，提升模型部署与服务稳定性，从容支撑智能体、多模态和实时交互等应用支持多 GPU 系统扩展，可部署于多 GPU 服务器及 AI 集群，灵活覆盖单机验证、业务上线和大规模基础设施建设据介绍，其原生支持 FP4 至 FP64 全精度计算，AI 算力达到了前代产品 S5000 的 3 倍。摩尔线程同步发布基于 S6000 打造的服务器 MTT SGX6000H、超节点 C256，夸娥（KUAE）3.0 十万卡级智算集群方案也迎来登场，全面冲刺十万亿参数大模型训练。据介",
+      "detail": "IT之家 12 月 29 日现场消息，在今天上午的摩尔线程 MUSA 开发者大会 · 2026（MDC 2026）活动中，摩尔线程正式发布驱动 AI 基础设施核心算力的旗舰级 GPU——MTT S6000。IT之家从发布会现场获悉，MTT S6000 具备全精度、高算力、大带宽、超互联的特性。大显存高带宽，面向万亿级大模型训练与高并发推理负载，减少模型切分、跨卡通信和数据搬运开销支持 MXFP4 等低精度计算，提供高密度稠密算力，在保障模型效果的同时提升推理吞吐，让每个 Token 更快、更省长上下文、复杂推理和多步任务深度优化，提升模型部署与服务稳定性，从容支撑智能体、多模态和实时交互等应用支持多 GPU 系统扩展，可部署于多 GPU 服务器及 AI 集群，灵活覆盖单机验证、业务上线和大规模基础设施建设据介绍，其原生支持 FP4 至 FP64 全精度计算，AI 算力达到了前代产品 S5000 的 3 倍。摩尔线程同步发布基于 S6000 打造的服务器 MTT SGX6000H、超节点 C256，夸娥（KUAE）3.0 十万卡级智算集群方案也迎来登场，全面冲刺十万亿参数大模型训练。据介",
+      "source": "ITHome",
+      "source_authority": 0.75,
+      "date": "2026-12-29",
+      "score": 0.9125
+    },
+    {
+      "title": "Trump refuses to sign tougher AI export control bill — but will let it become law",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1062867/trump-export-controls-modernization-act",
+      "summary": "President Donald Trump says he won't sign an export control bill limiting China's access to advanced AI chips, but will allow it to become law, as reported earlier by CNBC. In a Truth Social post on Sunday, Trump writes that the new legislation is \"misguided\" and will do \"serious damage to our relationship with China.\" […]",
+      "detail": "President Donald Trump says he won't sign an export control bill limiting China's access to advanced AI chips, but will allow it to become law, as reported earlier by CNBC. In a Truth Social post on Sunday, Trump writes that the new legislation is \"misguided\" and will do \"serious damage to our relationship with China.\" […]",
+      "source": "The Verge",
+      "source_authority": 0.9,
+      "date": "2026-12-28",
+      "score": 0.8625
+    },
+    {
+      "title": "Singapore charges Megaspeed in case linked to Nvidia AI chip smuggling",
+      "url": "https://www.theguardian.com/technology/2026/dec/28/singapore-charges-megaspeed-case-linked-nvidia-chips-china",
+      "summary": "Scrutiny intensifies after revelations ​Nvidia CEO Jensen Huang had an ​affair with alleged Chinese spySingapore has brought charges against Megaspeed, the tech firm under investigation in the US for allegedly helping to smuggle advanced Nvidia AI chips to China.The spotlight has turned on Megaspeed after revelations that a former executive, Alice Huang, who US intelligence officials suspect may be a Chinese spy, had an affair with the chief executive of ​Nvidia, Jensen Huang, who is no relation",
+      "detail": "Scrutiny intensifies after revelations ​Nvidia CEO Jensen Huang had an ​affair with alleged Chinese spySingapore has brought charges against Megaspeed, the tech firm under investigation in the US for allegedly helping to smuggle advanced Nvidia AI chips to China.The spotlight has turned on Megaspeed after revelations that a former executive, Alice Huang, who US intelligence officials suspect may be a Chinese spy, had an affair with the chief executive of ​Nvidia, Jensen Huang, who is no relation",
+      "source": "The Guardian",
+      "source_authority": 0.85,
+      "date": "2026-12-28",
+      "score": 0.81
+    },
+    {
+      "title": "Improving LLM Serving Performance On Chiplet-Based GPUs (UW-Madison, UC Davis)",
+      "url": "https://semiengineering.com/improving-llm-serving-performance-on-chiplet-based-gpus-uw-madison-uc-davis/",
+      "summary": "A new technical paper titled “Characterizing and Optimizing LLM Serving on Chiplet GPUs” was published by researchers at University of Wisconsin–Madison and University of California, Davis. Abstract Excerpt: “In this paper, we conduct a systematic characterization of chiplet GPUs under concurrent computation and communication, identifying four architectural root causes: cross-die synchronization, shared I/O contention, physical... » read more\nThe post Improving LLM Serving Performance On Chiplet",
+      "detail": "A new technical paper titled “Characterizing and Optimizing LLM Serving on Chiplet GPUs” was published by researchers at University of Wisconsin–Madison and University of California, Davis. Abstract Excerpt: “In this paper, we conduct a systematic characterization of chiplet GPUs under concurrent computation and communication, identifying four architectural root causes: cross-die synchronization, shared I/O contention, physical... » read more\nThe post Improving LLM Serving Performance On Chiplet",
+      "source": "SemiEngineering",
+      "source_authority": 0.85,
+      "date": "2026-12-29",
+      "score": 0.795
+    },
+    {
+      "title": "Brain-Like Computing Is Coming to Consumers in 2027",
+      "url": "https://spectrum.ieee.org/neuromorphic-gadgets",
+      "summary": "Neuromorphic computers—which draw inspiration from the brain’s wiring and its knack for doing a lot with just a little energy—have so far remained largely in the domain of research and niche applications. But the coming year could mark a shift, in which neuromorphic chips reach consumers in a new market.The most promising early applications are small, always-on devices that process data and run AI locally rather than in the cloud, says Dylan Muir, former vice president of global research operati",
+      "detail": "Neuromorphic computers—which draw inspiration from the brain’s wiring and its knack for doing a lot with just a little energy—have so far remained largely in the domain of research and niche applications. But the coming year could mark a shift, in which neuromorphic chips reach consumers in a new market.The most promising early applications are small, always-on devices that process data and run AI locally rather than in the cloud, says Dylan Muir, former vice president of global research operati",
+      "source": "IEEE Spectrum",
+      "source_authority": 0.9,
+      "date": "2026-12-28",
+      "score": 0.635
+    }
+  ],
+  "category4": [
+    {
+      "title": "蚂蚁灵波完成 60 亿元 A 轮融资，加速具身原生基础模型研发、商业化落地",
+      "url": "https://www.ithome.com/1/048/937.htm",
+      "summary": "IT之家 12 月 29 日消息，蚂蚁灵波科技今日宣布完成 60 亿元 A 轮融资，20 余家产业和财务投资机构参投，本轮融资资金将主要用于具身原生基础模型研发以及商业化落地。蚂蚁灵波将持续推进具身基础模型研发，公司已围绕物理原生模态，及高效动作模型取得阶段性成果，逐步构建起从感知、预测到执行的机器人能力闭环。公司在具身智能的原生多模态模型训练，以及覆盖端、边、云的全链路基础设施建设方面，也取得了新的进展。商业化方面，蚂蚁灵波正与钛虎、乐聚等机器人本体厂商，德迩象网、德马科技、数智启航、弈人科技等行业解决方案及二次开发集成商，落地具身智能在工业上下料、线束整理、物流包裹分拣、生活服务等场景的应用。IT之家从蚂蚁灵波科技公众号获悉，参与本次 A 轮融资的投资机构超过 20 家，包括：中国电信人工智能基金、汇川产投、西子联合、鱼跃科技、航民股份、蓝思科技、长飞基金、杭州数据集团、西湖科创投等产业资本，以及深创投、君联资本、金石投资、北京机器人基金、浦东创投、春华资本、凯辉基金、上海国方创投、中信证券投资、前海方舟、复星锐正、长江创投等财务投资者，蚂蚁集团持续参投。",
+      "detail": "IT之家 12 月 29 日消息，蚂蚁灵波科技今日宣布完成 60 亿元 A 轮融资，20 余家产业和财务投资机构参投，本轮融资资金将主要用于具身原生基础模型研发以及商业化落地。蚂蚁灵波将持续推进具身基础模型研发，公司已围绕物理原生模态，及高效动作模型取得阶段性成果，逐步构建起从感知、预测到执行的机器人能力闭环。公司在具身智能的原生多模态模型训练，以及覆盖端、边、云的全链路基础设施建设方面，也取得了新的进展。商业化方面，蚂蚁灵波正与钛虎、乐聚等机器人本体厂商，德迩象网、德马科技、数智启航、弈人科技等行业解决方案及二次开发集成商，落地具身智能在工业上下料、线束整理、物流包裹分拣、生活服务等场景的应用。IT之家从蚂蚁灵波科技公众号获悉，参与本次 A 轮融资的投资机构超过 20 家，包括：中国电信人工智能基金、汇川产投、西子联合、鱼跃科技、航民股份、蓝思科技、长飞基金、杭州数据集团、西湖科创投等产业资本，以及深创投、君联资本、金石投资、北京机器人基金、浦东创投、春华资本、凯辉基金、上海国方创投、中信证券投资、前海方舟、复星锐正、长江创投等财务投资者，蚂蚁集团持续参投。",
+      "source": "ITHome",
+      "source_authority": 0.75,
+      "date": "2026-12-29",
+      "score": 0.9225
+    },
+    {
+      "title": "MTT E300 装入人形机器人，摩尔线程推出具身智能全栈平台 MT LambdaX",
+      "url": "https://www.ithome.com/1/049/001.htm",
+      "summary": "IT之家 12 月 29 日现场消息，在今天（29 日）上午的 MDC 2026 活动中，摩尔线程正式推出面向物理 AI 打造的具身智能全栈平台 MT LambdaX，打通仿真、训练与部署全流程，以“一个平台、一站开发、一键部署”推动物理 AI 发展。同时，摩尔线程发起成立“LambdaX 伙伴联盟”，将共建国产物理 AI 生态。发布会现场，搭载 MTT E300 AI 模组的人形机器人登台互动。该机器人依托“云端 S5000 训练 + 端侧 E300 部署”，展示了全身运动控制模型 Anchor 1 的端侧落地能力。IT之家查询获悉，MTT E300 是基于摩尔线程长江 SoC 平台构建的一体化 AI 推理与视频智能分析解决方案，专为端侧计算场景设计。该平台集成了 8 核高性能 ARM CPU、MT 高性能 GPU、双核 NPU 以及 VPU、DPU、ISP、Audio DSP 等专用加速器，在提供卓越 AI 计算性能的同时保持低功耗特性。丰富的外设接口支持灵活的硬件扩展，可针对不同端侧应用场景进行定制化开发。现场亮相的机器人则出自具身智能算法创业公司源策未来（Archon Robo",
+      "detail": "IT之家 12 月 29 日现场消息，在今天（29 日）上午的 MDC 2026 活动中，摩尔线程正式推出面向物理 AI 打造的具身智能全栈平台 MT LambdaX，打通仿真、训练与部署全流程，以“一个平台、一站开发、一键部署”推动物理 AI 发展。同时，摩尔线程发起成立“LambdaX 伙伴联盟”，将共建国产物理 AI 生态。发布会现场，搭载 MTT E300 AI 模组的人形机器人登台互动。该机器人依托“云端 S5000 训练 + 端侧 E300 部署”，展示了全身运动控制模型 Anchor 1 的端侧落地能力。IT之家查询获悉，MTT E300 是基于摩尔线程长江 SoC 平台构建的一体化 AI 推理与视频智能分析解决方案，专为端侧计算场景设计。该平台集成了 8 核高性能 ARM CPU、MT 高性能 GPU、双核 NPU 以及 VPU、DPU、ISP、Audio DSP 等专用加速器，在提供卓越 AI 计算性能的同时保持低功耗特性。丰富的外设接口支持灵活的硬件扩展，可针对不同端侧应用场景进行定制化开发。现场亮相的机器人则出自具身智能算法创业公司源策未来（Archon Robo",
+      "source": "ITHome",
+      "source_authority": 0.75,
+      "date": "2026-12-29",
+      "score": 0.875
+    },
+    {
+      "title": "10 most popular robotics stories of 2026",
+      "url": "https://www.therobotreport.com/10-most-popular-robotics-stories-of-2026/",
+      "summary": "From major acquisitions to advances in humanoids, here are the 10 most-read stories on The Robot Report in 2026.\nThe post 10 most popular robotics stories of 2026 appeared first on The Robot Report.",
+      "detail": "From major acquisitions to advances in humanoids, here are the 10 most-read stories on The Robot Report in 2026.\nThe post 10 most popular robotics stories of 2026 appeared first on The Robot Report.",
+      "source": "The Robot Report",
+      "source_authority": 0.85,
+      "date": "2026-12-29",
+      "score": 0.8375
+    },
+    {
+      "title": "命中率 25%：马斯克两年立下 28 个特斯拉 Flag，只兑现了 7 个",
+      "url": "https://www.ithome.com/1/048/895.htm",
+      "summary": "IT之家 12 月 29 日消息，科技媒体 electrek 昨日（12 月 28 日）发布博文，梳理了全球首富埃隆 · 马斯克（Elon Musk）过去 2 年提出的 28 项关于特斯拉的预测（截至 2026 年 12 月 31 日），结果显示只有 7 项按期实现，命中率约为 25%。该媒体梳理了马斯克在 2025 年和 2026 年期间发布，带有明确期限的预测，并统计截止日期为 2026 年 12 月 31 日前的特斯拉相关预测，统计显示共有 28 项。自动驾驶是落差最大的领域。在 18 项相关预测中，仅有 3 项兑现，包括 Model Y 自动送车上门、放宽手机监控以及 FSD v15 推出。IT之家附上相关图表如下：马斯克的预言截止时间结果“特斯拉汽车将于 6 月在奥斯汀上路，车内空无一人。”（2025 年 1 月 29 日）2025 年 6 月未兑现。 服务上线时，副驾驶座上坐着一名特斯拉员工。首批真正无人在座的载客行程出现在 2026 年 1 月 22 日。“我有信心，今年我们也会在加州推出无监督 FSD。”（2025 年 1 月 29 日）2025 年底未兑现。 加州直到",
+      "detail": "IT之家 12 月 29 日消息，科技媒体 electrek 昨日（12 月 28 日）发布博文，梳理了全球首富埃隆 · 马斯克（Elon Musk）过去 2 年提出的 28 项关于特斯拉的预测（截至 2026 年 12 月 31 日），结果显示只有 7 项按期实现，命中率约为 25%。该媒体梳理了马斯克在 2025 年和 2026 年期间发布，带有明确期限的预测，并统计截止日期为 2026 年 12 月 31 日前的特斯拉相关预测，统计显示共有 28 项。自动驾驶是落差最大的领域。在 18 项相关预测中，仅有 3 项兑现，包括 Model Y 自动送车上门、放宽手机监控以及 FSD v15 推出。IT之家附上相关图表如下：马斯克的预言截止时间结果“特斯拉汽车将于 6 月在奥斯汀上路，车内空无一人。”（2025 年 1 月 29 日）2025 年 6 月未兑现。 服务上线时，副驾驶座上坐着一名特斯拉员工。首批真正无人在座的载客行程出现在 2026 年 1 月 22 日。“我有信心，今年我们也会在加州推出无监督 FSD。”（2025 年 1 月 29 日）2025 年底未兑现。 加州直到",
+      "source": "ITHome",
+      "source_authority": 0.75,
+      "date": "2026-12-29",
+      "score": 0.785
+    },
+    {
+      "title": "Robotics Summit 2027 call for speakers ends Dec. 30",
+      "url": "https://www.therobotreport.com/robotics-summit-2027-opens-call-for-speakers/",
+      "summary": "The Robotics Summit & Expo returns to Boston June 2-3, 2027 with deepened coverage, an expanded expo floor, and more.\nThe post Robotics Summit 2027 call for speakers ends Dec. 30 appeared first on The Robot Report.",
+      "detail": "The Robotics Summit & Expo returns to Boston June 2-3, 2027 with deepened coverage, an expanded expo floor, and more.\nThe post Robotics Summit 2027 call for speakers ends Dec. 30 appeared first on The Robot Report.",
+      "source": "The Robot Report",
+      "source_authority": 0.85,
+      "date": "2026-12-29",
+      "score": 0.775
+    }
+  ]
+}
