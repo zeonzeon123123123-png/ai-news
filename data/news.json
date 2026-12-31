@@ -13,26 +13,26 @@
       "score": 0.8875
     },
     {
-      "title": "曾与梁文锋共创多篇论文：前 DeepSeek 核心老将阮翀挂帅，曝元戎启行合并两大核心 AI 研发线",
-      "url": "https://www.ithome.com/1/050/217.htm",
-      "summary": "IT之家 12 月 31 日消息，蓝鲸科技今天（12 月 31 日）发布博文，报道称智能驾驶企业元戎启行近日发出内部信，宣布启动新一轮组织架构调整。原 Superfluid Lab（超流体实验室）与纯视觉预训练主线合并，统一推进下一代预训练基座与多平台交付演进。合并后的组织由公司首席科学家阮翀负责。内部信称，随着模型逐步走向统一，业务对数据和算力的需求越来越大。如果继续维持多条相对独立的研发路线，既会造成重复投入，也会影响模型迭代和量产交付的效率。经管理层讨论，公司决定调整主线研发的组织架构，进一步整合研发力量、数据和算力资源。IT之家援引博文介绍，阮翀是前 DeepSeek 多模态技术核心研究员，于 2026 年加入元戎启行。据公开资料，他从幻方时期就加入 DeepSeek，是 Janus-Pro 等多模态成果的核心贡献者，并曾与创始人梁文锋共同创作多篇论文。据接近元戎启行的人士透露，阮翀团队负责的基座模型研发进展顺利。随着技术路线逐步收敛，公司正加快打通前沿模型研发与现有量产体系。调整后，阮翀统筹的范围进一步扩大，覆盖预训练、后训练、AI 数据引擎和离线模型等方向。报道称此轮调整还",
-      "short_summary": "IT之家 12 月 31 日消息，蓝鲸科技今天（12 月 31 日）发布博文，报道称智能驾驶企业元戎启行近日发出内部信，",
-      "detail": "IT之家 12 月 31 日消息，蓝鲸科技今天（12 月 31 日）发布博文，报道称智能驾驶企业元戎启行近日发出内部信，宣布启动新一轮组织架构调整。原 Superfluid Lab（超流体实验室）与纯视觉预训练主线合并，统一推进下一代预训练基座与多平台交付演进。合并后的组织由公司首席科学家阮翀负责。内部信称，随着模型逐步走向统一，业务对数据和算力的需求越来越大。如果继续维持多条相对独立的研发路线，既会造成重复投入，也会影响模型迭代和量产交付的效率。经管理层讨论，公司决定调整主线研发的组织架构，进一步整合研发力量、数据和算力资源。IT之家援引博文介绍，阮翀是前 DeepSeek 多模态技术核心研究员，于 2026 年加入元戎启行。据公开资料，他从幻方时期就加入 DeepSeek，是 Janus-Pro 等多模态成果的核心贡献者，并曾与创始人梁文锋共同创作多篇论文。据接近元戎启行的人士透露，阮翀团队负责的基座模型研发进展顺利。随着技术路线逐步收敛，公司正加快打通前沿模型研发与现有量产体系。调整后，阮翀统筹的范围进一步扩大，覆盖预训练、后训练、AI 数据引擎和离线模型等方向。报道称此轮调整还",
-      "source": "ITHome",
-      "source_authority": 0.75,
+      "title": "‘Our deep soul need for intimacy gets buried by AI rubble’: Andrew Garfield on cults, daddies and doomsday",
+      "url": "https://www.theguardian.com/film/2026/dec/31/andrew-garfield-simon-rich-artificial-interview-ai-sam-altman",
+      "summary": "Garfield plays OpenAI head Sam Altman in Artificial, Simon Rich’s extraordinary story of the tech titan’s rise to power. They talk about vampirism, recipes and the ‘glacial’ speed of awareness about the AI apocalypseThe reasons people write films are generally quite self-serving. Money. Fame. To be the one who gets to share an amazing story.Simon Rich did it to save our souls. In 2022, an old school friend working in AI showed him a prototype of ChatGPT. Terrified, Rich decided to warn the world",
+      "short_summary": "Garfield plays OpenAI head Sam Altman in Artificial, Simon R",
+      "detail": "Garfield plays OpenAI head Sam Altman in Artificial, Simon Rich’s extraordinary story of the tech titan’s rise to power. They talk about vampirism, recipes and the ‘glacial’ speed of awareness about the AI apocalypseThe reasons people write films are generally quite self-serving. Money. Fame. To be the one who gets to share an amazing story.Simon Rich did it to save our souls. In 2022, an old school friend working in AI showed him a prototype of ChatGPT. Terrified, Rich decided to warn the world",
+      "source": "The Guardian",
+      "source_authority": 0.85,
       "date": "2026-12-31",
-      "score": 0.83
+      "score": 0.87
     },
     {
-      "title": "埃隆 · 马斯克：下代模型 Grok 5 部分测试表现超越所有已公开发布前沿模型",
-      "url": "https://www.ithome.com/1/050/104.htm",
-      "summary": "IT之家 12 月 31 日消息，埃隆 · 马斯克不到一小时前在 X 平台表示，其旗下 SpaceXSI 的新一代模型将被命名为 Grok 5。在部分基于特斯拉和 SpaceX 真实工程的基准测试中，Grok 5 的表现已超越所有公开发布前沿模型，且仍在提升之中。SpaceXSI 已向部分特定客户开放 Grok 5 测试版的使用权限，以获取客户反馈，了解仍需改进的不足之处。从时间上来看，平安夜开始训练的 3.6T 循环模型不太可能在一周内启动客户测试。埃隆 · 马斯克这里指的 \"Grok 5\" 更有可能指的是 1.8T 循环模型，即最近提到的新版 Grok 4.8，该模型曾计划以 Grok 4.9 的名义推出。相关阅读：《马斯克圣诞放大招：原定 Grok 4.9 的强力 AI 模型，直接提前变 4.8》《马斯克再剧透 Grok 4.8：称多项基准超越 Gemini Neon，匹配 Neon 2 或需 3.6T 模型》《马斯克：Grok 1.8T 芯片设计能力已达到或超越所有公开前沿模型》《曝马斯克的 Grok 4.8 智能指数将超越 Gemini 4 Neon，有望跻身全球第四 AI》",
-      "short_summary": "IT之家 12 月 31 日消息，埃隆 · 马斯克不到一小时前在 X 平台表示，其旗下 SpaceXSI 的新一代模型将",
-      "detail": "IT之家 12 月 31 日消息，埃隆 · 马斯克不到一小时前在 X 平台表示，其旗下 SpaceXSI 的新一代模型将被命名为 Grok 5。在部分基于特斯拉和 SpaceX 真实工程的基准测试中，Grok 5 的表现已超越所有公开发布前沿模型，且仍在提升之中。SpaceXSI 已向部分特定客户开放 Grok 5 测试版的使用权限，以获取客户反馈，了解仍需改进的不足之处。从时间上来看，平安夜开始训练的 3.6T 循环模型不太可能在一周内启动客户测试。埃隆 · 马斯克这里指的 \"Grok 5\" 更有可能指的是 1.8T 循环模型，即最近提到的新版 Grok 4.8，该模型曾计划以 Grok 4.9 的名义推出。相关阅读：《马斯克圣诞放大招：原定 Grok 4.9 的强力 AI 模型，直接提前变 4.8》《马斯克再剧透 Grok 4.8：称多项基准超越 Gemini Neon，匹配 Neon 2 或需 3.6T 模型》《马斯克：Grok 1.8T 芯片设计能力已达到或超越所有公开前沿模型》《曝马斯克的 Grok 4.8 智能指数将超越 Gemini 4 Neon，有望跻身全球第四 AI》",
+      "title": "Anthropic 被曝悄悄引入电脑信息收集工具，引发众怒后又紧急停用",
+      "url": "https://www.ithome.com/1/050/382.htm",
+      "summary": "IT之家 12 月 31 日消息，Anthropic 在 Claude 桌面应用中悄悄加入了一款收集用户电脑信息的工具，曝光后引发众怒，被指形同间谍软件。随后，Anthropic 停用了这款工具。据彭博社今天（31 日）凌晨报道，按照 Anthropic 的说法，这款工具用于测试反欺诈功能。用户电脑的安全设置、硬件配置乃至是否使用 VPN，都在收集范围之内，这些信息还会在用户不知情的情况下回传给 Anthropic。Anthropic 在声明中解释，开展这项测试是为了揪出批量注册后转手倒卖的虚假账户，买家中既有遭到封号的用户，也有来自 Claude 尚未开放服务地区的用户。据 Anthropic 披露，这项测试于 12 月 15 日开始，27 日结束。在使用 Claude 桌面应用的 Free、Pro、Max 和 Ultra 套餐用户中，不到 10% 的人参与了此次测试。Anthropic 承认，涉事代码的功能超出了测试的实际需要，公司正着手移除代码，并删除除法律规定必须保留之外的所有测试数据。至于究竟有多少用户受到影响，Anthropic 没有给出具体数字。据该公司介绍，测试期间并未",
+      "short_summary": "IT之家 12 月 31 日消息，Anthropic 在 Claude 桌面应用中悄悄加入了一款收集用户电脑信息的工具，",
+      "detail": "IT之家 12 月 31 日消息，Anthropic 在 Claude 桌面应用中悄悄加入了一款收集用户电脑信息的工具，曝光后引发众怒，被指形同间谍软件。随后，Anthropic 停用了这款工具。据彭博社今天（31 日）凌晨报道，按照 Anthropic 的说法，这款工具用于测试反欺诈功能。用户电脑的安全设置、硬件配置乃至是否使用 VPN，都在收集范围之内，这些信息还会在用户不知情的情况下回传给 Anthropic。Anthropic 在声明中解释，开展这项测试是为了揪出批量注册后转手倒卖的虚假账户，买家中既有遭到封号的用户，也有来自 Claude 尚未开放服务地区的用户。据 Anthropic 披露，这项测试于 12 月 15 日开始，27 日结束。在使用 Claude 桌面应用的 Free、Pro、Max 和 Ultra 套餐用户中，不到 10% 的人参与了此次测试。Anthropic 承认，涉事代码的功能超出了测试的实际需要，公司正着手移除代码，并删除除法律规定必须保留之外的所有测试数据。至于究竟有多少用户受到影响，Anthropic 没有给出具体数字。据该公司介绍，测试期间并未",
       "source": "ITHome",
       "source_authority": 0.75,
       "date": "2026-12-31",
-      "score": 0.83
+      "score": 0.86
     },
     {
       "title": "AI agents could be tasked with running disinformation drives, experts warn",
@@ -79,17 +79,6 @@
       "score": 0.805
     },
     {
-      "title": "腾讯 WorkBuddy 推出 DeepSeek-V4.1-Flash、GLM-5.3-Flash 大模型限免活动",
-      "url": "https://www.ithome.com/1/050/193.htm",
-      "summary": "IT之家 12 月 31 日消息，腾讯 WorkBuddy 今日宣布，除 Hy4.1 flash 限时免费至 2027 年 1 月 31 日外，DeepSeek-V4.1-Flash、GLM-5.3-Flash 也同步开启两周限时免费至 2027 年 1 月 14 日。WorkBuddy 个人版、企业旗舰版已全量开放限免，企业专享版也将稍后上线。12 月 31 日一 1 月 14 日，每日赠送免费额度，订阅用户享更高配额。IT之家注意到，WorkBuddy 客户端模型列表中，上述三款均标注“限时免费”。据IT之家 12 月 14 日报道，DeepSeek 当日公布 V4.1-Flash-1214 更新，官方网页端、App 与 API 模型同步变更，API 调用方式与价格保持不变。据智谱官方介绍，GLM-5.3-Flash 于 8 月 26 日上线并开源，总参数 320B、激活参数 18B，上下文窗口为 1M。",
-      "short_summary": "IT之家 12 月 31 日消息，腾讯 WorkBuddy 今日宣布，除 Hy4.1 flash 限时免费至 2027 ",
-      "detail": "IT之家 12 月 31 日消息，腾讯 WorkBuddy 今日宣布，除 Hy4.1 flash 限时免费至 2027 年 1 月 31 日外，DeepSeek-V4.1-Flash、GLM-5.3-Flash 也同步开启两周限时免费至 2027 年 1 月 14 日。WorkBuddy 个人版、企业旗舰版已全量开放限免，企业专享版也将稍后上线。12 月 31 日一 1 月 14 日，每日赠送免费额度，订阅用户享更高配额。IT之家注意到，WorkBuddy 客户端模型列表中，上述三款均标注“限时免费”。据IT之家 12 月 14 日报道，DeepSeek 当日公布 V4.1-Flash-1214 更新，官方网页端、App 与 API 模型同步变更，API 调用方式与价格保持不变。据智谱官方介绍，GLM-5.3-Flash 于 8 月 26 日上线并开源，总参数 320B、激活参数 18B，上下文窗口为 1M。",
-      "source": "ITHome",
-      "source_authority": 0.75,
-      "date": "2026-12-31",
-      "score": 0.785
-    },
-    {
       "title": "Job titles of the future: Neural implant trainer",
       "url": "https://www.technologyreview.com/2026/12/30/1151811/job-titles-nicholas-card-neural-implant-trainer/",
       "summary": "One morning in the summer of 2023, Nicholas Card sat down for the first of 84 training sessions with Casey Harrell, a climate activist whose speech was greatly impaired by amyotrophic lateral sclerosis (ALS). Days earlier, surgeons had implanted four microelectrode arrays in Harrell’s speech motor cortex, positioned to record commands his body could no…",
@@ -103,17 +92,6 @@
   ],
   "category2": [
     {
-      "title": "How ‘insidious’ nostalgia networks hook UK social media users into disinformation and conspiracy theories",
-      "url": "https://www.theguardian.com/media/2026/dec/30/nostalgia-networks-hook-uk-social-media-users-disinformation-conspiracy-theories",
-      "summary": "Experts have tracked accounts that channel millions of users towards rightwing narratives, helping shape the political tone of the nationAI agents could be tasked with running disinformation drives, experts warnAt first glance, Yesterday UK looks like a mundane Facebook account dedicated to posting AI videos of mid-century Britain. There’s a video of a “1960s British cafe” evoking a rainy morning, a “blast of warmth”, the “crackle of bacon” and the “hiss of steam”. Another video, narrated in an",
-      "short_summary": "Experts have tracked accounts that channel millions of users",
-      "detail": "Experts have tracked accounts that channel millions of users towards rightwing narratives, helping shape the political tone of the nationAI agents could be tasked with running disinformation drives, experts warnAt first glance, Yesterday UK looks like a mundane Facebook account dedicated to posting AI videos of mid-century Britain. There’s a video of a “1960s British cafe” evoking a rainy morning, a “blast of warmth”, the “crackle of bacon” and the “hiss of steam”. Another video, narrated in an",
-      "source": "The Guardian",
-      "source_authority": 0.85,
-      "date": "2026-12-30",
-      "score": 0.8325
-    },
-    {
       "title": "Here are the climate highs and lows of 2026",
       "url": "https://www.technologyreview.com/2026/12/30/1153957/climate-good-news-bad-news-2026/",
       "summary": "Covering climate change in any given year requires making sense of a mishmash of advances and setbacks. We’re constantly bombarded with news of technological breakthroughs, market stumbles, policy progress, and worsening climate impacts. But 2026 was a particularly whiplash-inducing year. Renewable power smashed records around the world, and support for climate action is growing in…",
@@ -125,22 +103,11 @@
       "score": 0.7275
     },
     {
-      "title": "曝某厂“中杯 / 大杯 / 大大杯”红色版明年春节前上线，网友猜测小米 18 系列",
-      "url": "https://www.ithome.com/1/050/178.htm",
-      "summary": "IT之家 12 月 31 日消息，@数码闲聊站 今天（31 日）上午爆料称，某厂“中杯 / 大杯 / 大大杯”的红色版机型即将上线。随后，该博主在评论区回复网友问时披露，新机将在明年春节前上线，此次推出的正是“新年色”。结合其爆料习惯，该系列机型预计为小米旗下；网友也猜测具体机型将分别对应小米 18 / 小米 18 Pro / 小米 18 Pro Max。值得一提的是，今年 11 月，小米 18 Pro / Pro Max 手机在海外发布，提供了此前国内未发布的红色机身。更早之前的 9 月，小米 18 Fold“中折叠”手机则带来了西野红配色，一度全渠道缺货。IT之家汇总小米 18 系列机型配置信息如下表：",
-      "short_summary": "IT之家 12 月 31 日消息，@数码闲聊站 今天（31 日）上午爆料称，某厂“中杯 / 大杯 / 大大杯”的红色版机",
-      "detail": "IT之家 12 月 31 日消息，@数码闲聊站 今天（31 日）上午爆料称，某厂“中杯 / 大杯 / 大大杯”的红色版机型即将上线。随后，该博主在评论区回复网友问时披露，新机将在明年春节前上线，此次推出的正是“新年色”。结合其爆料习惯，该系列机型预计为小米旗下；网友也猜测具体机型将分别对应小米 18 / 小米 18 Pro / 小米 18 Pro Max。值得一提的是，今年 11 月，小米 18 Pro / Pro Max 手机在海外发布，提供了此前国内未发布的红色机身。更早之前的 9 月，小米 18 Fold“中折叠”手机则带来了西野红配色，一度全渠道缺货。IT之家汇总小米 18 系列机型配置信息如下表：",
-      "source": "ITHome",
-      "source_authority": 0.75,
-      "date": "2026-12-31",
-      "score": 0.695
-    },
-    {
-      "title": "微软聆听用户心声：如果只能改一处，你最希望 Win11 怎么变？",
-      "url": "https://www.ithome.com/1/050/152.htm",
-      "summary": "IT之家 12 月 31 日消息，科技媒体 Windows Latest 今天（12 月 31 日）发布博文，报道称微软正通过“反馈中心”（Feedback Hub），向 Windows 11 用户征集新一年的改进意见，询问用户最希望系统在哪方面得到优化。在任务形式上，微软坦言本次改进意见征集“有点不寻常”。反馈中心的任务以往会附带一套详细的操作流程，引导用户逐步体验并测试某项功能。而本次微软转换思路，不再布置测试步骤，而是邀请用户回到日常使用场景，想一想哪些问题最困扰自己、最希望得到解决，再把想法告诉微软。微软在任务说明中写道：“如果你只能改进一件事，你会选择什么？一个小问题？还是一个大问题？”微软在反馈中心指出：“无论是您希望解决的问题，还是您一直以来都想提出的功能请求，都欢迎提出。无论这个问题存在了多久，我们都非常重视您的反馈。”在参与方式上，Windows Insider 项目成员可打开反馈中心，登录账号后进入“任务”（Quests），查找名为“What’s one thing you wish was improved about Windows?”的任务。",
-      "short_summary": "IT之家 12 月 31 日消息，科技媒体 Windows Latest 今天（12 月 31 日）发布博文，报道称微软",
-      "detail": "IT之家 12 月 31 日消息，科技媒体 Windows Latest 今天（12 月 31 日）发布博文，报道称微软正通过“反馈中心”（Feedback Hub），向 Windows 11 用户征集新一年的改进意见，询问用户最希望系统在哪方面得到优化。在任务形式上，微软坦言本次改进意见征集“有点不寻常”。反馈中心的任务以往会附带一套详细的操作流程，引导用户逐步体验并测试某项功能。而本次微软转换思路，不再布置测试步骤，而是邀请用户回到日常使用场景，想一想哪些问题最困扰自己、最希望得到解决，再把想法告诉微软。微软在任务说明中写道：“如果你只能改进一件事，你会选择什么？一个小问题？还是一个大问题？”微软在反馈中心指出：“无论是您希望解决的问题，还是您一直以来都想提出的功能请求，都欢迎提出。无论这个问题存在了多久，我们都非常重视您的反馈。”在参与方式上，Windows Insider 项目成员可打开反馈中心，登录账号后进入“任务”（Quests），查找名为“What’s one thing you wish was improved about Windows?”的任务。",
+      "title": "新鲜：179 元买票进了电影院 IMAX 厅，再把 Apple Vison Pro 扣头上",
+      "url": "https://www.ithome.com/1/050/316.htm",
+      "summary": "IT之家 12 月 31 日消息，2027 年 1 月 1 日至 10 日，张杰《未 · LIVE -｢开往 1982｣ 沉浸影片 Show》北京站将在完美世界影城（中关村 IMAX + CINITY 店）举行。观众将通过 Apple Vision Pro 体验张杰的音乐与舞台表演，在新年伊始，以沉浸式观影的方式感受演唱会的现场氛围。本次北京站以张杰未 · LIVE -｢开往 1982｣ 北京鸟巢站演出为主题，将音乐舞台内容带入影院观影场景。与通过银幕观看演唱会影像的方式不同，观众将佩戴 Apple Vision Pro 体验沉浸影片，在影院中共同参与⼀场以个人设备呈现的音乐观影活动，对于希望重温舞台演出或此前未能亲临现场的观众，这提供了另⼀种感受音乐与表演的途径。根据已公布的排期，北京站将在展映期间每日安排 10 场，每场设置 100 个席位，影片体验时长约 40 分钟。场次从上午延续至晚间，首场时段为 10:20—11:15，末场为 21:35—22:30，活动地点位于北京市海淀区科学院南路 44 号完美世界影城三层。此前，《未 · LIVE -｢开往 1982｣ 沉浸影片 Sho",
+      "short_summary": "IT之家 12 月 31 日消息，2027 年 1 月 1 日至 10 日，张杰《未 · LIVE -｢开往 1982｣",
+      "detail": "IT之家 12 月 31 日消息，2027 年 1 月 1 日至 10 日，张杰《未 · LIVE -｢开往 1982｣ 沉浸影片 Show》北京站将在完美世界影城（中关村 IMAX + CINITY 店）举行。观众将通过 Apple Vision Pro 体验张杰的音乐与舞台表演，在新年伊始，以沉浸式观影的方式感受演唱会的现场氛围。本次北京站以张杰未 · LIVE -｢开往 1982｣ 北京鸟巢站演出为主题，将音乐舞台内容带入影院观影场景。与通过银幕观看演唱会影像的方式不同，观众将佩戴 Apple Vision Pro 体验沉浸影片，在影院中共同参与⼀场以个人设备呈现的音乐观影活动，对于希望重温舞台演出或此前未能亲临现场的观众，这提供了另⼀种感受音乐与表演的途径。根据已公布的排期，北京站将在展映期间每日安排 10 场，每场设置 100 个席位，影片体验时长约 40 分钟。场次从上午延续至晚间，首场时段为 10:20—11:15，末场为 21:35—22:30，活动地点位于北京市海淀区科学院南路 44 号完美世界影城三层。此前，《未 · LIVE -｢开往 1982｣ 沉浸影片 Sho",
       "source": "ITHome",
       "source_authority": 0.75,
       "date": "2026-12-31",
@@ -182,37 +149,37 @@
   ],
   "category3": [
     {
-      "title": "摩尔线程 MTT S180 发布：96GB 显存 + 首款国产硬件光追，支持千亿模型本地推理",
-      "url": "https://www.ithome.com/1/050/170.htm",
-      "summary": "12 月 29 日，摩尔线程在 2026 MUSA 开发者大会（MDC 2026）上，宣布全国产化“庐山”工程。摩尔线程称，这一工程已打通先进算力全链条国产化，覆盖芯片设计、晶圆制造、封装测试、模组与加速卡、整机服务器、超节点及智算集群。大会现场，摩尔线程创始人、董事长兼 CEO 张建中展示了基于“庐山”工程的国产晶圆。会上，摩尔线程集中发布了十多款新品及解决方案，覆盖消费级显卡、专业卡、数据中心 GPU、超节点与智算集群：消费级：MTT S180，首张国产光追卡，96GB 显存，支持千亿参数模型本地推理专业卡：MTT X500，192GB 显存训推：旗舰 GPU MTT S6000、SGX6000H 服务器推理：T1000超节点：C256（256 颗 S6000 芯）、C32（32 张 T1000）集群：夸娥 KUAE 3.0 十万卡级方案软件：MUSA 6、MT LambdaX、AI4S 工具等“庐山”工程，国产化不止于一颗 GPU“这是一片全国产化的晶圆，我们的国产算力有了坚实的基石和保障。”张建中说。这片晶圆所代表的，正是摩尔线程历时三年推进的全国产化“庐山”工程。早在 202",
-      "short_summary": "12 月 29 日，摩尔线程在 2026 MUSA 开发者大会（MDC 2026）上，宣布全国产化“庐山”工程。摩尔线程",
-      "detail": "12 月 29 日，摩尔线程在 2026 MUSA 开发者大会（MDC 2026）上，宣布全国产化“庐山”工程。摩尔线程称，这一工程已打通先进算力全链条国产化，覆盖芯片设计、晶圆制造、封装测试、模组与加速卡、整机服务器、超节点及智算集群。大会现场，摩尔线程创始人、董事长兼 CEO 张建中展示了基于“庐山”工程的国产晶圆。会上，摩尔线程集中发布了十多款新品及解决方案，覆盖消费级显卡、专业卡、数据中心 GPU、超节点与智算集群：消费级：MTT S180，首张国产光追卡，96GB 显存，支持千亿参数模型本地推理专业卡：MTT X500，192GB 显存训推：旗舰 GPU MTT S6000、SGX6000H 服务器推理：T1000超节点：C256（256 颗 S6000 芯）、C32（32 张 T1000）集群：夸娥 KUAE 3.0 十万卡级方案软件：MUSA 6、MT LambdaX、AI4S 工具等“庐山”工程，国产化不止于一颗 GPU“这是一片全国产化的晶圆，我们的国产算力有了坚实的基石和保障。”张建中说。这片晶圆所代表的，正是摩尔线程历时三年推进的全国产化“庐山”工程。早在 202",
+      "title": "确保芯片基板供应：消息称英伟达将斥资 9 万亿韩元支持三星电机扩产",
+      "url": "https://www.ithome.com/1/050/370.htm",
+      "summary": "IT之家 12 月 31 日消息，《韩国经济日报》当地时间今日报道称，NVIDIA（英伟达）计划对三星电机 (SEM) 的 AI 半导体封装基板扩产项目进行合计 9 万亿韩元（IT之家注：现汇率约合 451.44 亿元人民币）的投资，相关协议预计于 2027 年 1 月正式签署。三星电机与英伟达于今年 10 月建立战略业务合作伙伴关系。两家企业将共同出资提升三星电机位于韩国世宗市和釜山市的两座生产基地的基板产能，目标 2029 年建成全面量产系统。报道指出，世宗项目将获得 7 万亿韩元的英伟达投资，另外 2 万亿韩元则分配给釜山项目。三星电机上周举行了英伟达 Rubin GPU 用 ABF 封装基板的样品装载仪式，标志着这一基板正式进入样品验证过程，预计 2027 年下半年实现量产。这并非英伟达支持基板供应商的首个案例：该企业已宣布向中国台湾地区半导体封装基板制造商景硕 (Kinsus) 投资超 10 亿美元现金，购买设备支持景硕桃园幼狮厂的扩产计划。参考https://www.hankyung.com/article/202612313542i",
+      "short_summary": "IT之家 12 月 31 日消息，《韩国经济日报》当地时间今日报道称，NVIDIA（英伟达）计划对三星电机 (SEM) ",
+      "detail": "IT之家 12 月 31 日消息，《韩国经济日报》当地时间今日报道称，NVIDIA（英伟达）计划对三星电机 (SEM) 的 AI 半导体封装基板扩产项目进行合计 9 万亿韩元（IT之家注：现汇率约合 451.44 亿元人民币）的投资，相关协议预计于 2027 年 1 月正式签署。三星电机与英伟达于今年 10 月建立战略业务合作伙伴关系。两家企业将共同出资提升三星电机位于韩国世宗市和釜山市的两座生产基地的基板产能，目标 2029 年建成全面量产系统。报道指出，世宗项目将获得 7 万亿韩元的英伟达投资，另外 2 万亿韩元则分配给釜山项目。三星电机上周举行了英伟达 Rubin GPU 用 ABF 封装基板的样品装载仪式，标志着这一基板正式进入样品验证过程，预计 2027 年下半年实现量产。这并非英伟达支持基板供应商的首个案例：该企业已宣布向中国台湾地区半导体封装基板制造商景硕 (Kinsus) 投资超 10 亿美元现金，购买设备支持景硕桃园幼狮厂的扩产计划。参考https://www.hankyung.com/article/202612313542i",
       "source": "ITHome",
       "source_authority": 0.75,
       "date": "2026-12-31",
-      "score": 0.9125
+      "score": 0.96
     },
     {
-      "title": "安卓运行 iOS 体验大飞跃：iDroid 连发两版，小米 17 手机控制中心帧率提升 233%",
-      "url": "https://www.ithome.com/1/050/144.htm",
-      "summary": "IT之家 12 月 31 日消息，开源项目 iDroid 现已更新至 0.14.1 版本，针对小米等安卓手机做了多项图形与性能优化。IT之家注：iDroid 可以让安卓手机在不刷机、不 root、也不靠模拟 CPU 的情况下，让安卓手机运行苹果的 iOS 系统。其实现原理是安卓手机和苹果设备使用相同 arm64 CPU 架构，所以 iOS 的代码不用“翻译”，可以直接在手机芯片上跑。该项目替换了系统底层的 ikernel 内核部分，让其假扮苹果的 XNU 内核，从而实现运行 iOS。在 12 月 29 日发布的 0.14.0 版本更新中，iDroid 重点优化小米手机。在小米 17（Adreno 840）上，Turnip 驱动让控制中心的帧率从每秒 9 至 33 帧提升到 30 至 97 帧，提升约 194% 至 233%，并修复图标被切碎、出现黑块的现象。在 REDMI Note 11T Pro（天玑 8100，Mali-G610，6 GB 内存）上，PanVK 驱动使拖动今天视图的帧率从 27 至 32 帧提升到 35 至 44 帧。滚动后 GPU 宿主进程的内存占用由 1,210",
-      "short_summary": "IT之家 12 月 31 日消息，开源项目 iDroid 现已更新至 0.14.1 版本，针对小米等安卓手机做了多项图形",
-      "detail": "IT之家 12 月 31 日消息，开源项目 iDroid 现已更新至 0.14.1 版本，针对小米等安卓手机做了多项图形与性能优化。IT之家注：iDroid 可以让安卓手机在不刷机、不 root、也不靠模拟 CPU 的情况下，让安卓手机运行苹果的 iOS 系统。其实现原理是安卓手机和苹果设备使用相同 arm64 CPU 架构，所以 iOS 的代码不用“翻译”，可以直接在手机芯片上跑。该项目替换了系统底层的 ikernel 内核部分，让其假扮苹果的 XNU 内核，从而实现运行 iOS。在 12 月 29 日发布的 0.14.0 版本更新中，iDroid 重点优化小米手机。在小米 17（Adreno 840）上，Turnip 驱动让控制中心的帧率从每秒 9 至 33 帧提升到 30 至 97 帧，提升约 194% 至 233%，并修复图标被切碎、出现黑块的现象。在 REDMI Note 11T Pro（天玑 8100，Mali-G610，6 GB 内存）上，PanVK 驱动使拖动今天视图的帧率从 27 至 32 帧提升到 35 至 44 帧。滚动后 GPU 宿主进程的内存占用由 1,210",
+      "title": "算力碾压同行：SpaceX 成全球最大 AI 超算巨头，马斯克晒 120 万块英伟达 Blackwell 芯片家底",
+      "url": "https://www.ithome.com/1/050/315.htm",
+      "summary": "IT之家 12 月 31 日消息，全球首富埃隆 · 马斯克（Elon Musk）昨日（12 月 30 日）在回应 Epoch AI 的数据中心排名时，表示 SpaceX 目前已有超过 120 万块 Blackwell GPU 投入运行，其中 100 万块为 GB300。这一数字较今年 9 月的 58 万块增长一倍以上。IT之家附上相关截图如下：Epoch AI 最新排名显示，在全球 102 个 AI 数据中心中，SpaceX 位于孟菲斯的 Colossus 2 位居第一，算力比 OpenAI 的 Stargate 高出近 45%，相当于 147.5 万块 H100。AI 业务已成为 SpaceX 的收入支柱。第三季度其超级智能板块营收 75.6 亿美元（IT之家注：现汇率约合 504.66 亿元人民币），占总营收 146 亿美元（现汇率约合 974.61 亿元人民币）的一半以上，去年同期仅为 8.13 亿美元（现汇率约合 54.27 亿元人民币）。第三季度资本支出达 196 亿美元（现汇率约合 1,308.38 亿元人民币），管理层预计第四季度将达 350 亿至 400 亿美元（现汇率",
+      "short_summary": "IT之家 12 月 31 日消息，全球首富埃隆 · 马斯克（Elon Musk）昨日（12 月 30 日）在回应 Epo",
+      "detail": "IT之家 12 月 31 日消息，全球首富埃隆 · 马斯克（Elon Musk）昨日（12 月 30 日）在回应 Epoch AI 的数据中心排名时，表示 SpaceX 目前已有超过 120 万块 Blackwell GPU 投入运行，其中 100 万块为 GB300。这一数字较今年 9 月的 58 万块增长一倍以上。IT之家附上相关截图如下：Epoch AI 最新排名显示，在全球 102 个 AI 数据中心中，SpaceX 位于孟菲斯的 Colossus 2 位居第一，算力比 OpenAI 的 Stargate 高出近 45%，相当于 147.5 万块 H100。AI 业务已成为 SpaceX 的收入支柱。第三季度其超级智能板块营收 75.6 亿美元（IT之家注：现汇率约合 504.66 亿元人民币），占总营收 146 亿美元（现汇率约合 974.61 亿元人民币）的一半以上，去年同期仅为 8.13 亿美元（现汇率约合 54.27 亿元人民币）。第三季度资本支出达 196 亿美元（现汇率约合 1,308.38 亿元人民币），管理层预计第四季度将达 350 亿至 400 亿美元（现汇率",
       "source": "ITHome",
       "source_authority": 0.75,
       "date": "2026-12-31",
-      "score": 0.86
+      "score": 0.9375
     },
     {
-      "title": "RTX 4080/5080 实测：开源 Linux 驱动跑出英伟达官方 60% 性能",
-      "url": "https://www.ithome.com/1/050/175.htm",
-      "summary": "IT之家 12 月 31 日消息，科技媒体 phoronix 昨日（12 月 30 日）发布博文，通过最新基准测试，发现在 Linux 平台上，开源英伟达（NVIDIA）驱动已缩短性能差距，已达到官方约 60% 性能。IT之家援引博文介绍，与 AMD、Intel 的 Mesa 驱动不同，英伟达的官方驱动是闭源的，无法直接并入 Linux 内核。为此，社区推出了 Nouveau 内核驱动和 NVK 开源 Vulkan 驱动，希望替代闭源驱动栈。本次测试显卡为 GeForce RTX 4080（Ada）和 GeForce RTX 5080（Blackwell），在官方驱动方面，运行 620.73.04 版本。结果显示，开源方案整体仍明显落后，多数测试项目的得分集中在专有驱动的 50% 至 70%。按几何平均值计算，在 GeForce RTX 4080 上，开源驱动组合的性能约为专有驱动的 61%。在 RTX 5080 上，这一比例降至 59%。功能方面也有短板，NVK 目前尚不支持 NVIDIA 硬件上的光线追踪，需要光追的 Vulkan 渲染测试因此无法完成。在游戏测试中，4K 分辨率下",
-      "short_summary": "IT之家 12 月 31 日消息，科技媒体 phoronix 昨日（12 月 30 日）发布博文，通过最新基准测试，发现",
-      "detail": "IT之家 12 月 31 日消息，科技媒体 phoronix 昨日（12 月 30 日）发布博文，通过最新基准测试，发现在 Linux 平台上，开源英伟达（NVIDIA）驱动已缩短性能差距，已达到官方约 60% 性能。IT之家援引博文介绍，与 AMD、Intel 的 Mesa 驱动不同，英伟达的官方驱动是闭源的，无法直接并入 Linux 内核。为此，社区推出了 Nouveau 内核驱动和 NVK 开源 Vulkan 驱动，希望替代闭源驱动栈。本次测试显卡为 GeForce RTX 4080（Ada）和 GeForce RTX 5080（Blackwell），在官方驱动方面，运行 620.73.04 版本。结果显示，开源方案整体仍明显落后，多数测试项目的得分集中在专有驱动的 50% 至 70%。按几何平均值计算，在 GeForce RTX 4080 上，开源驱动组合的性能约为专有驱动的 61%。在 RTX 5080 上，这一比例降至 59%。功能方面也有短板，NVK 目前尚不支持 NVIDIA 硬件上的光线追踪，需要光追的 Vulkan 渲染测试因此无法完成。在游戏测试中，4K 分辨率下",
+      "title": "华硕 Arc Pro B65 Super / B70 专业显卡上市：32GB 显存，16999 / 17999 元",
+      "url": "https://www.ithome.com/1/050/239.htm",
+      "summary": "IT之家 12 月 31 日消息，华硕 (ASUS) 专业显卡产品 UGen Intel Arc Pro B65 Super、UGen Intel Arc Pro B70 现已上架电商平台。这两个型号均配备 32GB 显存，带宽 608GB/s，标价分别为 16,999 元和 17,999 元。华硕 UGen Intel Arc Pro B65 Super / B70 物理设计基本一致：其长宽 267×111 (mm)，厚度双槽，采用单涡轮风扇（双滚珠轴承）散热，12V-2×6 供电接口位于尾部且横向放置。UGen Intel Arc Pro B65 Super 拥有 20 个 Xe 核心，GPU 频率可达 2750MHz，峰值 INT8 算力 225TOPS，整体功耗 280W；B70 款式拥有 32 个 Xe 核心，GPU 频率可达 2800MHz，峰值 INT8 算力 367TOPS，整体功耗 310W。京东华硕 Arc Pro B65 Super 32GB GDDR616999 元直达链接京东华硕 Arc Pro B70 32GB GDDR617999 元直达链接",
+      "short_summary": "IT之家 12 月 31 日消息，华硕 (ASUS) 专业显卡产品 UGen Intel Arc Pro B65 Sup",
+      "detail": "IT之家 12 月 31 日消息，华硕 (ASUS) 专业显卡产品 UGen Intel Arc Pro B65 Super、UGen Intel Arc Pro B70 现已上架电商平台。这两个型号均配备 32GB 显存，带宽 608GB/s，标价分别为 16,999 元和 17,999 元。华硕 UGen Intel Arc Pro B65 Super / B70 物理设计基本一致：其长宽 267×111 (mm)，厚度双槽，采用单涡轮风扇（双滚珠轴承）散热，12V-2×6 供电接口位于尾部且横向放置。UGen Intel Arc Pro B65 Super 拥有 20 个 Xe 核心，GPU 频率可达 2750MHz，峰值 INT8 算力 225TOPS，整体功耗 280W；B70 款式拥有 32 个 Xe 核心，GPU 频率可达 2800MHz，峰值 INT8 算力 367TOPS，整体功耗 310W。京东华硕 Arc Pro B65 Super 32GB GDDR616999 元直达链接京东华硕 Arc Pro B70 32GB GDDR617999 元直达链接",
       "source": "ITHome",
       "source_authority": 0.75,
       "date": "2026-12-31",
-      "score": 0.8475
+      "score": 0.875
     },
     {
       "title": "Nvidia funded an explosion of AI companies — now it might leave them hanging",
@@ -261,33 +228,33 @@
   ],
   "category4": [
     {
-      "title": "2027 年人工智能十大趋势发布，总台与 9 大高校等联合研究",
-      "url": "https://www.ithome.com/1/050/180.htm",
-      "summary": "IT之家 12 月 31 日消息，据央视科教今日报道，中央广播电视总台联合工信部中国电子信息产业发展研究院、工信部中国电子技术标准化研究院、北京大学、北京航空航天大学、北京理工大学、北京邮电大学、西安电子科技大学、复旦大学、上海交通大学、浙江大学、华中科技大学、武汉人工智能研究院、深圳市龙岗区人工智能（机器人）署研究发布 2027 年人工智能十大趋势。IT之家附 2027 年人工智能十大趋势主要内容如下：算力结构分化：超大规模训练超集中与推理下沉并行，能源和基础设施约束日益凸显高质量数据建设持续推进：数据体系从静态语料走向动态闭环，促进有效利用多模态分层演进：理解层趋于成熟，生成式交互限定于特定领域，通用世界模型仍需更长周期软件工程中心议题转移：从 AI 写代码到治理 AI 生成的软件智能体融入业务流程：模型、工具与专业软件协同，多智能体协作承接复杂任务具身智能加快从研发走向应用：通用智能与机器人控制加速融合，数据和仿真驱动场景落地AI for Science 单点突破密集涌现：从干湿闭环走向自主实验室，人在过程中修正与决策评测与标准绑定准入：国内体系先深后广，国际互认范围有限人工智能",
-      "short_summary": "IT之家 12 月 31 日消息，据央视科教今日报道，中央广播电视总台联合工信部中国电子信息产业发展研究院、工信部中国电",
-      "detail": "IT之家 12 月 31 日消息，据央视科教今日报道，中央广播电视总台联合工信部中国电子信息产业发展研究院、工信部中国电子技术标准化研究院、北京大学、北京航空航天大学、北京理工大学、北京邮电大学、西安电子科技大学、复旦大学、上海交通大学、浙江大学、华中科技大学、武汉人工智能研究院、深圳市龙岗区人工智能（机器人）署研究发布 2027 年人工智能十大趋势。IT之家附 2027 年人工智能十大趋势主要内容如下：算力结构分化：超大规模训练超集中与推理下沉并行，能源和基础设施约束日益凸显高质量数据建设持续推进：数据体系从静态语料走向动态闭环，促进有效利用多模态分层演进：理解层趋于成熟，生成式交互限定于特定领域，通用世界模型仍需更长周期软件工程中心议题转移：从 AI 写代码到治理 AI 生成的软件智能体融入业务流程：模型、工具与专业软件协同，多智能体协作承接复杂任务具身智能加快从研发走向应用：通用智能与机器人控制加速融合，数据和仿真驱动场景落地AI for Science 单点突破密集涌现：从干湿闭环走向自主实验室，人在过程中修正与决策评测与标准绑定准入：国内体系先深后广，国际互认范围有限人工智能",
+      "title": "奇瑞尹同跃 2027 年新年献词：要把具身智能产业发展为与汽车并重的主业",
+      "url": "https://www.ithome.com/1/050/243.htm",
+      "summary": "IT之家 12 月 31 日消息，据奇瑞集团公众号，奇瑞集团董事长尹同跃今日发布题为《三十而立与世界共创未来》的 2027 年新年献词。IT之家从献词获悉，尹同跃提到，奇瑞集团 2026 年全年销量突破 300 万辆，新能源汽车首次突破百万，出口量突破 200 万辆，销量市场份额跻身全球前九，新能源车市场份额全球第五、中国第三，出口量继续位居中国车企第一。尹同跃表示，新的一年，将围绕“6+8+1+1”核心技术，聚焦电池、PACK、BMS、电机、补能、回收六大电动化领域，突破电子电气架构、智舱、智驾、芯片、操作系统、算力、大模型、数据八大智能化核心技术，面向 Robotaxi、Robot 两大前沿方向，开展更多从 0 到 1 的原始创新。尹同跃提出，新的一年，奇瑞要推动 AI 加快进入物理智能时代，把具身智能产业定位成新的增长曲线，进而发展为与汽车并重的主业。集团将依托瑶光实验室、开阳实验室，打造“没有围墙的研究院”，让全球英才有机会领衔攻关，让更多颠覆性的技术和产品从这里诞生。",
+      "short_summary": "IT之家 12 月 31 日消息，据奇瑞集团公众号，奇瑞集团董事长尹同跃今日发布题为《三十而立与世界共创未来》的 202",
+      "detail": "IT之家 12 月 31 日消息，据奇瑞集团公众号，奇瑞集团董事长尹同跃今日发布题为《三十而立与世界共创未来》的 2027 年新年献词。IT之家从献词获悉，尹同跃提到，奇瑞集团 2026 年全年销量突破 300 万辆，新能源汽车首次突破百万，出口量突破 200 万辆，销量市场份额跻身全球前九，新能源车市场份额全球第五、中国第三，出口量继续位居中国车企第一。尹同跃表示，新的一年，将围绕“6+8+1+1”核心技术，聚焦电池、PACK、BMS、电机、补能、回收六大电动化领域，突破电子电气架构、智舱、智驾、芯片、操作系统、算力、大模型、数据八大智能化核心技术，面向 Robotaxi、Robot 两大前沿方向，开展更多从 0 到 1 的原始创新。尹同跃提出，新的一年，奇瑞要推动 AI 加快进入物理智能时代，把具身智能产业定位成新的增长曲线，进而发展为与汽车并重的主业。集团将依托瑶光实验室、开阳实验室，打造“没有围墙的研究院”，让全球英才有机会领衔攻关，让更多颠覆性的技术和产品从这里诞生。",
       "source": "ITHome",
       "source_authority": 0.75,
       "date": "2026-12-31",
-      "score": 0.8975
+      "score": 0.9225
     },
     {
-      "title": "卢伟冰发文告别 2026：明年内存还要涨，Q3 是从业以来最难一季",
-      "url": "https://www.ithome.com/1/050/145.htm",
-      "summary": "IT之家 12 月 31 日消息，小米集团总裁卢伟冰今日在社交平台发布 2026 年终总结，称 2027 年将重点关注内存价格走势、AI 应用进展与生态价值体验三个话题。在技术节点上，卢伟冰列举了几项进展：8 月玄戒 O3、O100、D100 三芯齐发，9 月 MiMo-V2.6-Pro 登上全球开源大模型榜首，11 月人形机器人完成产线 8 小时作业验证，12 月 30 日新一代具身智能模型 Xiaomi-Robotics-2 正式发布。IT之家注意到，关于内存，卢伟冰称行业已形成普遍共识，新一年内存价格还会持续上涨。他同时表示，手机业务扛住了内存暴涨的压力。卢伟冰用“史无前例”形容这一年面临的压力，并称今年第三季度是他从业以来最难的一季。对于 2027 年的三个关注话题，卢伟冰逐一给出判断：内存价格走势：行业普遍共识，新一年内存价格还会持续上涨；AI 应用进展：从模型层面走向应用，AI 将走进、理解并深刻影响物理世界；生态的价值与体验：智能在设备之间流动，小爱同学将带来更连贯、一致、便捷的体验。IT之家附原文如下：今天是 2026 年最后一个工作日，这一年，时间真的过得好快…… 早",
-      "short_summary": "IT之家 12 月 31 日消息，小米集团总裁卢伟冰今日在社交平台发布 2026 年终总结，称 2027 年将重点关注内",
-      "detail": "IT之家 12 月 31 日消息，小米集团总裁卢伟冰今日在社交平台发布 2026 年终总结，称 2027 年将重点关注内存价格走势、AI 应用进展与生态价值体验三个话题。在技术节点上，卢伟冰列举了几项进展：8 月玄戒 O3、O100、D100 三芯齐发，9 月 MiMo-V2.6-Pro 登上全球开源大模型榜首，11 月人形机器人完成产线 8 小时作业验证，12 月 30 日新一代具身智能模型 Xiaomi-Robotics-2 正式发布。IT之家注意到，关于内存，卢伟冰称行业已形成普遍共识，新一年内存价格还会持续上涨。他同时表示，手机业务扛住了内存暴涨的压力。卢伟冰用“史无前例”形容这一年面临的压力，并称今年第三季度是他从业以来最难的一季。对于 2027 年的三个关注话题，卢伟冰逐一给出判断：内存价格走势：行业普遍共识，新一年内存价格还会持续上涨；AI 应用进展：从模型层面走向应用，AI 将走进、理解并深刻影响物理世界；生态的价值与体验：智能在设备之间流动，小爱同学将带来更连贯、一致、便捷的体验。IT之家附原文如下：今天是 2026 年最后一个工作日，这一年，时间真的过得好快…… 早",
+      "title": "马斯克称特斯拉 Cybercab 将允许携带宠物，乘客须负责保持车内清洁",
+      "url": "https://www.ithome.com/1/050/298.htm",
+      "summary": "IT之家 12 月 31 日消息，特斯拉 CEO 埃隆 · 马斯克（Elon Musk）于美国东部时间 12 月 30 日上午 9:11（北京时间当晚 10:11）在 X 平台发文称，特斯拉将调整服务条款，允许乘客携带宠物乘坐 Cybercab 无人驾驶出租车。马斯克表示：“我们将调整服务条款，让人们能够带着宠物出行，无论它们是否属于服务性动物。乘客仍有责任在下车时保持 Cybercab 车内清洁，但能够带着宠物一起出行很重要。”马斯克此次表态源于一段乘车体验视频。一名女乘客在美国得克萨斯州奥斯汀携带爱犬 Champ 乘坐 Cybercab。据其介绍，车辆识别到有狗上车后，尚未出发，Robotaxi 客服便主动联系她，确认这只狗是否为服务犬。几分钟后，她便一边抚摸爱犬，一边让车载 AI 助手 Grok 播放音乐。IT之家注意到，根据特斯拉官网目前公布的乘车规则，仅允许残障乘客携带服务性动物乘车，其他动物均不得上车。这一规定同时适用于 Model Y 无人驾驶出租车和 Cybercab。在清洁费用方面，特斯拉现行政策规定，服务性动物掉毛不会产生额外费用，但如果动物弄脏或损坏车辆，乘客可能",
+      "short_summary": "IT之家 12 月 31 日消息，特斯拉 CEO 埃隆 · 马斯克（Elon Musk）于美国东部时间 12 月 30 ",
+      "detail": "IT之家 12 月 31 日消息，特斯拉 CEO 埃隆 · 马斯克（Elon Musk）于美国东部时间 12 月 30 日上午 9:11（北京时间当晚 10:11）在 X 平台发文称，特斯拉将调整服务条款，允许乘客携带宠物乘坐 Cybercab 无人驾驶出租车。马斯克表示：“我们将调整服务条款，让人们能够带着宠物出行，无论它们是否属于服务性动物。乘客仍有责任在下车时保持 Cybercab 车内清洁，但能够带着宠物一起出行很重要。”马斯克此次表态源于一段乘车体验视频。一名女乘客在美国得克萨斯州奥斯汀携带爱犬 Champ 乘坐 Cybercab。据其介绍，车辆识别到有狗上车后，尚未出发，Robotaxi 客服便主动联系她，确认这只狗是否为服务犬。几分钟后，她便一边抚摸爱犬，一边让车载 AI 助手 Grok 播放音乐。IT之家注意到，根据特斯拉官网目前公布的乘车规则，仅允许残障乘客携带服务性动物乘车，其他动物均不得上车。这一规定同时适用于 Model Y 无人驾驶出租车和 Cybercab。在清洁费用方面，特斯拉现行政策规定，服务性动物掉毛不会产生额外费用，但如果动物弄脏或损坏车辆，乘客可能",
       "source": "ITHome",
       "source_authority": 0.75,
       "date": "2026-12-31",
-      "score": 0.875
+      "score": 0.86
     },
     {
-      "title": "纬钛机器人发布全球首款视触觉数采手套，指尖传感器平均厚 2.8mm，力分辨率 0.01N",
-      "url": "https://www.ithome.com/1/050/112.htm",
-      "summary": "IT之家 12 月 31 日消息，纬钛机器人 12 月 30 日发布视触觉数据采集手套 VT-TacGlove，官方称其为全球首款视触觉数采手套，指尖传感器超薄款平均厚度 2.8mm。▲ 纬钛视触觉数据采集手套：拧瓶盖倒水任务IT之家从官方介绍获悉，该手套将视触觉传感器与可穿戴结构结合，可同步采集指尖视触觉图像、全掌压力分布与手部空间姿态三类数据。力感知方面，手套支持法向力、切向力与旋拧过程中的扭矩变化，并能识别接触界面的滑移状态。其触觉信息点密度达到 10,000+/cm²，官方称演示中可分辨相邻盲文凸点轮廓与螺纹细节。▲ 纬钛视触觉数据采集手套：触摸盲文任务定位与采样方面，手套集成 EMF 与 IMU 惯性测量单元，通过多传感器融合降低复杂电磁环境下的定位干扰，指尖空间定位精度可达 1mm，采样率 120Hz。最小可识别力与力分辨率均低至 0.01N。除五指传感器外，手套另配全掌压阻阵列，用于记录载荷在各手指与掌心之间的转移。▲ 纬钛视触觉数据采集手套：触碰羽毛任务采集方式上，VT-TacGlove 支持无本体数据采集，可与纬钛头戴式第一人称视频数采设备 VT-Ego 配套使用。在",
-      "short_summary": "IT之家 12 月 31 日消息，纬钛机器人 12 月 30 日发布视触觉数据采集手套 VT-TacGlove，官方称其",
-      "detail": "IT之家 12 月 31 日消息，纬钛机器人 12 月 30 日发布视触觉数据采集手套 VT-TacGlove，官方称其为全球首款视触觉数采手套，指尖传感器超薄款平均厚度 2.8mm。▲ 纬钛视触觉数据采集手套：拧瓶盖倒水任务IT之家从官方介绍获悉，该手套将视触觉传感器与可穿戴结构结合，可同步采集指尖视触觉图像、全掌压力分布与手部空间姿态三类数据。力感知方面，手套支持法向力、切向力与旋拧过程中的扭矩变化，并能识别接触界面的滑移状态。其触觉信息点密度达到 10,000+/cm²，官方称演示中可分辨相邻盲文凸点轮廓与螺纹细节。▲ 纬钛视触觉数据采集手套：触摸盲文任务定位与采样方面，手套集成 EMF 与 IMU 惯性测量单元，通过多传感器融合降低复杂电磁环境下的定位干扰，指尖空间定位精度可达 1mm，采样率 120Hz。最小可识别力与力分辨率均低至 0.01N。除五指传感器外，手套另配全掌压阻阵列，用于记录载荷在各手指与掌心之间的转移。▲ 纬钛视触觉数据采集手套：触碰羽毛任务采集方式上，VT-TacGlove 支持无本体数据采集，可与纬钛头戴式第一人称视频数采设备 VT-Ego 配套使用。在",
+      "title": "印度一服务员佩戴 5 台摄像头上班：被指用于训练机器人，引发“AI 取代人类”疑虑",
+      "url": "https://www.ithome.com/1/050/288.htm",
+      "summary": "IT之家 12 月 31 日消息，据《今日印度》29 日报道，印度班加罗尔一家餐厅的服务员被拍到身上戴着多个摄像头为顾客点餐，疑似在为机器人训练采集数据。随着 AI 在餐饮酒店业的应用越来越广泛，有关影像在社交媒体上传开后，人们也开始争论这项技术会给就业带来怎样的影响。X 用户西丹特 · 蒙德拉发布的视频显示，餐厅服务员身上佩戴着一套摄像设备，一边接待顾客，一边为顾客点餐。他发文感叹：“我在班加罗尔吃饭，给我点餐的服务员身上戴着 5 个摄像头，训练的却是将来要抢他饭碗的机器人，餐厅还能按小时收钱。我们这下彻底完了。”不少网友担心，AI 机器人将来会抢走服务业从业者的饭碗。一名 X 用户呼吁抵制这家餐厅，认为既然餐厅打算用机器人和 AI 取代人与人之间有温度的服务，就别指望顾客给好评。也有网友想到，将来或许可以用类似的技术训练机器人打扫卫生、做家务，这样的前景让自己既害怕又兴奋。还有人提出疑问，服务员身上的摄像头究竟只记录本人的动作，还是连顾客也一起拍了进去。不过，对于机器人短期内就能在印度取代人工的说法，部分网友并不认同。有人认为，至少在未来 10 至 15 年里，印度的餐饮酒店业仍然",
+      "short_summary": "IT之家 12 月 31 日消息，据《今日印度》29 日报道，印度班加罗尔一家餐厅的服务员被拍到身上戴着多个摄像头为顾客",
+      "detail": "IT之家 12 月 31 日消息，据《今日印度》29 日报道，印度班加罗尔一家餐厅的服务员被拍到身上戴着多个摄像头为顾客点餐，疑似在为机器人训练采集数据。随着 AI 在餐饮酒店业的应用越来越广泛，有关影像在社交媒体上传开后，人们也开始争论这项技术会给就业带来怎样的影响。X 用户西丹特 · 蒙德拉发布的视频显示，餐厅服务员身上佩戴着一套摄像设备，一边接待顾客，一边为顾客点餐。他发文感叹：“我在班加罗尔吃饭，给我点餐的服务员身上戴着 5 个摄像头，训练的却是将来要抢他饭碗的机器人，餐厅还能按小时收钱。我们这下彻底完了。”不少网友担心，AI 机器人将来会抢走服务业从业者的饭碗。一名 X 用户呼吁抵制这家餐厅，认为既然餐厅打算用机器人和 AI 取代人与人之间有温度的服务，就别指望顾客给好评。也有网友想到，将来或许可以用类似的技术训练机器人打扫卫生、做家务，这样的前景让自己既害怕又兴奋。还有人提出疑问，服务员身上的摄像头究竟只记录本人的动作，还是连顾客也一起拍了进去。不过，对于机器人短期内就能在印度取代人工的说法，部分网友并不认同。有人认为，至少在未来 10 至 15 年里，印度的餐饮酒店业仍然",
       "source": "ITHome",
       "source_authority": 0.75,
       "date": "2026-12-31",
